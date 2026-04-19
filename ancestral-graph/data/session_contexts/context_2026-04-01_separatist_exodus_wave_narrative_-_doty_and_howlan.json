@@ -1,0 +1,1317 @@
+{
+  "focus": "Separatist Exodus wave narrative - Doty and Howland Mayflower passenger lines, Plymouth Colony founding, Leiden exile",
+  "generated_at": "2026-04-01T20:28:58.889845+00:00",
+  "stats": {
+    "total_persons_in_tree": 147,
+    "total_relationships_in_tree": 131,
+    "persons_in_payload": 28,
+    "relationships_in_payload": 32
+  },
+  "persons": [
+    {
+      "id": "27127069-c4e3-453a-b72d-00f072a04a4c",
+      "name": "Elizabeth Tilley (292747973254, 1607-1686)",
+      "given": "Elizabeth Tilley (292747973254,",
+      "surname": "1607-1686)",
+      "lineages": [
+        "line11_howland"
+      ]
+    },
+    {
+      "id": "8ab0fc53-da60-40f2-b04f-7da1f215af59",
+      "name": "Mary Lee Howland (292747813456, 1630-1693)",
+      "given": "Mary Lee Howland (292747813456,",
+      "surname": "1630-1693)",
+      "lineages": [
+        "line11_howland"
+      ]
+    },
+    {
+      "id": "d85333a3-5544-4c19-be9a-1a98d930ec68",
+      "name": "Jedediah Allen (292548457869, 1646-1711)",
+      "given": "Jedediah Allen (292548457869,",
+      "surname": "1646-1711)",
+      "lineages": [
+        "line11_howland"
+      ]
+    },
+    {
+      "id": "0848dc02-5f5d-408e-bf1d-692cf317fee4",
+      "name": "William Sharp (292551190144, 1696-1749)",
+      "given": "William Sharp (292551190144,",
+      "surname": "1696-1749)",
+      "lineages": [
+        "line11_howland"
+      ]
+    },
+    {
+      "id": "2462bb94-e91e-4639-a367-97e4a43e8f94",
+      "name": "Zeruiah Paine (292549445136, 1728-1766)",
+      "given": "Zeruiah Paine (292549445136,",
+      "surname": "1728-1766)",
+      "lineages": [
+        "line11_howland"
+      ]
+    },
+    {
+      "id": "8010d39a-9db6-4473-9e4e-a0aa55c4d0a0",
+      "name": "Deborah Adams",
+      "given": "Deborah",
+      "surname": "Adams",
+      "ancestry_person_id": "292551190143",
+      "birth": {
+        "date": "1678-03-07",
+        "date_raw": "7 March 1678",
+        "location": "Flushing, Queens, New York, USA"
+      },
+      "death": {
+        "date": "1752-05-22",
+        "date_raw": "22 May 1752",
+        "location": "Shrewsbury, Monmouth, New Jersey, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line11_howland",
+        "line11_howland.additionalAncestors_howland"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "Father John Adams born Plymouth Colony 1627 — contemporary of John Howland Jr"
+        },
+        {
+          "text": "Mother Eleanor Winslow (1598-1681) married Kenelm Winslow, brother of Mayflower passenger Edward Winslow"
+        },
+        {
+          "text": "ADDITIONAL MAYFLOWER CONNECTION through the Winslow family"
+        },
+        {
+          "text": "Father's half-brother Joseph Adams (1667-1750) died in Marshfield, Plymouth County — Plymouth Colony heartland"
+        },
+        {
+          "text": "Father John Adams buried in Marshfield despite dying in New Jersey — maintained Plymouth Colony ties"
+        }
+      ]
+    },
+    {
+      "id": "c473b042-203f-49cc-8987-d2a9ff684a3e",
+      "name": "Jedediah Allen",
+      "given": "Jedediah",
+      "surname": "Allen",
+      "ancestry_person_id": "292548457869",
+      "birth": {
+        "date": "1646"
+      },
+      "death": {
+        "date": "1711-01-21",
+        "date_raw": "21 January 1711",
+        "location": "Shrewsbury, Monmouth, New Jersey, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line11_howland",
+        "line11_howland.additionalAncestors_howland"
+      ],
+      "generation": 11,
+      "notable_details": [
+        {
+          "text": "Married Elizabeth Howland 1669"
+        },
+        {
+          "text": "Migrated from Massachusetts to Shrewsbury, New Jersey"
+        },
+        {
+          "text": "Died in Shrewsbury, NJ — establishing the Allen family in colonial New Jersey"
+        },
+        {
+          "text": "Father of Judah Allen who continued the New Jersey line"
+        }
+      ]
+    },
+    {
+      "id": "c0401e7a-7d65-4011-899a-8c71db7ed86e",
+      "name": "Judah Allen",
+      "given": "Judah",
+      "surname": "Allen",
+      "ancestry_person_id": "292551190142",
+      "birth": {
+        "date": "1675-10-17",
+        "date_raw": "17 October 1675",
+        "location": "Sandwich, Barnstable, Massachusetts, USA"
+      },
+      "death": {
+        "date": "1731-07-20",
+        "date_raw": "20 July 1731",
+        "location": "Eversham, Burlington, New Jersey, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line11_howland"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "Born in Sandwich, Barnstable County, Massachusetts — Cape Cod"
+        },
+        {
+          "text": "Migrated from Massachusetts to Burlington County, New Jersey"
+        },
+        {
+          "text": "Son of Elizabeth Howland — granddaughter of Mayflower passenger John Howland"
+        },
+        {
+          "text": "Died in Eversham (now Evesham), Burlington County, NJ"
+        }
+      ]
+    },
+    {
+      "id": "9436b056-49aa-45fa-825b-ba6f7e891044",
+      "name": "Rebecca Adams Allen",
+      "given": "Rebecca Adams",
+      "surname": "Allen",
+      "ancestry_person_id": "292551189863",
+      "birth": {
+        "date": "1705-11-19",
+        "date_raw": "19 Nov 1705",
+        "location": "Chester (Moorestown), Burlington, New Jersey, USA"
+      },
+      "death": {
+        "date": "1781-10-17",
+        "date_raw": "17 October 1781",
+        "location": "Burlington, New Jersey, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line11_howland"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Born in Chester (now Moorestown), Burlington County, New Jersey"
+        },
+        {
+          "text": "Carries the 'Adams' name from her mother Deborah Adams — connecting to Plymouth Colony Adams family"
+        },
+        {
+          "text": "Married William Sharp in Shrewsbury, NJ — the same town where her grandmother Elizabeth Howland died"
+        },
+        {
+          "text": "Lived to age 75"
+        },
+        {
+          "text": "Her name 'Rebecca Adams Allen' preserves both the Adams and Allen family names"
+        }
+      ]
+    },
+    {
+      "id": "acf07472-ef88-44f1-a728-1347c1a0436e",
+      "name": "John Doty Doten",
+      "given": "John Doty",
+      "surname": "Doten",
+      "ancestry_person_id": "292541122589",
+      "birth": {
+        "date": "1750-08-09",
+        "date_raw": "9 August 1750",
+        "location": "Plymouth, Massachusetts"
+      },
+      "death": {
+        "date": "1786",
+        "location": "Massachusetts"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Revolutionary War soldier — sourced from 'Massachusetts, U.S., Soldiers and Sailors in the Revolutionary War'"
+        },
+        {
+          "text": "Married Zebia Zobiah Ward 7 May 1772 in Bridgewater, Plymouth, Massachusetts"
+        },
+        {
+          "text": "Died young at age 36"
+        },
+        {
+          "text": "Listed in Mayflower Births and Deaths and Mayflower Deeds and Probates"
+        },
+        {
+          "text": "Siblings born in Nova Scotia — family had colonial connections to Canada"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1790 United States Federal Census"
+        },
+        {
+          "title": "1800 United States Federal Census"
+        },
+        {
+          "title": "Massachusetts, U.S., Soldiers and Sailors in the Revolutionary War"
+        },
+        {
+          "title": "Massachusetts, U.S., Town and Vital Records, 1620-1988"
+        },
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "Mayflower Deeds and Probates, 1600-1850"
+        }
+      ]
+    },
+    {
+      "id": "8ec4d481-cdaf-48f7-92a6-d830c7b08a64",
+      "name": "Edward Doty",
+      "given": "Edward",
+      "surname": "Doty",
+      "ancestry_person_id": "292541122606",
+      "birth": {
+        "date": "1716-10-07",
+        "date_raw": "7 October 1716",
+        "location": "Plymouth, Plymouth, Massachusetts"
+      },
+      "death": {
+        "date": "1776-07-01",
+        "date_raw": "1 July 1776",
+        "location": "Plymouth, Plymouth, Massachusetts"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Died 1 July 1776 — the eve of American Independence"
+        },
+        {
+          "text": "Married Phebe Finney (multiple marriage records: 1735, 1738, 1742)"
+        },
+        {
+          "text": "Children born in Nova Scotia, Canada (1761-1767) — family migrated there and back"
+        },
+        {
+          "text": "24 December 1753: mother Hannah Harlow and two brothers (Samuel, Elisha Jr) all died same day — possible epidemic"
+        },
+        {
+          "text": "14+ children"
+        },
+        {
+          "text": "Listed in Mayflower Births and Deaths"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Massachusetts, U.S., Town and Vital Records, 1620-1988"
+        },
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "North America, Family Histories, 1500-2000"
+        }
+      ]
+    },
+    {
+      "id": "4b19be85-7196-4df3-a0b1-6af7fd3db328",
+      "name": "Edward Doty Sr",
+      "given": "Edward",
+      "surname": "Doty",
+      "suffix": "Sr",
+      "ancestry_person_id": "292541205408",
+      "birth": {
+        "date": "1598-05-14",
+        "date_raw": "14 May 1598",
+        "location": "St Mary Le Strand Parish, Thurburton Hill, Suffolk, England"
+      },
+      "death": {
+        "date": "1655-08-23",
+        "date_raw": "23 August 1655",
+        "location": "Plymouth, Plymouth County, Massachusetts"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 11,
+      "notable_details": [
+        {
+          "text": "MAYFLOWER PASSENGER — arrived Plymouth 1620"
+        },
+        {
+          "text": "Orphaned by age 10 — father John Doughty died 1608, mother Anne Holland died 1603"
+        },
+        {
+          "text": "Known for fighting the first duel in the New World with Edward Leister shortly after landing"
+        },
+        {
+          "text": "Married Faith Rose Clarke (1619-1675)"
+        },
+        {
+          "text": "Also married Winifred Warner"
+        },
+        {
+          "text": "Son William died same day as Edward: 23 August 1655"
+        },
+        {
+          "text": "13+ children with Puritan names: Faith, Temperance, Desire"
+        },
+        {
+          "text": "Born in England, died in Plymouth Colony — entire American Doty line descends from him"
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Marriages Before 1699"
+        },
+        {
+          "title": "Colonial Families of the USA, 1607-1775"
+        },
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "Pennsylvania, U.S., Society of Mayflower Descendants Applications, 1911-1929"
+        },
+        {
+          "title": "The New England Historical & Genealogical Register, 1847-2011"
+        },
+        {
+          "title": "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+        }
+      ]
+    },
+    {
+      "id": "130ce783-8d10-4047-a9bc-65078611f1b9",
+      "name": "Elisha Doty",
+      "given": "Elisha",
+      "surname": "Doty",
+      "ancestry_person_id": "292541481422",
+      "birth": {
+        "date": "1686-07-13",
+        "date_raw": "13 July 1686",
+        "location": "Plymouth, Plymouth, Massachusetts"
+      },
+      "death": {
+        "date": "1754-07-17",
+        "date_raw": "17 July 1754",
+        "location": "Plymouth, Plymouth County, Massachusetts"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Mother Elizabeth Cooke died 21 Nov 1692 (during Salem Witch Trial period)"
+        },
+        {
+          "text": "Cooke family is also a Mayflower family (Francis Cooke was a passenger)"
+        },
+        {
+          "text": "Married Hannah Harlow (multiple marriage records: 1693, 1709)"
+        },
+        {
+          "text": "Lost wife and two sons on same day: 24 December 1753"
+        },
+        {
+          "text": "SAR membership applications on file"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Massachusetts, U.S., Town and Vital Records, 1620-1988"
+        },
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+        }
+      ]
+    },
+    {
+      "id": "49f53532-2b9b-44e2-ae02-61ba78dd9f2f",
+      "name": "John M Doty",
+      "given": "John M",
+      "surname": "Doty",
+      "ancestry_person_id": "292541205306",
+      "birth": {
+        "date": "1639-05-14",
+        "date_raw": "14 May 1639",
+        "location": "Plymouth County, Massachusetts"
+      },
+      "death": {
+        "date": "1701-05-08",
+        "date_raw": "8 May 1701",
+        "location": "Plymouth County, Massachusetts"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "Born in Plymouth Colony — second generation in America"
+        },
+        {
+          "text": "Father Edward Doty Sr and brother William both died 23 Aug 1655"
+        },
+        {
+          "text": "Married Elizabeth Cooke 1667 in Plymouth"
+        },
+        {
+          "text": "Elizabeth Cooke's family also of Mayflower descent (Francis Cooke)"
+        },
+        {
+          "text": "Puritan-named siblings: Faith, Temperance, Desire"
+        },
+        {
+          "text": "Listed in Colonial Families of the USA and Mayflower Births and Deaths"
+        },
+        {
+          "text": "Society of Mayflower Descendants Applications on file"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Colonial Families of the USA, 1607-1775"
+        },
+        {
+          "title": "Massachusetts, U.S., Town and Vital Records, 1620-1988"
+        },
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "Pennsylvania, U.S., Society of Mayflower Descendants Applications, 1911-1929"
+        }
+      ]
+    },
+    {
+      "id": "881d6446-c094-4ecc-b48a-b0eca1124f85",
+      "name": "Joseph W. Doty",
+      "given": "Joseph W.",
+      "surname": "Doty",
+      "ancestry_person_id": "292541014041",
+      "birth": {
+        "date": "1775",
+        "location": "Bristol County, Massachusetts"
+      },
+      "death": {
+        "date": "1850-02-22",
+        "date_raw": "22 February 1850",
+        "location": "Rensselaer, Rensselaer, New York"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Orphaned by age 15 — father died 1786, mother died 1790"
+        },
+        {
+          "text": "Married Content Read 17 Jan 1793 in Freetown, Massachusetts"
+        },
+        {
+          "text": "Migrated from Massachusetts to Rensselaer County, New York"
+        },
+        {
+          "text": "Listed in Mayflower descendant book"
+        }
+      ],
+      "sources": [
+        {
+          "title": "10,000 Vital Records of Eastern New York, 1777-1834"
+        },
+        {
+          "title": "Massachusetts, U.S., Town and Vital Records, 1620-1988"
+        },
+        {
+          "title": "The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620"
+        }
+      ]
+    },
+    {
+      "id": "f768909c-2412-4ed9-b54c-78ce7af15483",
+      "name": "Leona Melvina Doty",
+      "given": "Leona Melvina",
+      "surname": "Doty",
+      "ancestry_person_id": "292540787907",
+      "birth": {
+        "date": "1872-12-25",
+        "date_raw": "25 December 1872",
+        "location": "Gordon, Palo Pinto, Texas"
+      },
+      "death": {
+        "date": "1957-02-09",
+        "date_raw": "9 February 1957",
+        "location": "Bridge Creek, Grady Co., Oklahoma"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 3,
+      "notable_details": [
+        {
+          "text": "Mother died when Leona was 6 years old (1879)"
+        },
+        {
+          "text": "Married James Ambrose Testerman 19 Aug 1888 at age 15"
+        },
+        {
+          "text": "Foy John and Roy James were twins (born 3 June 1911)"
+        },
+        {
+          "text": "Lost 2 children in infancy: Ada M (1898) and Albert T (1903-1908)"
+        },
+        {
+          "text": "9 children total"
+        },
+        {
+          "text": "Widowed 1937, lived as widow until 1957"
+        },
+        {
+          "text": "Buried in Amber, Grady County, Oklahoma"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "1910 United States Federal Census"
+        },
+        {
+          "title": "1920 United States Federal Census"
+        },
+        {
+          "title": "1930 United States Federal Census"
+        },
+        {
+          "title": "1940 United States Federal Census"
+        },
+        {
+          "title": "1950 United States Federal Census"
+        },
+        {
+          "title": "U.S., Social Security Applications and Claims Index, 1936-2007"
+        }
+      ]
+    },
+    {
+      "id": "1f07e05e-fcb2-4b39-8453-af1053ed4393",
+      "name": "Rensselaer Doty",
+      "given": "Rensselaer",
+      "surname": "Doty",
+      "ancestry_person_id": "292540965622",
+      "birth": {
+        "date": "1805-06-05",
+        "date_raw": "5 June 1805",
+        "location": "Rensselaer County, New York"
+      },
+      "death": {
+        "date": "1872-11-11",
+        "date_raw": "11 November 1872",
+        "location": "Pompey, Onondaga, New York"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Married Lydia Ann Baker 14 Sep 1823 in Hoosick, New York"
+        },
+        {
+          "text": "11 children, all born in Lafayette, Onondaga, New York"
+        },
+        {
+          "text": "Lived in Lafayette, Onondaga County most of his life"
+        },
+        {
+          "text": "Listed in Mayflower descendant book"
+        }
+      ],
+      "sources": [
+        {
+          "title": "10,000 Vital Records of Eastern New York, 1777-1834"
+        },
+        {
+          "title": "1840 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "1870 United States Federal Census"
+        },
+        {
+          "title": "The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620"
+        }
+      ]
+    },
+    {
+      "id": "6bdf12fa-2af5-4510-bbd2-817fc463ee6e",
+      "name": "Tisdale Gilbert Doty",
+      "given": "Tisdale Gilbert",
+      "surname": "Doty",
+      "ancestry_person_id": "292540870645",
+      "birth": {
+        "date": "1830-05-01",
+        "date_raw": "1 May 1830",
+        "location": "Lafayette, Onondaga, New York"
+      },
+      "death": {
+        "date": "1908-09-16",
+        "date_raw": "16 September 1908",
+        "location": "Gordon, Palo Pinto, Texas"
+      },
+      "lineages": [
+        "line5_doty"
+      ],
+      "generation": 4,
+      "notable_details": [
+        {
+          "text": "Civil War veteran (Union, New York) — enlisted 7 Jan 1862, discharged 21 Jul 1865"
+        },
+        {
+          "text": "Migrated from New York to Texas circa 1867"
+        },
+        {
+          "text": "Two wives: Emaline Reasoner (1835-1879) and Irena Gibson (1851-1879)"
+        },
+        {
+          "text": "Both wives died on same date: 11 February 1879 (possible data error or catastrophic event)"
+        },
+        {
+          "text": "Listed in 'The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620'"
+        },
+        {
+          "text": "1890 Veterans Schedules confirms Civil War service"
+        },
+        {
+          "text": "Resided in Syracuse, New York before moving to Texas"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "1890 Veterans Schedules"
+        },
+        {
+          "title": "1900 United States Federal Census"
+        },
+        {
+          "title": "New York, U.S., Civil War Muster Roll Abstracts, 1861-1900"
+        },
+        {
+          "title": "New York, U.S., Registers of Officers and Enlisted Men Mustered into Federal Service, 1861-1865"
+        },
+        {
+          "title": "Texas, U.S., Death Certificates, 1903-1982"
+        },
+        {
+          "title": "The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620"
+        },
+        {
+          "title": "U.S., Civil War Pension Index"
+        },
+        {
+          "title": "U.S., Headstone Applications for Military Veterans, 1861-1985"
+        }
+      ]
+    },
+    {
+      "id": "9a74b56c-4430-405b-8a95-08d2f5f115b8",
+      "name": "Elizabeth Howland",
+      "given": "Elizabeth",
+      "surname": "Howland",
+      "ancestry_person_id": "292548457870",
+      "birth": {
+        "date": "1647-05-17",
+        "date_raw": "17 May 1647",
+        "location": "Duxbury, Plymouth Colony, Massachusetts, USA"
+      },
+      "death": {
+        "date": "1711-09-15",
+        "date_raw": "15 September 1711",
+        "location": "Shrewsbury, Monmouth, New Jersey, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line11_howland"
+      ],
+      "generation": 11,
+      "notable_details": [
+        {
+          "text": "GRANDDAUGHTER of Mayflower passenger John Howland"
+        },
+        {
+          "text": "Born in Duxbury, Plymouth Colony — near the original Plymouth settlement"
+        },
+        {
+          "text": "Eldest documented child of John Howland Jr"
+        },
+        {
+          "text": "Migrated from Plymouth Colony (Massachusetts) to Shrewsbury (New Jersey) with husband Jedediah Allen"
+        },
+        {
+          "text": "Both she and husband Jedediah died in Shrewsbury, NJ in 1711 — she survived him by 8 months"
+        },
+        {
+          "text": "Her granddaughter Rebecca Adams Allen married into the Sharp family in the same town of Shrewsbury"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Colonial Families of the USA, 1607-1775"
+        },
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "Mayflower Deeds and Probates, 1600-1850"
+        }
+      ]
+    },
+    {
+      "id": "a58caa4f-d2f8-413f-a27e-86c78f84dfc3",
+      "name": "John Howland Jr",
+      "given": "John",
+      "surname": "Howland",
+      "suffix": "Jr",
+      "ancestry_person_id": "292747813455",
+      "birth": {
+        "date": "1627-04-24",
+        "date_raw": "24 April 1627",
+        "location": "Plymouth, Plymouth County, Massachusetts, USA"
+      },
+      "death": {
+        "date": "1704-01-01",
+        "date_raw": "1 January 1704",
+        "location": "Barnstable, Barnstable County, Massachusetts, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line11_howland"
+      ],
+      "generation": 12,
+      "notable_details": [
+        {
+          "text": "FIRST GENERATION born in Plymouth Colony to Mayflower passenger John Howland"
+        },
+        {
+          "text": "Born just 7 years after the Mayflower landing (1620)"
+        },
+        {
+          "text": "Eldest son of John Howland and Elizabeth Tilley"
+        },
+        {
+          "text": "Lived in Barnstable, Cape Cod — buried in Plymouth"
+        },
+        {
+          "text": "10 documented children, including Elizabeth who migrated to New Jersey"
+        },
+        {
+          "text": "Lived to age 76"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "Mayflower Deeds and Probates, 1600-1850"
+        },
+        {
+          "title": "Alabama, U.S., Surname Files Expanded, 1702-1981"
+        }
+      ]
+    },
+    {
+      "id": "7fa69ad5-cd6f-4609-9119-845d7dde57ba",
+      "name": "John Howland",
+      "given": "John",
+      "surname": "Howland",
+      "ancestry_person_id": "292747973253",
+      "birth": {
+        "date": "1592",
+        "location": "Fenstanton, Huntingdonshire District, Cambridgeshire, England"
+      },
+      "death": {
+        "date": "abt 23 Feb 1672/1673",
+        "date_raw": "Abt 23 Feb 1672/1673",
+        "location": "Rocky Nook, Kingston, Massachusetts, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line11_howland"
+      ],
+      "generation": 13,
+      "notable_details": [
+        {
+          "text": "MAYFLOWER PASSENGER — arrived Plymouth Colony 1620"
+        },
+        {
+          "text": "SECOND CONFIRMED MAYFLOWER LINE for Darrell Testerman (first is Edward Doty Sr in line5_doty)"
+        },
+        {
+          "text": "Famous incident: fell overboard during the Mayflower crossing and was rescued by grabbing a halyard"
+        },
+        {
+          "text": "Married Elizabeth Tilley, also a Mayflower passenger (daughter of John Tilley)"
+        },
+        {
+          "text": "10 documented children — became one of the most prolific Mayflower families"
+        },
+        {
+          "text": "Lived to approximately age 80 — one of the longest-lived Mayflower passengers"
+        },
+        {
+          "text": "Prominent Plymouth Colony citizen — served as Assistant to the Governor"
+        },
+        {
+          "text": "Wife Elizabeth Tilley was orphaned on the Mayflower voyage (both parents died first winter)"
+        },
+        {
+          "text": "Buried in Plymouth — the colony he helped found"
+        },
+        {
+          "text": "Descent confirmed through: Howland → Howland Jr → Elizabeth Howland (m. Allen, NJ) → Judah Allen → Rebecca Adams Allen (m. Sharp) → John Sharp → Soloman Sharp → Mary 'Dolly' Sharp → Martha Keziah Antrim → Sarah Catherine Shroyer → Matilda Fiscus → Darrell's line"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Colonial Families of the USA, 1607-1775"
+        },
+        {
+          "title": "Mayflower Births and Deaths, Vol. 1 and 2"
+        },
+        {
+          "title": "Mayflower Deeds and Probates, 1600-1850"
+        },
+        {
+          "title": "Pennsylvania, U.S., Society of Mayflower Descendants Applications, 1911-1929"
+        },
+        {
+          "title": "Rhode Island, U.S., Vital Extracts, 1636-1899"
+        }
+      ]
+    },
+    {
+      "id": "0712129e-3a1f-4112-955f-c12437c40a54",
+      "name": "Margaret Howland",
+      "given": "Margaret",
+      "surname": "Howland",
+      "gender": "female",
+      "lineages": [
+        "line11_howland"
+      ]
+    },
+    {
+      "id": "a62cf58c-4bc9-4f38-9679-b172d8a25df2",
+      "name": "Mary Lee Howland",
+      "given": "Mary Lee",
+      "surname": "Howland",
+      "ancestry_person_id": "292747813456",
+      "birth": {
+        "date": "1630"
+      },
+      "death": {
+        "date": "1693-05-06",
+        "date_raw": "6 May 1693",
+        "location": "Barnstable, Barnstable County, Massachusetts, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line11_howland",
+        "line11_howland.additionalAncestors_howland"
+      ],
+      "generation": 12,
+      "notable_details": [
+        {
+          "text": "Wife of John Howland Jr"
+        },
+        {
+          "text": "Also known as 'Mary Lee Howland'"
+        },
+        {
+          "text": "Married 26 Oct 1651"
+        },
+        {
+          "text": "Mother of Elizabeth Howland who migrated to New Jersey"
+        }
+      ]
+    },
+    {
+      "id": "99b6ecde-8a8b-421e-8e72-60b836ef717c",
+      "name": "Zeruiah Paine",
+      "given": "Zeruiah",
+      "surname": "Paine",
+      "ancestry_person_id": "292549445136",
+      "birth": {
+        "date": "1728",
+        "location": "Woodbridge, Middlesex, New Jersey"
+      },
+      "death": {
+        "date": "1766",
+        "location": "Woodbridge, Middlesex, New Jersey"
+      },
+      "gender": "female",
+      "lineages": [
+        "line11_howland",
+        "line11_howland.additionalAncestors_howland"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Died when son Soloman Sharp was only 1 year old"
+        },
+        {
+          "text": "Paine surname — possible connection to other colonial Paine families"
+        }
+      ]
+    },
+    {
+      "id": "e946c355-cb26-40cd-a7eb-3f72bed79f7a",
+      "name": "John Sharp",
+      "given": "John",
+      "surname": "Sharp",
+      "ancestry_person_id": "292549587207",
+      "birth": {
+        "date": "1727-12-25",
+        "date_raw": "25 Dec 1727",
+        "location": "New Jersey, USA"
+      },
+      "death": {
+        "date": "1774",
+        "location": "Woodbridge, Middlesex, New Jersey, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line11_howland"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Born Christmas Day 1727 in New Jersey"
+        },
+        {
+          "text": "Woodbridge, Middlesex County — colonial New Jersey Quaker/dissenter community"
+        },
+        {
+          "text": "Father William Sharp died when John was 21"
+        },
+        {
+          "text": "Wife Zeruiah Paine died when their son Soloman was only 1 year old"
+        },
+        {
+          "text": "Siblings include Allen Sharp (named after mother's maiden name)"
+        }
+      ]
+    },
+    {
+      "id": "8319de8d-c239-4743-8ce2-5150dc7a1de6",
+      "name": "Soloman Sharp",
+      "given": "Soloman",
+      "surname": "Sharp",
+      "ancestry_person_id": "292549429534",
+      "birth": {
+        "date": "1765-10-10",
+        "date_raw": "10 October 1765",
+        "location": "New Jersey, USA"
+      },
+      "death": {
+        "date": "1845-03-20",
+        "date_raw": "20 March 1845",
+        "location": "Lees Creek, Clinton, Ohio, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas",
+        "line11_howland"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Born in New Jersey, orphaned young — father died 1774, mother died 1766"
+        },
+        {
+          "text": "Migrated from New Jersey to Kentucky (Bourbon/Mason/Mercer counties) to Clinton County, Ohio"
+        },
+        {
+          "text": "Settled in Lees Creek, Clinton County — a Quaker settlement area"
+        },
+        {
+          "text": "Father of Mary 'Dolly' Sharp (line10 Gen 3) — the bridge to the Antrim-Shroyer-Fiscus chain"
+        },
+        {
+          "text": "Lived to age 79"
+        }
+      ]
+    },
+    {
+      "id": "62cb3359-4802-45a2-b6dc-12241d9f31e4",
+      "name": "William Sharp",
+      "given": "William",
+      "surname": "Sharp",
+      "ancestry_person_id": "292551190144",
+      "birth": {
+        "date": "1696",
+        "location": "Burlington, New Jersey, USA"
+      },
+      "death": {
+        "date": "1749-04",
+        "date_raw": "April 1749",
+        "location": "Woodbridge, Middlesex, New Jersey, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line11_howland",
+        "line11_howland.additionalAncestors_howland"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Born Burlington, NJ — married Rebecca Adams Allen in Shrewsbury, NJ"
+        },
+        {
+          "text": "Baptized in Sussex, England — family had transatlantic connections"
+        },
+        {
+          "text": "Father also named William Sharp; mother's maiden name was Paine"
+        }
+      ]
+    },
+    {
+      "id": "bd6dac09-3897-48b3-9f18-2c7afe3c2e22",
+      "name": "Elizabeth Tilley",
+      "given": "Elizabeth",
+      "surname": "Tilley",
+      "ancestry_person_id": "292747973254",
+      "birth": {
+        "date": "1607"
+      },
+      "death": {
+        "date": "1686-12-21",
+        "date_raw": "21 December 1686",
+        "location": "Swansea, Bristol County, Massachusetts, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line11_howland",
+        "line11_howland.additionalAncestors_howland"
+      ],
+      "generation": 13,
+      "notable_details": [
+        {
+          "text": "ALSO A MAYFLOWER PASSENGER — makes both spouses Mayflower arrivals"
+        },
+        {
+          "text": "Daughter of John Tilley, also a Mayflower passenger"
+        },
+        {
+          "text": "Orphaned during the first winter at Plymouth — both parents died"
+        },
+        {
+          "text": "Married John Howland ~1623"
+        },
+        {
+          "text": "Lived to approximately age 79"
+        },
+        {
+          "text": "Died in Swansea, Bristol County, Massachusetts"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "type": "parent_child",
+      "person1_id": "e946c355-cb26-40cd-a7eb-3f72bed79f7a",
+      "person2_id": "8319de8d-c239-4743-8ce2-5150dc7a1de6",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "99b6ecde-8a8b-421e-8e72-60b836ef717c",
+      "person2_id": "8319de8d-c239-4743-8ce2-5150dc7a1de6",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "62cb3359-4802-45a2-b6dc-12241d9f31e4",
+      "person2_id": "e946c355-cb26-40cd-a7eb-3f72bed79f7a",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "9436b056-49aa-45fa-825b-ba6f7e891044",
+      "person2_id": "e946c355-cb26-40cd-a7eb-3f72bed79f7a",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "e946c355-cb26-40cd-a7eb-3f72bed79f7a",
+      "person2_id": "2462bb94-e91e-4639-a367-97e4a43e8f94"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "c0401e7a-7d65-4011-899a-8c71db7ed86e",
+      "person2_id": "9436b056-49aa-45fa-825b-ba6f7e891044",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "8010d39a-9db6-4473-9e4e-a0aa55c4d0a0",
+      "person2_id": "9436b056-49aa-45fa-825b-ba6f7e891044",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "9436b056-49aa-45fa-825b-ba6f7e891044",
+      "person2_id": "0848dc02-5f5d-408e-bf1d-692cf317fee4",
+      "marriage_date": "1722-05-12",
+      "marriage_location": "Shrewsbury, Monmouth, New Jersey, USA"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "c473b042-203f-49cc-8987-d2a9ff684a3e",
+      "person2_id": "c0401e7a-7d65-4011-899a-8c71db7ed86e",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "9a74b56c-4430-405b-8a95-08d2f5f115b8",
+      "person2_id": "c0401e7a-7d65-4011-899a-8c71db7ed86e",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "a58caa4f-d2f8-413f-a27e-86c78f84dfc3",
+      "person2_id": "9a74b56c-4430-405b-8a95-08d2f5f115b8",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "a62cf58c-4bc9-4f38-9679-b172d8a25df2",
+      "person2_id": "9a74b56c-4430-405b-8a95-08d2f5f115b8",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "9a74b56c-4430-405b-8a95-08d2f5f115b8",
+      "person2_id": "d85333a3-5544-4c19-be9a-1a98d930ec68",
+      "marriage_date": "1669"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "7fa69ad5-cd6f-4609-9119-845d7dde57ba",
+      "person2_id": "a58caa4f-d2f8-413f-a27e-86c78f84dfc3",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "bd6dac09-3897-48b3-9f18-2c7afe3c2e22",
+      "person2_id": "a58caa4f-d2f8-413f-a27e-86c78f84dfc3",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "a58caa4f-d2f8-413f-a27e-86c78f84dfc3",
+      "person2_id": "8ab0fc53-da60-40f2-b04f-7da1f215af59",
+      "marriage_date": "1651-10-26"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "0712129e-3a1f-4112-955f-c12437c40a54",
+      "person2_id": "7fa69ad5-cd6f-4609-9119-845d7dde57ba",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "7fa69ad5-cd6f-4609-9119-845d7dde57ba",
+      "person2_id": "27127069-c4e3-453a-b72d-00f072a04a4c",
+      "marriage_date": "1623"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "62cb3359-4802-45a2-b6dc-12241d9f31e4",
+      "person2_id": "99b6ecde-8a8b-421e-8e72-60b836ef717c"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "8010d39a-9db6-4473-9e4e-a0aa55c4d0a0",
+      "person2_id": "62cb3359-4802-45a2-b6dc-12241d9f31e4"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "c473b042-203f-49cc-8987-d2a9ff684a3e",
+      "person2_id": "8010d39a-9db6-4473-9e4e-a0aa55c4d0a0"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "a62cf58c-4bc9-4f38-9679-b172d8a25df2",
+      "person2_id": "c473b042-203f-49cc-8987-d2a9ff684a3e"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "bd6dac09-3897-48b3-9f18-2c7afe3c2e22",
+      "person2_id": "a62cf58c-4bc9-4f38-9679-b172d8a25df2"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "6bdf12fa-2af5-4510-bbd2-817fc463ee6e",
+      "person2_id": "f768909c-2412-4ed9-b54c-78ce7af15483"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "1f07e05e-fcb2-4b39-8453-af1053ed4393",
+      "person2_id": "6bdf12fa-2af5-4510-bbd2-817fc463ee6e"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "881d6446-c094-4ecc-b48a-b0eca1124f85",
+      "person2_id": "1f07e05e-fcb2-4b39-8453-af1053ed4393"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "acf07472-ef88-44f1-a728-1347c1a0436e",
+      "person2_id": "881d6446-c094-4ecc-b48a-b0eca1124f85"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "8ec4d481-cdaf-48f7-92a6-d830c7b08a64",
+      "person2_id": "acf07472-ef88-44f1-a728-1347c1a0436e"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "130ce783-8d10-4047-a9bc-65078611f1b9",
+      "person2_id": "8ec4d481-cdaf-48f7-92a6-d830c7b08a64"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "49f53532-2b9b-44e2-ae02-61ba78dd9f2f",
+      "person2_id": "130ce783-8d10-4047-a9bc-65078611f1b9"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "4b19be85-7196-4df3-a0b1-6af7fd3db328",
+      "person2_id": "49f53532-2b9b-44e2-ae02-61ba78dd9f2f"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "7fa69ad5-cd6f-4609-9119-845d7dde57ba",
+      "person2_id": "a62cf58c-4bc9-4f38-9679-b172d8a25df2"
+    }
+  ]
+}

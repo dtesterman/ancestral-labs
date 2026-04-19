@@ -1,0 +1,1423 @@
+{
+  "focus": "Chesapeake Draws wave narrative - Gilbert, Langston, Harrison, Tipton colonial Virginia/Maryland immigrant lines 1619-1668",
+  "generated_at": "2026-04-01T20:51:28.580586+00:00",
+  "stats": {
+    "total_persons_in_tree": 155,
+    "total_relationships_in_tree": 131,
+    "persons_in_payload": 20,
+    "relationships_in_payload": 16
+  },
+  "persons": [
+    {
+      "id": "4ec8f91b-0fca-47cc-b4f6-993c20300a79",
+      "name": "Jonathan Tipton (Pilgrim)",
+      "given": "Jonathan Tipton",
+      "surname": "(Pilgrim)",
+      "ancestry_person_id": "292601516053",
+      "birth": {
+        "date": "1659-03-25",
+        "date_raw": "25 March 1659",
+        "location": "Shropshire, England (lived in Kingston, Jamaica)"
+      },
+      "death": {
+        "date": "1757-01-21",
+        "date_raw": "21 January 1757",
+        "location": "St James Parish, Anne Arundel County, Maryland, USA"
+      },
+      "lineages": [
+        "line6_tipton"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "Immigrant from England — lived to approximately age 97"
+        },
+        {
+          "text": "Father Edward Tipton arrived in Maryland on the ship 'Friendship' in 1668"
+        },
+        {
+          "text": "Parents: Edward Tipton (1617-1688) and Amy Phillips (1617-1688) — both died October 1688"
+        },
+        {
+          "text": "Married Sarah Pearce (1665-1709) in 1692 at Herring Creek, Anne Arundel County, MD"
+        },
+        {
+          "text": "One known son: Col. Jonathan 'John' Tipton II (1699-1779)"
+        },
+        {
+          "text": "Wife Sarah Pearce died 15 Dec 1709 in Anne Arundel County, MD"
+        },
+        {
+          "text": "Siblings: Thomas (1638-1682), Samuel (1640-1693), Edward (1650-1717) — all born in Shropshire, England"
+        },
+        {
+          "text": "Residence: North Carolina recorded"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "U.S. and International Marriage Records, 1560-1900"
+        },
+        {
+          "title": "U.S., Revolutionary War Pension and Bounty-Land Warrant Application Files, 1800-1900"
+        }
+      ]
+    },
+    {
+      "id": "dd560b1a-d98b-4bd5-afcb-cd74b98fdc5a",
+      "name": "Rebecca A Gauntt Coate",
+      "given": "Rebecca A Gauntt",
+      "surname": "Coate",
+      "birth": {
+        "date": "1776"
+      },
+      "death": {
+        "date": "1816"
+      },
+      "lineages": [
+        "line3_gilbert"
+      ],
+      "generation": 5
+    },
+    {
+      "id": "2c4b679e-e045-4870-bf30-4e2279823bda",
+      "name": "Cary Gilbert Sr",
+      "given": "Cary",
+      "surname": "Gilbert",
+      "suffix": "Sr",
+      "ancestry_person_id": "292540978504",
+      "birth": {
+        "date": "1793-08-10",
+        "date_raw": "10 Aug 1793",
+        "location": "Newberry, South Carolina"
+      },
+      "death": {
+        "date": "1865-05-23",
+        "date_raw": "23 May 1865",
+        "location": "Giles County, Tennessee"
+      },
+      "lineages": [
+        "line3_gilbert"
+      ],
+      "generation": 4,
+      "notable_details": [
+        {
+          "text": "Sons of American Revolution membership applications on file"
+        },
+        {
+          "text": "Confirmed slaveholder - 1850 and 1860 Slave Schedules"
+        },
+        {
+          "text": "Died weeks after Civil War ended"
+        },
+        {
+          "text": "Migration: Newberry South Carolina → Giles County Tennessee"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sons of American Revolution membership applications"
+        },
+        {
+          "title": "1850 Slave Schedules"
+        },
+        {
+          "title": "1860 Slave Schedules"
+        },
+        {
+          "title": "Probate records"
+        }
+      ]
+    },
+    {
+      "id": "5118d682-76b4-4170-b721-5bf3b4399553",
+      "name": "Clarence Lawrence Gilbert",
+      "given": "Clarence Lawrence",
+      "surname": "Gilbert",
+      "ancestry_person_id": "292540790069",
+      "birth": {
+        "date": "1903-12-29",
+        "date_raw": "29 Dec 1903",
+        "location": "Nocona, Montague, Texas"
+      },
+      "death": {
+        "date": "1986-01-07",
+        "date_raw": "7 Jan 1986",
+        "location": "Claremore, Rogers, Oklahoma"
+      },
+      "lineages": [
+        "line3_gilbert"
+      ],
+      "generation": 2,
+      "notable_details": [
+        {
+          "text": "WWII draft card on file"
+        },
+        {
+          "text": "Lost mother at age 6"
+        },
+        {
+          "text": "Lost father at age 18"
+        },
+        {
+          "text": "7 children"
+        },
+        {
+          "text": "Married Ada Alice Poynor 1922 (died 1943)"
+        },
+        {
+          "text": "Second wife: Maude Ellen Odle Royal Gilbert"
+        }
+      ],
+      "sources": [
+        {
+          "title": "WWII draft card"
+        }
+      ]
+    },
+    {
+      "id": "139e0f68-5115-4982-bdf7-67d3887e336d",
+      "name": "Lewis Calvin Gilbert",
+      "given": "Lewis Calvin",
+      "surname": "Gilbert",
+      "ancestry_person_id": "292540871934",
+      "birth": {
+        "date": "1857-10-16",
+        "date_raw": "16 Oct 1857",
+        "location": "Limestone County, Alabama"
+      },
+      "death": {
+        "date": "1922-05-03",
+        "date_raw": "3 May 1922",
+        "location": "Sulphur, Murray, Oklahoma"
+      },
+      "lineages": [
+        "line3_gilbert"
+      ],
+      "generation": 2,
+      "notable_details": [
+        {
+          "text": "Migration: Alabama → Texas → Oklahoma"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1860 Slave Schedules"
+        },
+        {
+          "title": "WWI draft"
+        }
+      ]
+    },
+    {
+      "id": "e12fa247-d65f-4214-8530-24791baabe66",
+      "name": "Thomas Gilbert",
+      "given": "Thomas",
+      "surname": "Gilbert",
+      "birth": {
+        "date": "1773"
+      },
+      "death": {
+        "date": "1835"
+      },
+      "lineages": [
+        "line3_gilbert"
+      ],
+      "generation": 5
+    },
+    {
+      "id": "e41d2e81-77d9-419f-9a04-62b959cd0884",
+      "name": "Thomas Henry \"Harry\" Gilbert",
+      "given": "Thomas Henry Harry",
+      "surname": "Gilbert",
+      "ancestry_person_id": "292540977143",
+      "birth": {
+        "date": "1823-03-24",
+        "date_raw": "24 Mar 1823",
+        "location": "Newberry, South Carolina"
+      },
+      "death": {
+        "date": "1893-04-18",
+        "date_raw": "18 Apr 1893",
+        "location": "Kaufman, Texas"
+      },
+      "lineages": [
+        "line3_gilbert"
+      ],
+      "generation": 3,
+      "notable_details": [
+        {
+          "text": "Confirmed slaveholder - 1850 and 1860 Slave Schedules"
+        },
+        {
+          "text": "Brother Hugh killed at Battle of Atlanta 1864"
+        },
+        {
+          "text": "Brother David - Private 50th Alabama Infantry CSA"
+        },
+        {
+          "text": "Migration: South Carolina → Giles County Tennessee → Limestone County Alabama → Kaufman Texas"
+        },
+        {
+          "text": "1867 Alabama Voter Registration on file"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1850 Slave Schedules"
+        },
+        {
+          "title": "1860 Slave Schedules"
+        },
+        {
+          "title": "1867 Alabama Voter Registration"
+        }
+      ]
+    },
+    {
+      "id": "d1254ff6-b090-435c-b8bf-0da0555c06b8",
+      "name": "Capt Burr Harrison",
+      "given": "Capt Burr",
+      "surname": "Harrison",
+      "ancestry_person_id": "292541013375",
+      "birth": {
+        "date": "1738-09-20",
+        "date_raw": "20 September 1738",
+        "location": "Quantico, Prince William County, Virginia, USA"
+      },
+      "death": {
+        "date": "1822-08-18",
+        "date_raw": "18 August 1822",
+        "location": "Chester, South Carolina"
+      },
+      "lineages": [
+        "line8_harrison"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Captain — SAR (Sons of the American Revolution) membership applications on file"
+        },
+        {
+          "text": "Born Quantico, Prince William County, Virginia; died Chester, South Carolina at age 83"
+        },
+        {
+          "text": "Married Elizabeth Dargan (1738-1825) in 1766 at Sumter, Chester Co., South Carolina"
+        },
+        {
+          "text": "Remarried same wife 5 Jul 1821 in Lewis, Kentucky (renewal or legal correction at age 82)"
+        },
+        {
+          "text": "Father: Thomas Harrison IV (1704-1774); Mother: Ann 'Betty' Grayson Quarles (1700-1774)"
+        },
+        {
+          "text": "Additional parent relationship: Mary Ann Grayson (1710-1750)"
+        },
+        {
+          "text": "Mother Ann died same year as father — both 1774"
+        },
+        {
+          "text": "Mother Mary Ann Grayson died 1750 when Burr was 12"
+        },
+        {
+          "text": "16 children spanning 32 years (1758-1790)"
+        },
+        {
+          "text": "1760: Rental Rolls, Prince William, Virginia"
+        },
+        {
+          "text": "1790 Census: Fairfield, South Carolina"
+        },
+        {
+          "text": "1820 Census: Fairfield, South Carolina"
+        },
+        {
+          "text": "Migration: Prince William County VA → Chester/Fairfield County SC"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1790 United States Federal Census"
+        },
+        {
+          "title": "1820 United States Federal Census"
+        },
+        {
+          "title": "Alabama, U.S., Surname Files Expanded, 1702-1981"
+        },
+        {
+          "title": "American Genealogical-Biographical Index (AGBI)"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+        },
+        {
+          "title": "Kentucky, U.S., Compiled Marriages, 1802-1850"
+        },
+        {
+          "title": "New York, U.S., Death Newspaper Extracts, 1801-1890 (Barber Collection)"
+        },
+        {
+          "title": "North America, Family Histories, 1500-2000"
+        },
+        {
+          "title": "U.S. and International Marriage Records, 1560-1900"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "U.S., Newspaper Extractions from the Northeast, 1704-1930"
+        },
+        {
+          "title": "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+        },
+        {
+          "title": "Virginia, U.S., Compiled Census and Census Substitutes Index, 1800-1890"
+        },
+        {
+          "title": "Virginia, U.S., Select Marriages, 1785-1940"
+        }
+      ]
+    },
+    {
+      "id": "f605628f-dc7d-47ea-a6d0-8de3056dc087",
+      "name": "Colonel Burr Harrison",
+      "given": "Colonel Burr",
+      "surname": "Harrison",
+      "ancestry_person_id": "292541795984",
+      "birth": {
+        "date": "1637-12-28",
+        "date_raw": "28 December 1637",
+        "location": "Westminster, London, England"
+      },
+      "death": {
+        "date": "1706-12-08",
+        "date_raw": "8 December 1706",
+        "location": "Stafford, Stafford, Virginia, United States"
+      },
+      "lineages": [
+        "line8_harrison"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Colonel — Colonial military officer in Virginia"
+        },
+        {
+          "text": "IMMIGRANT — born Westminster, London, England; died Stafford County, Virginia"
+        },
+        {
+          "text": "Colonial Families of the USA, 1607-1775 records on file"
+        },
+        {
+          "text": "Married Sarah Frances Burdette (1642-1698) in 1664"
+        },
+        {
+          "text": "Father: Cuthbert Harrison (1618-1699, Acaster Selby, North Yorkshire, England); Mother: Susannah Burr (1614-1668, London, England)"
+        },
+        {
+          "text": "Brother: Thomas (William) Harrison (MARRIED INDIANS) (1647-1716) — noted for marrying into Native American communities"
+        },
+        {
+          "text": "One known son: Thomas Harrison (1665-1746)"
+        },
+        {
+          "text": "Wife Sarah died 1698 when Burr was 61"
+        },
+        {
+          "text": "Father Cuthbert survived to 1699 in Prince William County, Virginia — died at 81"
+        },
+        {
+          "text": "Burial: Prince William County, Virginia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Colonial Families of the USA, 1607-1775"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "U.S. and International Marriage Records, 1560-1900"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "43188bc7-4069-49a2-8f67-17fc7bc7bdf2",
+      "name": "Jonathan \"John\" H Harrison",
+      "given": "Jonathan John H",
+      "surname": "Harrison",
+      "ancestry_person_id": "292541012553",
+      "birth": {
+        "date": "1816-02-14",
+        "date_raw": "14 February 1816",
+        "location": "Alabama, USA"
+      },
+      "death": {
+        "date": "1872-09-24",
+        "date_raw": "24 September 1872",
+        "location": "Kaufman County, Texas"
+      },
+      "lineages": [
+        "line8_harrison"
+      ],
+      "generation": 4,
+      "notable_details": [
+        {
+          "text": "Born in Alabama; died in Kaufman County, Texas"
+        },
+        {
+          "text": "Married Caroline E Ann Ragsdale (1818-1880) on 23 Jun 1842 in Noxubee, Mississippi"
+        },
+        {
+          "text": "Father: Mordecai Harrison (1789-1853); Mother: Susannah Allston Austin (1791-1858)"
+        },
+        {
+          "text": "Brother: Thomas Glenn Harrison (1828-1892, Macon MS → Meridian MS)"
+        },
+        {
+          "text": "Brother: Burr J Harrison (1809-1860)"
+        },
+        {
+          "text": "9 children: Elizabeth (1844), Benjamin C (1849), Susan F (1850), Joseph (1855), Lucinda Caroline (1857), Jennie (1860), Mollie Telitha (1864), Mollie (Mary) Elizabeth (1864), James Roscoe Sr (1884)"
+        },
+        {
+          "text": "Father Mordecai died 1853 in Mississippi"
+        },
+        {
+          "text": "1845 Census: Noxubee, Mississippi"
+        },
+        {
+          "text": "1850 Census: Noxubee, Mississippi"
+        },
+        {
+          "text": "1860 Census: District No. 5, Noxubee, Mississippi"
+        },
+        {
+          "text": "Migration: Alabama → Noxubee County MS → Kaufman County TX"
+        },
+        {
+          "text": "Burial: Kaufman, Kaufman County, Texas"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "Alabama, U.S., County Marriage Records, 1805-1967"
+        },
+        {
+          "title": "Ancestry Family Trees"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Mississippi, U.S., Compiled Census and Census Substitutes Index, 1805-1890"
+        },
+        {
+          "title": "Mississippi, U.S., Compiled Marriage Index, 1776-1935"
+        },
+        {
+          "title": "Mississippi, U.S., Compiled Marriages, 1826-1900"
+        },
+        {
+          "title": "Mississippi, U.S., State and Territorial Census Collection, 1792-1866"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "d37d7630-b129-41ea-8216-a2bdace4e47d",
+      "name": "Mollie (Mary) Elizabeth Harrison",
+      "given": "Mollie (Mary) Elizabeth",
+      "surname": "Harrison",
+      "ancestry_person_id": "292541012533",
+      "birth": {
+        "date": "1864-12-13",
+        "date_raw": "13 December 1864",
+        "location": "Noxubee County, Mississippi, USA"
+      },
+      "death": {
+        "date": "1910-01-25",
+        "date_raw": "25 January 1910",
+        "location": "Murray County, Oklahoma, USA"
+      },
+      "lineages": [
+        "line8_harrison"
+      ],
+      "generation": 3,
+      "notable_details": [
+        {
+          "text": "Connection point: married Lewis Calvin Gilbert (292540871934) in 1888 in Texas"
+        },
+        {
+          "text": "Mother of Clarence Lawrence Gilbert (1903-1986, line3 Gen 1 — Darrell's maternal grandfather)"
+        },
+        {
+          "text": "Also known as: Mary 'Molly' Elizabeth Harrison, Mary Emma Harrison, Mollie Eliza Harrison"
+        },
+        {
+          "text": "Father: Jonathan 'John' H Harrison (1816-1872); Mother: Caroline E Ann Ragsdale (1818-1880)"
+        },
+        {
+          "text": "Father died 1872 when Mollie was 7 — in Kaufman County, Texas"
+        },
+        {
+          "text": "Mother died 1880 when Mollie was 15"
+        },
+        {
+          "text": "8 children with Lewis Calvin Gilbert: Carrie Lena (1889), Knox (1891), Rex (1892), Carey Marcus 'Bud' (1894), George (1897), Rena Mae (1901), Clarence Lawrence (1903), Zula V (1905)"
+        },
+        {
+          "text": "Sister: Lucinda Caroline Harrison (1857-1935, also went to Kaufman TX)"
+        },
+        {
+          "text": "1880 Census: Precinct 1, Kaufman, Texas — single, listed as daughter"
+        },
+        {
+          "text": "1900 Census: Nocona, Montague, Texas — married"
+        },
+        {
+          "text": "Died age 45 in Murray County, Oklahoma"
+        },
+        {
+          "text": "Burial: Drake, Murray County, Oklahoma"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "1900 United States Federal Census"
+        },
+        {
+          "title": "Ancestry Family Trees"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "6ac8fdc4-a6fd-4d0b-87ef-c76212f17575",
+      "name": "Mordecai Harrison",
+      "given": "Mordecai",
+      "surname": "Harrison",
+      "ancestry_person_id": "292541012580",
+      "birth": {
+        "date": "abt 1789",
+        "location": "Chester County, South Carolina"
+      },
+      "death": {
+        "date": "1853",
+        "location": "Mississippi, USA"
+      },
+      "lineages": [
+        "line8_harrison"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Born Chester County, South Carolina; died in Mississippi"
+        },
+        {
+          "text": "Wife: Susannah Allston Austin (1791-1858)"
+        },
+        {
+          "text": "Father: Capt Burr Harrison (1738-1822); Mother: Elizabeth Dargan (1738-1825)"
+        },
+        {
+          "text": "Brother: Benjamin Thomas Harrison (1763-1837)"
+        },
+        {
+          "text": "Brother: Jonathan Harrison (1774-1851)"
+        },
+        {
+          "text": "Sisters include: Mary (1758), Catherine (1770), Rebecca Dargan (1770), Narcissa (1770), Susannah Gibson (1771), Sophia (1776), Frances Narcissa (1784), Ann 'Nancy' (1784)"
+        },
+        {
+          "text": "Sons: Burr J (1809), Jonathan 'John' H (1816), Thomas Glenn (1828)"
+        },
+        {
+          "text": "Daughter: Elizabeth Harrison (1811-1878)"
+        },
+        {
+          "text": "1810 Census: Chester, Chester County, South Carolina"
+        },
+        {
+          "text": "1845 Census: Noxubee, Mississippi"
+        },
+        {
+          "text": "1850 Census: Noxubee, Mississippi"
+        },
+        {
+          "text": "Migration: Chester County SC → Noxubee County MS"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1810 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Mississippi, U.S., Compiled Census and Census Substitutes Index, 1805-1890"
+        },
+        {
+          "title": "Mississippi, U.S., State and Territorial Census Collection, 1792-1866"
+        }
+      ]
+    },
+    {
+      "id": "9e2e11e6-3c16-4eb4-bd62-f7c4ecd4c2c4",
+      "name": "Thomas Harrison IV",
+      "given": "Thomas",
+      "surname": "Harrison",
+      "suffix": "IV",
+      "ancestry_person_id": "292541013598",
+      "birth": {
+        "date": "1704",
+        "location": "Chappawamsie, Stafford County, Virginia"
+      },
+      "death": {
+        "date": "1774-01-25",
+        "date_raw": "25 January 1774",
+        "location": "Stafford County, Virginia, United States of America"
+      },
+      "lineages": [
+        "line8_harrison"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "SAR membership applications on file — American Revolution-era patriot"
+        },
+        {
+          "text": "Born Chappawamsie (Chopawamsic), Stafford County, Virginia"
+        },
+        {
+          "text": "Two wives: Mary Ann Grayson (1710-1750) and Ann 'Betty' Grayson Quarles (1700-1774)"
+        },
+        {
+          "text": "Father: Thomas Harrison (1665-1746); Mother: Sophia C. Short (1674-1749)"
+        },
+        {
+          "text": "Brother: Cuthbert Harrison (1712-1771, Prince William County VA)"
+        },
+        {
+          "text": "Son: Capt Burr Harrison (1738-1822)"
+        },
+        {
+          "text": "Daughter: Elizabeth Reynoldson"
+        },
+        {
+          "text": "Burial: Prince William County, Virginia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "England & Wales, Christening Index, 1530-1980"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+        }
+      ]
+    },
+    {
+      "id": "c9a65203-cf72-4be1-815a-8e6300ebb90e",
+      "name": "Thomas Harrison",
+      "given": "Thomas",
+      "surname": "Harrison",
+      "ancestry_person_id": "292541247543",
+      "birth": {
+        "date": "1665-09-07",
+        "date_raw": "7 September 1665",
+        "location": "Stafford County, Virginia, United States of America"
+      },
+      "death": {
+        "date": "1746-08-13",
+        "date_raw": "13 August 1746",
+        "location": "Stafford County, Virginia, United States of America"
+      },
+      "lineages": [
+        "line8_harrison"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Born and died in Stafford County, Virginia — lifelong colonial Virginian"
+        },
+        {
+          "text": "Married Sophia C. Short (1674-1749) in 1683 at Stony Point, Stafford County, Virginia"
+        },
+        {
+          "text": "Father: Colonel Burr Harrison (1637-1706); Mother: Sarah Frances Burdette (1642-1698)"
+        },
+        {
+          "text": "Sons: Thomas Harrison IV (1704-1774), Cuthbert Harrison (1712-1771)"
+        },
+        {
+          "text": "Lived to age 80"
+        },
+        {
+          "text": "Colonial Families of the USA, 1607-1775 records on file"
+        },
+        {
+          "text": "Burial: Prince William County, Virginia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Colonial Families of the USA, 1607-1775"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "cbeda0d8-e684-4f8f-8851-5f5dbc4a6810",
+      "name": "Edward Tipton (IMMIGRANT - 1668 \"Friendship\" in MD)",
+      "given": "Edward Tipton (IMMIGRANT - 1668 Friendship in",
+      "surname": "MD)",
+      "ancestry_person_id": "292601516589",
+      "birth": {
+        "date": "1617-01-25",
+        "date_raw": "25 January 1617",
+        "location": "Pontesbury, Shropshire, England"
+      },
+      "death": {
+        "date": "1688-10-25",
+        "date_raw": "25 October 1688",
+        "location": "Northumberland County, Virginia, USA"
+      },
+      "lineages": [
+        "line6_tipton"
+      ],
+      "generation": 11,
+      "notable_details": [
+        {
+          "text": "IMMIGRANT — arrived in Maryland aboard the ship 'Friendship' in 1668"
+        },
+        {
+          "text": "Orphaned as an infant — father Richardus Tipton died 15 Dec 1617, mother Joyce Lyster died 6 Dec 1617 (both within months of Edward's birth)"
+        },
+        {
+          "text": "Parents: Richardus Tipton (1572-1617) and Joyce Lyster (1575-1617), both of Pontesbury, Shropshire, England"
+        },
+        {
+          "text": "Married 1st Amy Phillips (1617-1688) in January 1636 at Great Hanwood, Shropshire, England"
+        },
+        {
+          "text": "Married 2nd Margaret Downing in 1683 in Virginia"
+        },
+        {
+          "text": "10 children, many born in Shropshire before emigration: Robert (1637, died at 20 days), Thomas (1638-1682), Samuel (1640-1693), Martha (1641, died same year), Abigail (1642), Anne (1647), Edward (1650-1717), Joseph (1650-1652, Kingston Jamaica), Thimothy (1654-1655), Jonathan 'Pilgrim' (1659-1757)"
+        },
+        {
+          "text": "Lost 4 children in infancy: Robert, Martha, Joseph, Thimothy"
+        },
+        {
+          "text": "Emigrated from Shropshire at approximately age 51 with family"
+        },
+        {
+          "text": "Some children's birth locations reference Kingston, Jamaica — possible Caribbean connection before Maryland"
+        },
+        {
+          "text": "Burial recorded at Middletown, Montgomery County, Missouri (possible cenotaph or later reinterment)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+        }
+      ]
+    },
+    {
+      "id": "1ed2b968-8ace-4982-a2c1-feee0baaef89",
+      "name": "Col. Jonathan \"John\" Tipton II",
+      "given": "Col. Jonathan John",
+      "surname": "Tipton",
+      "suffix": "II",
+      "ancestry_person_id": "292549069592",
+      "birth": {
+        "date": "1699-03-25",
+        "date_raw": "25 March 1699",
+        "location": "Saint James Parish, Anne Arundel County, Colony of Maryland"
+      },
+      "death": {
+        "date": "1779-04-16",
+        "date_raw": "16 April 1779",
+        "location": "Shenandoah, Frederick County, Virginia, USA"
+      },
+      "lineages": [
+        "line6_tipton"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Colonial-era military officer"
+        },
+        {
+          "text": "Born in Baltimore County, Maryland Colony; migrated to Shenandoah Valley, Virginia, then to Washington County, Tennessee"
+        },
+        {
+          "text": "Married Mary Butler (1732-1776) — she died the day Jonathan (son) was born"
+        },
+        {
+          "text": "Children include Col. William R. 'Fighting Billy' (1761-1849), Isaac (1763-1827), Jacob (1765-1791), John (1767-1831), Thomas Jefferson (1771-1845), Jonathan (1776-1858), Benjamin (1755-1807), Samuel (1752-1833)"
+        },
+        {
+          "text": "Son of Col. Jonathan 'John' Tipton II and his third wife Martha Murray (or possibly second wife Mary Chilcoat Adams)"
+        },
+        {
+          "text": "Part of the great Shenandoah Valley to Tennessee migration of the mid-18th century"
+        },
+        {
+          "text": "Colonial patriarch — large family across three wives"
+        },
+        {
+          "text": "Born in Anne Arundel County, Maryland Colony; migrated to Shenandoah Valley, Virginia"
+        },
+        {
+          "text": "Married 1st Elizabeth Edwards Tipton (1699-1734) in 1714, Baltimore, MD"
+        },
+        {
+          "text": "Married 2nd Mary Chilcoat Adams (1708-1745)"
+        },
+        {
+          "text": "Married 3rd Martha Murray (1726-1802) on 18 Feb 1747"
+        },
+        {
+          "text": "Children include Col. John Edwards (1730-1813), Major Jonathan III (1750-1833), Mordecai (1724-1795), John (1726-1808), Edward (1728-1805), William (1736-1798), Joseph Thomas (1739-1842), Elizabeth Alice (1754-1822)"
+        },
+        {
+          "text": "Son of Jonathan Tipton (Pilgrim) and Sarah Pearce"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ancestry Family Trees"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "80ddc04e-18c7-40a7-bc7e-fdc770c5260b",
+      "name": "Col. William R. \"Fighting Billy\" Tipton",
+      "given": "Col. William R. Fighting Billy",
+      "surname": "Tipton",
+      "ancestry_person_id": "292549064931",
+      "birth": {
+        "date": "1761-02-13",
+        "date_raw": "13 February 1761",
+        "location": "Cedar Creek, Shenandoah County, Virginia, USA"
+      },
+      "death": {
+        "date": "1849-11-03",
+        "date_raw": "3 November 1849",
+        "location": "Blount County, Tennessee, USA"
+      },
+      "lineages": [
+        "line6_tipton"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Revolutionary War veteran — documented in SAR applications, pension rolls, and 'Some Tennessee Heroes of the Revolution'"
+        },
+        {
+          "text": "Born in Shenandoah Valley, Virginia; migrated to Blount County, Tennessee"
+        },
+        {
+          "text": "Married 1st Phoebe Moore (1761-1844) on 23 Dec 1789 in Shenandoah, VA"
+        },
+        {
+          "text": "Also married Elizabeth McColey and Polly Tipton"
+        },
+        {
+          "text": "Children include Reuben, Lt. Abraham Butler Tipton (1783-1831), William, Jacob T (1792-1860), Jonathan (1796-1840)"
+        },
+        {
+          "text": "Baptized 19 Dec 1793 at Swan Hill, Shrewsbury, Shropshire, England (possible record confusion or pilgrimage)"
+        },
+        {
+          "text": "1810 Census: Shenandoah, VA; 1820 Census: Isabella Furnace, Shenandoah, VA"
+        },
+        {
+          "text": "1840 Census: Blount County, TN — age 79"
+        },
+        {
+          "text": "Probate Oct 1848, Blount County, TN"
+        },
+        {
+          "text": "Buried in Maryville, Blount County, TN"
+        },
+        {
+          "text": "Mother Mary Butler died 8 Jun 1776 (day Jonathan, his brother, was born)"
+        },
+        {
+          "text": "Brother Isaac (1763-1827), John (1767-1831 Nashville), Thomas Jefferson Tipton (1771-1845)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1810 United States Federal Census"
+        },
+        {
+          "title": "1820 United States Federal Census"
+        },
+        {
+          "title": "1840 United States Federal Census"
+        },
+        {
+          "title": "Abstract of Graves of Revolutionary Patriots"
+        },
+        {
+          "title": "England & Wales, Non-Conformist and Non-Parochial Registers, 1567-1936"
+        },
+        {
+          "title": "England, Select Births and Christenings, 1538-1975"
+        },
+        {
+          "title": "North America, Family Histories, 1500-2000"
+        },
+        {
+          "title": "North Carolina and Tennessee, U.S., Early Land Records, 1753-1931"
+        },
+        {
+          "title": "Revolutionary War Pension Index"
+        },
+        {
+          "title": "Revolutionary War Records: Virginia"
+        },
+        {
+          "title": "Some Tennessee Heroes of the Revolution"
+        },
+        {
+          "title": "Tennessee Genealogical Records"
+        },
+        {
+          "title": "Tennessee, U.S., Early Tax List Records, 1783-1895"
+        },
+        {
+          "title": "Tennessee, U.S., Wills and Probate Records, 1779-2008"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "U.S., Headstone Applications for Military Veterans, 1861-1985"
+        },
+        {
+          "title": "U.S., Revolutionary War Pension and Bounty-Land Warrant Application Files, 1800-1900"
+        },
+        {
+          "title": "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+        },
+        {
+          "title": "U.S., The Pension Roll of 1835"
+        },
+        {
+          "title": "Virginia, U.S., Compiled Marriages, 1740-1850"
+        }
+      ]
+    },
+    {
+      "id": "69919a8a-a688-4d1e-b335-e03ff8a7535d",
+      "name": "Jacob T Tipton",
+      "given": "Jacob T",
+      "surname": "Tipton",
+      "ancestry_person_id": "292540994589",
+      "birth": {
+        "date": "1792",
+        "location": "Knoxville, Knox County, Tennessee, USA"
+      },
+      "death": {
+        "date": "1860",
+        "location": "Knox County, Tennessee, USA"
+      },
+      "lineages": [
+        "line6_tipton"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "War of 1812 veteran — enlisted 31 Dec 1812"
+        },
+        {
+          "text": "Married Hannah Ann Watson (1792-1850) on 6 Sep 1814, Knox County, TN"
+        },
+        {
+          "text": "9 children including John Jacob 'Jackson' (1816-1881)"
+        },
+        {
+          "text": "1820 Census: Knoxville, TN"
+        },
+        {
+          "text": "1850 Census: Marion Township, Newton County, MO — had migrated west"
+        },
+        {
+          "text": "Wife Hannah Ann Watson died 1850 in Marion Township, Newton County, MO"
+        },
+        {
+          "text": "1860 Census: District 14, Knox County, TN — returned to Tennessee"
+        },
+        {
+          "text": "Residence listed as 'Relation to Head of House: Soldier'"
+        },
+        {
+          "text": "Father was Col. William R. 'Fighting Billy' Tipton, Revolutionary War hero"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "Ancestry Family Trees"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+        },
+        {
+          "title": "Tennessee, U.S., Compiled Marriages, 1784-1825"
+        },
+        {
+          "title": "Tennessee, U.S., Early Tax List Records, 1783-1895"
+        },
+        {
+          "title": "Tennessee, U.S., Marriage Records, 1780-2002"
+        },
+        {
+          "title": "U.S., Army, Register of Enlistments, 1798-1914"
+        },
+        {
+          "title": "U.S., Civil War Pension Index: General Index to Pension Files, 1861-1934"
+        },
+        {
+          "title": "U.S., War of 1812 Service Records, 1812-1815"
+        }
+      ]
+    },
+    {
+      "id": "c9370259-c07c-4d49-8d6b-c1d75c4408a5",
+      "name": "John Jacob \"Jackson\" Tipton",
+      "given": "John Jacob Jackson",
+      "surname": "Tipton",
+      "ancestry_person_id": "292540965513",
+      "birth": {
+        "date": "1816-02-04",
+        "date_raw": "4 February 1816",
+        "location": "Cades Cove, Blount County, Tennessee, USA"
+      },
+      "death": {
+        "date": "1881-08-15",
+        "date_raw": "15 August 1881",
+        "location": "Cades Cove, Blount County, Tennessee, USA"
+      },
+      "lineages": [
+        "line6_tipton"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Born and died in Cades Cove, Blount County, TN — lifelong resident of the Smoky Mountain valley"
+        },
+        {
+          "text": "1835 Residence: Nashville, TN"
+        },
+        {
+          "text": "Married 1st Charlotte M Hollinsworth (1816-1852) on 16 Nov 1834 in Blount County, TN"
+        },
+        {
+          "text": "Married 2nd Naomi Lucinda Abbott (1829-1891) on 5 Aug 1854 in Cades Cove"
+        },
+        {
+          "text": "11 children by Charlotte, 9+ by Naomi — over 20 children total"
+        },
+        {
+          "text": "Civil War service — Confederate soldier (compiled service records, prisoner of war records)"
+        },
+        {
+          "text": "1843 Residence: Morgan, Georgia"
+        },
+        {
+          "text": "1850 Census: District 8, Monroe County, TN; mother Hannah Ann Watson died same year in Newton County, MO"
+        },
+        {
+          "text": "1860 Census: District 8, Sweetwater, Monroe County, TN"
+        },
+        {
+          "text": "1870 Census: District 16, Cades Cove, Blount County, TN"
+        },
+        {
+          "text": "1880 Census: District 16, Blount County, TN"
+        },
+        {
+          "text": "Probate Oct 1881, Blount County, TN"
+        },
+        {
+          "text": "Buried in Cades Cove, Blount County, TN"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "1870 United States Federal Census"
+        },
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "Georgia, U.S., Central Register of Convicts, 1817-1976"
+        },
+        {
+          "title": "North Carolina and Tennessee, U.S., Early Land Records, 1753-1931"
+        },
+        {
+          "title": "Report of the Adjutant General of the State of Tennessee, 1861-1866"
+        },
+        {
+          "title": "Tennessee, U.S., Death Records, 1908-1965"
+        },
+        {
+          "title": "Tennessee, U.S., Early Tax List Records, 1783-1895"
+        },
+        {
+          "title": "Tennessee, U.S., Marriage Records, 1780-2002"
+        },
+        {
+          "title": "Tennessee, U.S., Wills and Probate Records, 1779-2008"
+        },
+        {
+          "title": "U.S., Civil War Prisoner of War Records, 1861-1865"
+        },
+        {
+          "title": "U.S., Civil War Soldier Records and Profiles, 1861-1865"
+        },
+        {
+          "title": "U.S., Civil War Soldiers, 1861-1865"
+        },
+        {
+          "title": "U.S., Confederate Soldiers Compiled Service Records, 1861-1865"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "U.S., IRS Tax Assessment Lists, 1862-1918"
+        }
+      ]
+    },
+    {
+      "id": "ea470ce2-0d5f-42f5-bbd2-00bafc198954",
+      "name": "Louisa Tipton",
+      "given": "Louisa",
+      "surname": "Tipton",
+      "ancestry_person_id": "292540870614",
+      "birth": {
+        "date": "1835-09-06",
+        "date_raw": "6 September 1835",
+        "location": "Cades Cove, Blount County, Tennessee, USA"
+      },
+      "death": {
+        "date": "1876-08-21",
+        "date_raw": "21 August 1876",
+        "location": "Neosho, Newton County, Missouri, USA"
+      },
+      "lineages": [
+        "line6_tipton"
+      ],
+      "generation": 4,
+      "notable_details": [
+        {
+          "text": "Born in Cades Cove, Blount County, TN — a remote Appalachian valley in the Great Smoky Mountains"
+        },
+        {
+          "text": "First married Wyatt Strickland (1830-1860) in 1854; two daughters: Almira (b. 1855) and Nancy Jane (b. 1861)"
+        },
+        {
+          "text": "Wyatt Strickland died 1860 in Newton County, MO — family had migrated from TN to MO"
+        },
+        {
+          "text": "1860 Census: Neosho, Newton County, MO"
+        },
+        {
+          "text": "Married 2nd Ambrose Marion Testerman on 11 Oct 1865, Newton County, MO"
+        },
+        {
+          "text": "Children with Ambrose Marion: James Ambrose (1866-1937), John Harvey (1869-1948), Lonalee Jane (1871-1872), William Morrow (1873-1874)"
+        },
+        {
+          "text": "Lost two children in infancy: Lonalee Jane and William Morrow"
+        },
+        {
+          "text": "1870 Census: Neosho, Newton County, MO"
+        },
+        {
+          "text": "Also known as Louisa Strickland"
+        },
+        {
+          "text": "Died at age 40 in Neosho, MO — likely during or shortly after the family's early years there"
+        },
+        {
+          "text": "Siblings include Ann, Sarah, Jacob, Susan, Houston, William H, Martha, Elizabeth Betty (d. Tipton Ford, Newton, MO), Nathaniel Hampton, Mary Jane"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "1870 United States Federal Census"
+        },
+        {
+          "title": "Ancestry Family Trees"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "type": "parent_child",
+      "person1_id": "e41d2e81-77d9-419f-9a04-62b959cd0884",
+      "person2_id": "139e0f68-5115-4982-bdf7-67d3887e336d"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "2c4b679e-e045-4870-bf30-4e2279823bda",
+      "person2_id": "e41d2e81-77d9-419f-9a04-62b959cd0884"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "dd560b1a-d98b-4bd5-afcb-cd74b98fdc5a",
+      "person2_id": "2c4b679e-e045-4870-bf30-4e2279823bda"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "c9370259-c07c-4d49-8d6b-c1d75c4408a5",
+      "person2_id": "ea470ce2-0d5f-42f5-bbd2-00bafc198954"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "69919a8a-a688-4d1e-b335-e03ff8a7535d",
+      "person2_id": "c9370259-c07c-4d49-8d6b-c1d75c4408a5"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "80ddc04e-18c7-40a7-bc7e-fdc770c5260b",
+      "person2_id": "69919a8a-a688-4d1e-b335-e03ff8a7535d"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "1ed2b968-8ace-4982-a2c1-feee0baaef89",
+      "person2_id": "80ddc04e-18c7-40a7-bc7e-fdc770c5260b"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "1ed2b968-8ace-4982-a2c1-feee0baaef89",
+      "person2_id": "1ed2b968-8ace-4982-a2c1-feee0baaef89"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "4ec8f91b-0fca-47cc-b4f6-993c20300a79",
+      "person2_id": "1ed2b968-8ace-4982-a2c1-feee0baaef89"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "cbeda0d8-e684-4f8f-8851-5f5dbc4a6810",
+      "person2_id": "4ec8f91b-0fca-47cc-b4f6-993c20300a79"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "43188bc7-4069-49a2-8f67-17fc7bc7bdf2",
+      "person2_id": "d37d7630-b129-41ea-8216-a2bdace4e47d"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "6ac8fdc4-a6fd-4d0b-87ef-c76212f17575",
+      "person2_id": "43188bc7-4069-49a2-8f67-17fc7bc7bdf2"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "d1254ff6-b090-435c-b8bf-0da0555c06b8",
+      "person2_id": "6ac8fdc4-a6fd-4d0b-87ef-c76212f17575"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "9e2e11e6-3c16-4eb4-bd62-f7c4ecd4c2c4",
+      "person2_id": "d1254ff6-b090-435c-b8bf-0da0555c06b8"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "c9a65203-cf72-4be1-815a-8e6300ebb90e",
+      "person2_id": "9e2e11e6-3c16-4eb4-bd62-f7c4ecd4c2c4"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "f605628f-dc7d-47ea-a6d0-8de3056dc087",
+      "person2_id": "c9a65203-cf72-4be1-815a-8e6300ebb90e"
+    }
+  ]
+}

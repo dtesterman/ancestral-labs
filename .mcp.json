@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "genealogy": {
+      "command": "python",
+      "args": ["-m", "ancestral_atlas.mcp_server"],
+      "cwd": "D:\\ancestral-labs",
+      "env": {
+        "PYTHONPATH": "D:\\ancestral-labs\\ancestral-graph\\src;D:\\ancestral-labs\\ancestral-atlas\\src"
+      }
+    }
+  }
+}

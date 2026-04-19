@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ancestral-atlas"
+version = "0.1.0"
+description = "Ancestral Atlas — compiler/pipeline + MCP exposure for ancestral-graph"
+requires-python = ">=3.12"
+dependencies = [
+    "ancestral-graph",
+    "mcp[cli]>=1.0.0",
+]
+
+[project.scripts]
+ancestral-mcp = "ancestral_atlas.mcp_server:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "../ancestral-graph/src"]
+asyncio_mode = "auto"

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1",
+  "project": "genealogy-middleware",
+  "lessons": [
+    {
+      "session": 2,
+      "date": "2026-04-01",
+      "category": "powershell",
+      "lesson": "PowerShell $ErrorActionPreference=Stop treats pip stderr notices as fatal NativeCommandError. Toggle to Continue before pip calls, capture exit code, restore Stop after.",
+      "severity": "moderate"
+    },
+    {
+      "session": 2,
+      "date": "2026-04-01",
+      "category": "testing",
+      "lesson": "pytest exit code 5 (no tests collected) is not a failure — init.ps1 must accept it during scaffold phase when no test files exist yet.",
+      "severity": "minor"
+    },
+    {
+      "session": 2,
+      "date": "2026-04-01",
+      "category": "sqlite",
+      "lesson": "Auto-commit in CRUD methods breaks explicit transaction support. Use an _in_transaction flag to skip auto-commit when inside begin_transaction/commit/rollback.",
+      "severity": "moderate"
+    },
+    {
+      "session": 2,
+      "date": "2026-04-01",
+      "category": "migration",
+      "lesson": "Shape 4 parent strings in real data have variants beyond the base regex: Abt. prefix on dates, trailing location data after death year, and free-text descriptions in parens. Build the regex with optional groups from the start.",
+      "severity": "moderate"
+    },
+    {
+      "session": 2,
+      "date": "2026-04-01",
+      "category": "encoding",
+      "lesson": "The Phase 1 JSON file contains Unicode characters (arrows, special quotes). Must open with encoding='utf-8' — Windows default cp1252 will throw UnicodeDecodeError.",
+      "severity": "moderate"
+    },
+    {
+      "session": 6,
+      "date": "2026-04-02",
+      "category": "ccaf-process",
+      "lesson": "CCAF session protocol assumes feature work (SELECT AND IMPLEMENT). Framework maintenance — upgrading CCAF scaffolding files, adding new baseline checks, backporting improvements — has no defined path. The protocol was not followed for this work because no F-numbered feature existed. Future CCAF versions should define a MAINTENANCE mode alongside INITIALIZER and CODING AGENT roles.",
+      "severity": "moderate"
+    },
+    {
+      "session": 6,
+      "date": "2026-04-02",
+      "category": "linting",
+      "lesson": "Adding ruff to an existing codebase retroactively surfaced 31 lint errors and 19 files needing reformatting. When adding a linter mid-project, budget a full remediation pass before the first baseline check can go green.",
+      "severity": "moderate"
+    },
+    {
+      "session": 7,
+      "date": "2026-04-02",
+      "category": "external-library",
+      "lesson": "python-gedcom's get_all_names() returns list[str], not list[tuple] as the docstring implies. Always verify third-party library return types with a quick interactive test before writing implementation code.",
+      "severity": "moderate"
+    },
+    {
+      "session": 7,
+      "date": "2026-04-02",
+      "category": "gedcom-parsing",
+      "lesson": "GEDCOM structured subfields (GIVN, SURN, NSFX) under NAME should be preferred over parsing the free-text NAME value. The free-text NAME uses /surname/ convention but doesn't reliably include suffixes. Build PersonName from subfields first, fall back to regex parsing of NAME string.",
+      "severity": "moderate"
+    },
+    {
+      "session": 8,
+      "date": "2026-04-02",
+      "category": "validation",
+      "lesson": "Date validation must be applied uniformly across all code paths — bare dates, prefixed dates (ABT/EST/CAL), and range forms (BET...AND, FROM...TO). The first Codex review caught bare invalid dates; a second round caught that wrapped forms still passed through. When adding validation to a parser, audit every path that calls the core function.",
+      "severity": "moderate"
+    },
+    {
+      "session": 10,
+      "date": "2026-04-03",
+      "category": "denormalization",
+      "lesson": "When storing a denormalized field (generation_from_self = min across roots), every operation that modifies the source data (person_generations) must recompute the denormalized value. clear_generations_for_root() was initially written without recomputing, leaving stale min values. Codex caught this — any method that deletes or modifies per-root rows must trigger recomputation.",
+      "severity": "moderate"
+    },
+    {
+      "session": 11,
+      "date": "2026-04-03",
+      "category": "api-design",
+      "lesson": "Analyzing actual ad-hoc usage scripts before designing convenience APIs produces better methods than speculating from the domain model. The 7 tmp_*.py scripts revealed that the lineage display block (copy-pasted 15 times) and get_father/get_mother (5 times) were the most valuable to extract — not what a top-down analysis would have prioritized.",
+      "severity": "moderate"
+    },
+    {
+      "session": 11,
+      "date": "2026-04-03",
+      "category": "formatting",
+      "lesson": "Display/formatting functions must fall back through all available data fields — not just the primary one. format_vital_date returning '?' when date is None but date_raw has 'ABT 1855' is a data-hiding bug. Any presentation helper should check the full VitalEvent (date -> date_raw) and location (location -> city/state/country) chains.",
+      "severity": "moderate"
+    },
+    {
+      "session": 12,
+      "date": "2026-04-04",
+      "category": "ccaf-process",
+      "lesson": "Always run the CCAF orient+verify protocol before starting any feature work — even when the feature seems self-contained. Skipping the protocol for F016 (MCP server) resulted in: no feature_list entry, no pre-implementation gate, no TDD cycle, lint violations on first baseline check. The retroactive compliance cost more time than doing it right from the start.",
+      "severity": "moderate"
+    },
+    {
+      "session": 12,
+      "date": "2026-04-04",
+      "category": "mcp-server",
+      "lesson": "When wrapping existing sync APIs in async MCP tools, enum/validation code that runs before the try/except block can raise unhandled exceptions. Move all user-input validation (especially Confidence enum parsing) into explicit try/except blocks before constructing domain objects. Codex caught this — the ValueError from Confidence('bad') would have crashed the tool instead of returning a JSON error.",
+      "severity": "moderate"
+    },
+    {
+      "session": 13,
+      "date": "2026-04-04",
+      "category": "dependency-management",
+      "lesson": "MCP SDK v1.27.0 renamed RequestContext.lifespan_state to lifespan_context — a breaking change under a >=1.0.0 pin. When depending on internal SDK attributes (request_context.lifespan_state), pin to a tested version range or check release notes before upgrading. The >=1.0.0 floor allowed a breaking rename to slip in silently.",
+      "severity": "moderate"
+    }
+  ]
+}

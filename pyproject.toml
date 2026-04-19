@@ -1,0 +1,42 @@
+# Top-level pyproject.toml — dev tooling coordination only.
+# This is NOT a Python package. Three real packages live in subdirectories:
+#   ancestral-graph/   (data tier)
+#   ancestral-atlas/   (compiler/pipeline + MCP exposure)
+#   ancestral-voyager/ (interactive HTML artifact)
+# Install each with: pip install -e <subdir>/.[dev]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B"]
+
+[tool.pytest.ini_options]
+# Per-package pytest configs override; this exists so `pytest` from repo root finds them.
+testpaths = [
+    "ancestral-graph/tests",
+    "ancestral-atlas/tests",
+    "ancestral-voyager/tests",
+]
+
+[tool.importlinter]
+root_packages = ["ancestral_graph", "ancestral_atlas", "ancestral_voyager"]
+
+[[tool.importlinter.contracts]]
+name = "Voyager is independent of the other packages"
+type = "forbidden"
+source_modules = ["ancestral_voyager"]
+forbidden_modules = ["ancestral_graph", "ancestral_atlas"]
+
+[[tool.importlinter.contracts]]
+name = "Graph is independent of the other packages"
+type = "forbidden"
+source_modules = ["ancestral_graph"]
+forbidden_modules = ["ancestral_atlas", "ancestral_voyager"]
+
+[[tool.importlinter.contracts]]
+name = "Atlas may import Graph but not Voyager"
+type = "forbidden"
+source_modules = ["ancestral_atlas"]
+forbidden_modules = ["ancestral_voyager"]

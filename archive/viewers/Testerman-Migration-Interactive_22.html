@@ -1,0 +1,2571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testerman Family Migration — Five Lines Across Four Centuries (v13 DB Verified)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════════
+   v13 — Architecture
+   ───────────────────────────────────────────────────────────────
+   New since v12:
+     • Lineage focus mode (click family to zoom-fit + dim others)
+     • Convergence visualization (centroid arcs + computed score)
+     • Rich ancestor card with prev/next navigation
+     • Story-mode auto-play tour with caption overlay
+     • Responsive layout — sidebar collapses to drawer < 900px
+     • Refactored into clearly-marked sections
+   Bug fixes:
+     • Allen line waypoints now sorted chronologically before path draw
+     • Duplicate al-r11 / al-r12 ids replaced
+     • State-label opacity now stable across zoom changes
+   ═══════════════════════════════════════════════════════════════ */
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+  --navy:    #12131f;
+  --panel:   #1a1c2e;
+  --panel2:  #20223a;
+  --border:  #2e3050;
+  --text:    #d8d8e8;
+  --muted:   #7a7a99;
+  --gold:    #c8952a;
+  --amber:   #e8a830;
+  --accent:  #6c8cff;
+  --col-test:#e74c3c;
+  --col-all: #3498db;
+  --col-gil: #2ecc71;
+  --col-poy: #f39c12;
+  --col-dot: #9b59b6;
+}
+
+html, body { height:100%; }
+body {
+  font-family:'Source Sans 3',sans-serif;
+  background:var(--navy); color:var(--text);
+  overflow:hidden;
+  display:flex; flex-direction:column;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── HEADER ─────────────────────────────────────────── */
+#header {
+  background:var(--panel);
+  border-bottom:1px solid var(--border);
+  padding:10px 18px;
+  display:flex; align-items:center; gap:12px;
+  flex-shrink:0;
+  z-index:1000;
+}
+#header h1 {
+  font-family:'Cinzel',serif;
+  font-size:17px; font-weight:600;
+  color:#fff;
+  letter-spacing:0.4px;
+  flex:1;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+#era-badge {
+  background:rgba(200,149,42,0.15);
+  border:1px solid var(--gold);
+  border-radius:4px;
+  padding:4px 12px;
+  font-size:11.5px;
+  color:var(--amber);
+  font-family:'Cinzel',serif;
+  letter-spacing:0.4px;
+  min-width:230px;
+  text-align:center;
+  flex-shrink:0;
+}
+#tour-btn, #drawer-btn {
+  background:rgba(108,140,255,0.12);
+  border:1px solid var(--accent);
+  color:var(--accent);
+  font-family:'Cinzel',serif; font-size:11px; font-weight:600;
+  letter-spacing:0.5px;
+  padding:6px 12px; border-radius:4px;
+  cursor:pointer; transition:background .15s;
+  flex-shrink:0;
+}
+#tour-btn:hover, #drawer-btn:hover { background:rgba(108,140,255,0.25); }
+#drawer-btn { display:none; padding:6px 10px; font-size:14px; }
+
+/* ── MAIN LAYOUT ─────────────────────────────────────── */
+#body-row { display:flex; flex:1; overflow:hidden; position:relative; }
+
+/* ── MAP ─────────────────────────────────────────────── */
+#map-container { flex:1; position:relative; background:#0d0e1a; overflow:hidden; }
+#map-container svg { width:100%; height:100%; display:block; }
+
+/* ── SIDEBAR ─────────────────────────────────────────── */
+#sidebar {
+  width:225px; flex-shrink:0;
+  background:var(--panel);
+  border-left:1px solid var(--border);
+  display:flex; flex-direction:column;
+  overflow:hidden;
+  transition:transform .3s ease;
+}
+#sidebar-scroll { flex:1; overflow-y:auto; padding:14px; }
+#sidebar-scroll::-webkit-scrollbar { width:5px; }
+#sidebar-scroll::-webkit-scrollbar-thumb { background:var(--border); border-radius:2px; }
+
+.leg-section-title {
+  font-family:'Cinzel',serif;
+  font-size:10px; font-weight:600; letter-spacing:1px;
+  color:var(--muted); text-transform:uppercase;
+  margin:12px 0 6px; padding-bottom:4px;
+  border-bottom:1px solid var(--border);
+}
+.leg-section-title:first-child { margin-top:0; }
+.leg-section-title { display:flex; align-items:center; justify-content:space-between; }
+.leg-mini-btn {
+  background:rgba(232,168,48,.08); border:1px solid var(--border);
+  color:var(--muted); font-family:'Cinzel',serif;
+  font-size:8.5px; font-weight:600; letter-spacing:.5px;
+  padding:1px 6px; border-radius:3px; cursor:pointer;
+  text-transform:uppercase;
+}
+.leg-mini-btn:hover { background:rgba(232,168,48,.18); color:var(--gold); }
+.leg-subsection {
+  font-family:'Source Sans 3',sans-serif;
+  font-size:9.5px; font-weight:600; letter-spacing:.8px;
+  color:var(--gold); text-transform:uppercase;
+  margin:8px 0 3px 2px;
+  opacity:.75;
+}
+.leg-item {
+  display:flex; align-items:center; gap:8px;
+  padding:4px 6px; border-radius:4px; cursor:pointer;
+  transition:background .15s;
+  margin-bottom:2px;
+}
+.leg-item:hover { background:rgba(255,255,255,.04); }
+.leg-item input[type=checkbox] { accent-color:var(--gold); cursor:pointer; width:13px; height:13px; flex-shrink:0; }
+.leg-swatch { width:22px; height:5px; border-radius:2px; flex-shrink:0; }
+.leg-swatch.dashed { background:none; border-top:2px dashed var(--color,#888); height:0; width:22px; }
+.leg-swatch.dot { width:10px; height:10px; border-radius:50%; flex-shrink:0; }
+.leg-label { font-size:11px; color:var(--text); line-height:1.3; flex:1; }
+.leg-item.fam .leg-label { font-size:11.5px; font-weight:600; }
+
+/* Lineage focus button — appears on family rows */
+.fam-focus-btn {
+  background:none; border:1px solid var(--border);
+  color:var(--muted); font-size:9px;
+  padding:1px 5px; border-radius:3px; cursor:pointer;
+  font-family:'Cinzel',serif; letter-spacing:.4px;
+  transition:all .15s; flex-shrink:0;
+}
+.fam-focus-btn:hover { border-color:var(--gold); color:var(--amber); }
+.fam-focus-btn.active { background:var(--gold); color:#12131f; border-color:var(--gold); }
+
+/* ── TIMELINE ────────────────────────────────────────── */
+#timeline {
+  background:var(--panel);
+  border-top:1px solid var(--border);
+  padding:10px 18px;
+  flex-shrink:0;
+  z-index:900;
+}
+.tl-top { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+#year-display {
+  font-family:'Cinzel',serif;
+  font-size:22px; font-weight:700; color:var(--amber);
+  min-width:58px; text-align:center; line-height:1;
+}
+#play-btn {
+  background:rgba(200,149,42,.15);
+  border:1px solid var(--gold);
+  color:var(--amber);
+  border-radius:4px;
+  width:32px; height:32px;
+  cursor:pointer; font-size:14px;
+  display:flex; align-items:center; justify-content:center;
+  transition:background .15s;
+  flex-shrink:0;
+}
+#play-btn:hover { background:rgba(200,149,42,.28); }
+#era-description { font-size:11px; color:var(--muted); flex:1; line-height:1.4; min-width:0; }
+#convergence-meter {
+  font-family:'Cinzel',serif; font-size:10px;
+  color:var(--muted); white-space:nowrap;
+  padding:4px 10px; border:1px solid var(--border); border-radius:4px;
+  background:rgba(108,140,255,0.04);
+  flex-shrink:0;
+}
+#convergence-meter b { color:var(--accent); font-weight:600; }
+
+.tl-slider-wrap { position:relative; }
+#tl-slider {
+  width:100%; height:5px;
+  -webkit-appearance:none; appearance:none;
+  border-radius:3px;
+  background:linear-gradient(to right,var(--gold) 0%,var(--gold) var(--pct,100%),#2e3050 var(--pct,100%));
+  outline:none; cursor:pointer;
+}
+#tl-slider::-webkit-slider-thumb {
+  -webkit-appearance:none; width:16px; height:16px;
+  border-radius:50%; background:var(--amber);
+  border:2px solid #fff; cursor:pointer;
+  box-shadow:0 0 8px rgba(232,168,48,.5);
+}
+#tl-slider::-moz-range-thumb {
+  width:16px; height:16px; border-radius:50%;
+  background:var(--amber); border:2px solid #fff; cursor:pointer;
+}
+.tl-ticks { display:flex; justify-content:space-between; margin-top:4px; }
+.tl-tick { font-size:9px; color:var(--muted); text-align:center; flex:0 0 auto; }
+.tl-tick span { display:block; color:var(--gold); font-weight:600; }
+
+/* ── TOOLTIP ─────────────────────────────────────────── */
+#tooltip {
+  position:fixed; display:none; pointer-events:none; z-index:1100;
+  background:rgba(18,19,31,.97); border:1px solid var(--border);
+  border-radius:6px; padding:10px 13px;
+  max-width:240px; box-shadow:0 4px 16px rgba(0,0,0,.7);
+}
+#tooltip .tt-name  { font-family:'Cinzel',serif; font-size:12px; font-weight:600; color:#fff; }
+#tooltip .tt-line  { font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:.5px; margin-top:2px; }
+#tooltip .tt-body  { font-size:11px; color:var(--text); margin-top:5px; line-height:1.5; }
+
+/* ── ANCESTOR CARD (rich detail panel) ────────────────── */
+#ancestor-card {
+  position:absolute; bottom:16px; left:16px;
+  width:340px; max-width:calc(100% - 32px);
+  background:rgba(26,28,46,.97);
+  border:1px solid var(--border);
+  border-radius:8px;
+  display:none; z-index:850;
+  box-shadow:0 6px 24px rgba(0,0,0,.85);
+  overflow:hidden;
+}
+#ancestor-card.show { display:block; animation:cardin .25s ease-out; }
+@keyframes cardin { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+.ac-bar { height:4px; background:var(--col-test); }
+.ac-body { padding:14px 16px 12px; }
+.ac-close {
+  position:absolute; top:8px; right:10px;
+  background:none; border:none; color:var(--muted);
+  cursor:pointer; font-size:18px; line-height:1;
+  padding:2px 6px; border-radius:3px;
+}
+.ac-close:hover { color:#fff; background:rgba(255,255,255,.06); }
+.ac-line {
+  font-size:9.5px; color:var(--muted);
+  text-transform:uppercase; letter-spacing:.6px;
+  margin-bottom:3px;
+}
+.ac-name {
+  font-family:'Cinzel',serif; font-size:14px; font-weight:600;
+  color:#fff; margin-bottom:6px; padding-right:24px;
+}
+.ac-meta {
+  display:flex; gap:14px; flex-wrap:wrap;
+  font-size:10.5px; color:var(--muted);
+  margin-bottom:8px;
+  padding-bottom:8px; border-bottom:1px solid var(--border);
+}
+.ac-meta b { color:var(--text); font-weight:600; }
+.ac-ancestor {
+  font-size:11px; color:var(--amber); font-weight:600;
+  margin-bottom:6px;
+}
+.ac-desc { font-size:11px; color:var(--text); line-height:1.55; max-height:140px; overflow-y:auto; padding-right:4px; }
+.ac-desc::-webkit-scrollbar { width:4px; }
+.ac-desc::-webkit-scrollbar-thumb { background:var(--border); border-radius:2px; }
+.ac-nav {
+  display:flex; gap:6px; margin-top:10px;
+  padding-top:10px; border-top:1px solid var(--border);
+}
+.ac-nav button {
+  flex:1; background:rgba(200,149,42,.10);
+  border:1px solid var(--border);
+  color:var(--text); font-size:10.5px;
+  padding:6px 8px; border-radius:4px; cursor:pointer;
+  font-family:'Source Sans 3',sans-serif;
+  transition:all .15s;
+}
+.ac-nav button:hover { border-color:var(--gold); background:rgba(200,149,42,.25); color:var(--amber); }
+.ac-nav button:disabled { opacity:.35; cursor:not-allowed; }
+.ac-nav button.focus-btn {
+  flex:0 0 auto; padding:6px 10px;
+  background:rgba(108,140,255,.10); border-color:var(--accent); color:var(--accent);
+}
+.ac-nav button.focus-btn:hover { background:rgba(108,140,255,.25); }
+
+/* ── TOUR CAPTION OVERLAY ────────────────────────────── */
+#tour-caption {
+  position:absolute; top:16px; left:50%; transform:translateX(-50%) translateY(-20px);
+  background:rgba(18,19,31,.97);
+  border:1px solid var(--gold);
+  border-radius:8px;
+  padding:14px 22px 12px;
+  max-width:560px; width:calc(100% - 120px);
+  box-shadow:0 6px 30px rgba(0,0,0,.85), 0 0 0 1px rgba(232,168,48,.15);
+  display:none; z-index:870;
+  opacity:0; transition:opacity .4s ease, transform .4s ease;
+}
+#tour-caption.show { display:block; opacity:1; transform:translateX(-50%) translateY(0); }
+.tc-stop {
+  font-family:'Cinzel',serif; font-size:10px;
+  color:var(--amber); letter-spacing:1px; text-transform:uppercase;
+  margin-bottom:4px;
+}
+.tc-title {
+  font-family:'Cinzel',serif; font-size:16px; font-weight:600;
+  color:#fff; margin-bottom:6px;
+}
+.tc-body { font-size:12px; color:var(--text); line-height:1.55; }
+.tc-controls { display:flex; gap:6px; margin-top:10px; padding-top:10px; border-top:1px solid var(--border); }
+.tc-controls button {
+  background:rgba(200,149,42,.12);
+  border:1px solid var(--border);
+  color:var(--text); font-size:10.5px;
+  padding:5px 12px; border-radius:4px; cursor:pointer;
+  font-family:'Cinzel',serif; letter-spacing:.4px;
+}
+.tc-controls button:hover { border-color:var(--gold); color:var(--amber); }
+.tc-controls .tc-spacer { flex:1; }
+.tc-progress {
+  font-size:10px; color:var(--muted);
+  align-self:center;
+}
+
+/* ── ZOOM CONTROLS ───────────────────────────────────── */
+#zoom-controls {
+  position:absolute; top:14px; left:14px; z-index:500;
+  display:flex; flex-direction:column; align-items:center; gap:3px;
+}
+.zc-btn {
+  width:34px; height:34px;
+  background:rgba(26,28,46,.93);
+  border:1px solid var(--border);
+  border-radius:6px; color:var(--text);
+  font-size:20px; font-weight:300;
+  cursor:pointer; display:flex; align-items:center; justify-content:center;
+  transition:background .15s, color .15s, border-color .15s;
+  line-height:1; flex-shrink:0; user-select:none;
+}
+.zc-btn:hover  { background:rgba(200,149,42,.22); color:var(--amber); border-color:var(--gold); }
+.zc-btn:active { background:rgba(200,149,42,.38); }
+#zoom-pct {
+  font-family:'Cinzel',serif; font-size:10px; color:var(--muted);
+  background:rgba(26,28,46,.9);
+  border:1px solid var(--border); border-radius:4px;
+  padding:3px 4px; text-align:center; min-width:34px; letter-spacing:.3px;
+}
+.zc-sep { width:34px; height:1px; background:var(--border); margin:1px 0; }
+.zc-region {
+  width:34px; height:26px;
+  background:rgba(26,28,46,.9);
+  border:1px solid var(--border); border-radius:5px;
+  color:var(--muted); font-size:9.5px; font-weight:600; letter-spacing:.4px;
+  cursor:pointer; display:flex; align-items:center; justify-content:center;
+  transition:background .15s, color .15s, border-color .15s;
+  font-family:'Cinzel',serif; user-select:none;
+}
+.zc-region:hover { background:rgba(200,149,42,.18); color:var(--amber); border-color:var(--gold); }
+#zoom-hint {
+  position:absolute; bottom:72px; left:50%; transform:translateX(-50%);
+  background:rgba(26,28,46,.9); border:1px solid var(--border);
+  border-radius:5px; padding:5px 14px;
+  font-size:10px; color:var(--muted); white-space:nowrap;
+  pointer-events:none; opacity:0; transition:opacity .5s;
+  font-family:'Source Sans 3',sans-serif;
+}
+#zoom-hint.show { opacity:1; }
+
+/* ── FOCUS MODE BANNER ───────────────────────────────── */
+#focus-banner {
+  position:absolute; top:14px; right:14px;
+  background:rgba(26,28,46,.95); border:1px solid var(--gold);
+  border-radius:6px;
+  padding:6px 12px;
+  font-family:'Cinzel',serif; font-size:11px;
+  color:var(--amber); letter-spacing:.4px;
+  z-index:600; display:none;
+  cursor:pointer; user-select:none;
+}
+#focus-banner.show { display:flex; align-items:center; gap:8px; }
+#focus-banner span.fb-x {
+  font-size:14px; color:var(--muted); padding-left:4px;
+  border-left:1px solid var(--border); padding-left:8px;
+}
+#focus-banner:hover span.fb-x { color:#fff; }
+
+/* ── D3 SVG CLASSES ──────────────────────────────────── */
+.sp { stroke-width:.8px; transition: fill .65s ease, stroke .65s ease, opacity .55s ease; }
+.sp-hidden { opacity:0; pointer-events:none; }
+.sp-colony { fill:#3a2508; stroke:#b07010; stroke-width:1.1px; opacity:1; }
+.sp-territory { fill:#0c1e30; stroke:#2a5068; stroke-width:.9px; stroke-dasharray:5,3; opacity:1; }
+.sp-state  { fill:#252740; stroke:#3a3c5a; opacity:1; }
+.sp-ok     { fill:#2d2f4a; stroke:#3a3c5a; opacity:1; }
+
+.state-lbl { fill:#3e406a; font-size:9px; font-weight:600; text-anchor:middle; pointer-events:none; user-select:none; transition:opacity .5s; }
+.state-lbl.lbl-colony    { fill:#9a6010; }
+.state-lbl.lbl-territory { fill:#2a6080; }
+
+.cap-dot    { fill:#4a4c70; stroke:#5a5c80; stroke-width:.5px; }
+.cap-lbl    { fill:#3e4068; font-size:7px; pointer-events:none; user-select:none; }
+.river      { fill:none; stroke:#1e3a54; stroke-width:1.2px; opacity:.6; }
+.corridor   { fill:none; stroke-linecap:round; stroke-linejoin:round; transition:opacity .5s; }
+@keyframes cor-flow { from { stroke-dashoffset: 40; } to { stroke-dashoffset: 0; } }
+.railroad   { fill:none; stroke-linecap:butt; stroke-linejoin:round; transition:opacity .5s; }
+.grant-poly { transition:opacity .5s; }
+.proc-line  { fill:none; stroke:#7b45b8; stroke-width:2px; stroke-dasharray:7,4; transition:opacity .5s; }
+.ev-marker  { cursor:pointer; }
+.ev-ring    { fill:none; stroke-width:1.5px; opacity:.85; }
+.fam-path   { fill:none; stroke-linecap:round; stroke-linejoin:round; transition:opacity .4s; }
+.fam-dot    { cursor:pointer; transition:r .15s, opacity .4s; }
+.fam-dot:hover { filter:brightness(1.6); }
+.dimmed     { opacity:.12 !important; }
+.conv-ring  { fill:none; stroke:#e8a830; stroke-width:2px; opacity:.18; animation:pulse 2.6s infinite ease-in-out; }
+.conv-ring2 { fill:none; stroke:#6c8cff; stroke-width:1.5px; }
+.conv-arc   { fill:none; stroke-linecap:round; stroke-dasharray:4,5; transition:opacity .5s; }
+.conv-lbl   { fill:#e8a830; font-family:'Cinzel',serif; font-size:11px; font-weight:600; text-anchor:middle; opacity:.7; }
+@keyframes pulse { 0%,100%{opacity:.08} 50%{opacity:.32} }
+@keyframes domino-pulse { 0%,100%{opacity:.15} 50%{opacity:.45} }
+@keyframes conv-pulse  { 0%{r:4; opacity:.6} 100%{r:55; opacity:0} }
+
+/* ── RESPONSIVE — sidebar drawer for tablet/phone ────── */
+@media (max-width: 900px) {
+  #header h1 { font-size:14px; }
+  #era-badge { min-width:0; font-size:10px; padding:3px 8px; }
+  #drawer-btn { display:flex; align-items:center; justify-content:center; }
+  #sidebar {
+    position:absolute; top:0; right:0; bottom:0;
+    width:260px; z-index:950;
+    transform:translateX(100%);
+    box-shadow:-6px 0 24px rgba(0,0,0,.6);
+  }
+  #sidebar.open { transform:translateX(0); }
+  #ancestor-card { width:calc(100% - 32px); max-width:380px; }
+  #tour-caption { width:calc(100% - 24px); padding:12px 16px 10px; }
+  .tl-tick { font-size:8px; }
+  .tl-tick:nth-child(even) { display:none; } /* sparser ticks on small screens */
+}
+@media (max-width: 600px) {
+  #header { padding:8px 12px; gap:8px; }
+  #header h1 { font-size:12px; }
+  #tour-btn { font-size:10px; padding:5px 8px; }
+  #zoom-controls { top:8px; left:8px; }
+  .zc-region { display:none; } /* hide region jumps on phone, keep zoom in/out/reset */
+  #zoom-controls .zc-region:nth-of-type(1) { display:none; }
+  #year-display { font-size:18px; min-width:48px; }
+  #convergence-meter { display:none; }
+  #ancestor-card { left:8px; bottom:8px; }
+  #timeline { padding:8px 12px; }
+}
+
+/* ── REDUCED MOTION ──────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration:.01ms !important;
+    transition-duration:.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<div id="header">
+  <h1>Testerman Family Migration — Five Lines Across Four Centuries</h1>
+  <div id="era-badge">Loading…</div>
+  <button id="tour-btn" title="Begin guided tour">▶ TOUR</button>
+  <button id="drawer-btn" title="Toggle legend">☰</button>
+</div>
+
+<div id="body-row">
+
+  <!-- ── MAP ───────────────────────────────────────────── -->
+  <div id="map-container">
+    <svg id="the-svg"></svg>
+
+    <!-- Zoom Controls -->
+    <div id="zoom-controls">
+      <button class="zc-btn" id="zc-in"    title="Zoom in (=)">+</button>
+      <div    id="zoom-pct">100%</div>
+      <button class="zc-btn" id="zc-out"   title="Zoom out (-)">−</button>
+      <div class="zc-sep"></div>
+      <button class="zc-btn" id="zc-reset" title="Reset to full view (0)" style="font-size:14px;">⌂</button>
+      <div class="zc-sep"></div>
+      <button class="zc-region" id="zr-ok" data-cx="-97.5" data-cy="35.5" data-k="4.5">OK</button>
+      <button class="zc-region" id="zr-va" data-cx="-81.0" data-cy="36.8" data-k="5.5">VA</button>
+      <button class="zc-region" id="zr-tx" data-cx="-97.8" data-cy="32.8" data-k="4.5">TX</button>
+      <button class="zc-region" id="zr-ne" data-cx="-75.5" data-cy="41.0" data-k="5.5">NE</button>
+      <button class="zc-region" id="zr-mo" data-cx="-93.0" data-cy="37.0" data-k="5.0">MO</button>
+    </div>
+
+    <div id="zoom-hint">Scroll to zoom · Drag to pan · Click dots for details</div>
+
+    <!-- Focus mode banner -->
+    <div id="focus-banner">
+      <span id="fb-text">FOCUS: Testerman</span>
+      <span class="fb-x">×</span>
+    </div>
+
+    <!-- Tour caption overlay -->
+    <div id="tour-caption">
+      <div class="tc-stop" id="tc-stop">STOP 1 OF 16</div>
+      <div class="tc-title" id="tc-title">Title</div>
+      <div class="tc-body"  id="tc-body">Body text</div>
+      <div class="tc-controls">
+        <button id="tc-prev">◀ Prev</button>
+        <button id="tc-pause">⏸ Pause</button>
+        <button id="tc-next">Next ▶</button>
+        <div class="tc-spacer"></div>
+        <div class="tc-progress" id="tc-progress">1/16</div>
+        <button id="tc-exit">Exit</button>
+      </div>
+    </div>
+
+    <!-- Tooltip (transient hover) -->
+    <div id="tooltip">
+      <div class="tt-name" id="tt-name"></div>
+      <div class="tt-line" id="tt-line"></div>
+      <div class="tt-body" id="tt-body"></div>
+    </div>
+
+    <!-- Rich ancestor card (click detail) -->
+    <div id="ancestor-card">
+      <div class="ac-bar" id="ac-bar"></div>
+      <div class="ac-body">
+        <button class="ac-close" id="ac-close" title="Close">×</button>
+        <div class="ac-line" id="ac-line">FAMILY · TYPE</div>
+        <div class="ac-name" id="ac-name">Place name</div>
+        <div class="ac-meta" id="ac-meta"></div>
+        <div class="ac-ancestor" id="ac-ancestor"></div>
+        <div class="ac-desc" id="ac-desc"></div>
+        <div class="ac-nav">
+          <button id="ac-prev">◀ Prev stop</button>
+          <button id="ac-next">Next stop ▶</button>
+          <button class="focus-btn" id="ac-focus" title="Focus this lineage">⊙ Focus</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SIDEBAR ───────────────────────────────────────── -->
+  <div id="sidebar">
+    <div id="sidebar-scroll">
+      <div class="leg-section-title">Family Lines · click ⊙ to focus</div>
+      <label class="leg-item fam"><input type="checkbox" class="fam-tog" data-fam="testerman" checked>
+        <span class="leg-swatch" style="background:#e74c3c"></span><span class="leg-label">① Testerman</span><button class="fam-focus-btn" data-fam="testerman">⊙</button></label>
+      <label class="leg-item fam"><input type="checkbox" class="fam-tog" data-fam="allen" checked>
+        <span class="leg-swatch" style="background:#3498db"></span><span class="leg-label">② Allen/Langston</span><button class="fam-focus-btn" data-fam="allen">⊙</button></label>
+      <label class="leg-item fam"><input type="checkbox" class="fam-tog" data-fam="gilbert" checked>
+        <span class="leg-swatch" style="background:#2ecc71"></span><span class="leg-label">③ Gilbert</span><button class="fam-focus-btn" data-fam="gilbert">⊙</button></label>
+      <label class="leg-item fam"><input type="checkbox" class="fam-tog" data-fam="poynor" checked>
+        <span class="leg-swatch" style="background:#f39c12"></span><span class="leg-label">④ Poynor/Poyner</span><button class="fam-focus-btn" data-fam="poynor">⊙</button></label>
+      <label class="leg-item fam"><input type="checkbox" class="fam-tog" data-fam="doty" checked>
+        <span class="leg-swatch" style="background:#9b59b6"></span><span class="leg-label">⑤ Doty/Mayflower</span><button class="fam-focus-btn" data-fam="doty">⊙</button></label>
+
+      <div class="leg-note" style="margin:8px 4px 4px;padding:6px 8px;font-size:11px;line-height:1.45;color:#9aa;background:rgba(46,204,113,0.06);border-left:2px solid #2ecc71;border-radius:3px;">
+        <b style="color:#bcd;">Dashed segments</b> mark real biographical zigzags
+        — direct-ancestor birth/death events that violate triangle-inequality
+        but are preserved as historical fact (R5). Hover the dashed Gilbert
+        SC↔TN segment for the Cary Gilbert story.
+      </div>
+
+      <div class="leg-section-title">Convergence</div>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="convergence" checked>
+        <span class="leg-swatch" style="background:#6c8cff"></span><span class="leg-label">Centroid arcs (1850+)</span></label>
+
+      <div class="leg-section-title">Railroads</div>
+      <div class="leg-note" style="margin:2px 4px 6px;padding:4px 8px;font-size:10px;line-height:1.4;color:#8a93a6;font-style:italic;">Rails fade 1920–1940 as the automobile supplants rail for family migration.</div>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="katy" checked>
+        <span class="leg-swatch" style="background:#e05c5c"></span><span class="leg-label">MKT/Katy (1870)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="ap" checked>
+        <span class="leg-swatch" style="background:#8e44ad"></span><span class="leg-label">A&amp;P → Neosho (1871)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="ap-ext" checked>
+        <span class="leg-swatch" style="background:#8e44ad"></span><span class="leg-label">A&amp;P → Vinita IT (1872)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="htc" checked>
+        <span class="leg-swatch" style="background:#138d75"></span><span class="leg-label">Houston &amp; Texas Central (1872)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="tp" checked>
+        <span class="leg-swatch" style="background:#e8713a"></span><span class="leg-label">Texas &amp; Pacific (1873)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="fwdc" checked>
+        <span class="leg-swatch" style="background:#cd853f"></span><span class="leg-label">Fort Worth &amp; Denver City (1882)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="frisco" checked>
+        <span class="leg-swatch" style="background:#9b59b6"></span><span class="leg-label">Frisco (1882)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="atsf" checked>
+        <span class="leg-swatch" style="background:#c0392b"></span><span class="leg-label">Santa Fe ATSF (1887)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="rockisland" checked>
+        <span class="leg-swatch" style="background:#2980b9"></span><span class="leg-label">Rock Island (1892)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="ln" checked>
+        <span class="leg-swatch" style="background:#d4a657"></span><span class="leg-label">L&amp;N (1855)</span></label>
+      <label class="leg-item"><input type="checkbox" class="rr-tog" data-rr-id="etvg" checked>
+        <span class="leg-swatch" style="background:#b8860b"></span><span class="leg-label">Southern/ETVG (1858)</span></label>
+
+      <div class="leg-section-title">Migration Corridors</div>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="corridors" checked>
+        <span class="leg-swatch" style="background:#d4780a"></span><span class="leg-label">Great Wagon Road (1740)</span></label>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="corridors" checked>
+        <span class="leg-swatch" style="background:#8b4513"></span><span class="leg-label">Wilderness Road (1775)</span></label>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="corridors" checked>
+        <span class="leg-swatch" style="background:#7f8c8d"></span><span class="leg-label">Southern &amp; Western Routes</span></label>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="corridors" checked>
+        <span class="leg-swatch" style="background:#4e8c6a"></span><span class="leg-label">Natchez Trace (1800)</span></label>
+
+      <div class="leg-section-title">Land Grants <button id="grants-master" class="leg-mini-btn" title="Toggle all">all</button></div>
+      <div class="leg-subsection" style="color:#ffd700;">Louisiana Purchase</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="la-purchase" checked>
+        <span class="leg-swatch" style="background:#ffd700;height:10px"></span><span class="leg-label" style="color:#ffd700;">Louisiana Purchase (1803)</span></label>
+      <div class="leg-subsection">Colonial / Early Republic</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="loyal-land" checked>
+        <span class="leg-swatch" style="background:#884ea0;height:10px"></span><span class="leg-label">Loyal Land Co. (1749)</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="ohio-co" checked>
+        <span class="leg-swatch" style="background:#1e8449;height:10px"></span><span class="leg-label">Ohio Co. of Virginia (1749)</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="transylvania" checked>
+        <span class="leg-swatch" style="background:#c9a227;height:10px"></span><span class="leg-label">Transylvania Co. (1775)</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="va-military" checked>
+        <span class="leg-swatch" style="background:#1a5276;height:10px"></span><span class="leg-label">VA Military District (1784)</span></label>
+
+      <div class="leg-subsection">Missouri</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="new-madrid" checked>
+        <span class="leg-swatch" style="background:#a04060;height:10px"></span><span class="leg-label">New Madrid Certificates (1815)</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="platte-purchase" checked>
+        <span class="leg-swatch" style="background:#7d3c98;height:10px"></span><span class="leg-label">Platte Purchase (1836)</span></label>
+
+      <div class="leg-subsection">Arkansas</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="ar-bounty" checked>
+        <span class="leg-swatch" style="background:#cd6155;height:10px"></span><span class="leg-label">AR Bounty &amp; Lovely's (1817)</span></label>
+
+      <div class="leg-subsection">Kansas</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="ks-homestead" checked>
+        <span class="leg-swatch" style="background:#239b56;height:10px"></span><span class="leg-label">KS Homestead Lands (1862)</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="osage-trust" checked>
+        <span class="leg-swatch" style="background:#117a65;height:10px"></span><span class="leg-label">Osage Trust Lands (1870)</span></label>
+
+      <div class="leg-subsection">Texas</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="austin-colony" checked>
+        <span class="leg-swatch" style="background:#b9770e;height:10px"></span><span class="leg-label">Austin's Colony (1821)</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="tx-headright" checked>
+        <span class="leg-swatch" style="background:#d68910;height:10px"></span><span class="leg-label">Republic of TX Headrights (1836)</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="peters-colony" checked>
+        <span class="leg-swatch" style="background:#ca6f1e;height:10px"></span><span class="leg-label">Peters Colony (1841)</span></label>
+
+      <div class="leg-subsection">Native Sovereignty</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="comancheria" checked>
+        <span class="leg-swatch" style="background:#a93226;height:10px"></span><span class="leg-label">Comanchería (1700–1875)</span></label>
+
+      <div class="leg-subsection">Oklahoma / Indian Territory</div>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="unassigned-lands" checked>
+        <span class="leg-swatch" style="background:#e8a830;height:10px"></span><span class="leg-label">Unassigned Lands — Run of 1889</span></label>
+      <label class="leg-item"><input type="checkbox" class="grant-tog" data-grant-id="cherokee-outlet" checked>
+        <span class="leg-swatch" style="background:#f4a460;height:10px"></span><span class="leg-label">Cherokee Outlet — Run of 1893</span></label>
+
+      <div class="leg-section-title">Events &amp; Boundaries</div>
+      <label class="leg-item"><input type="checkbox" class="marker-tog" data-marker-type="battle" checked>
+        <span class="leg-swatch dot" style="background:#cc2200"></span><span class="leg-label">Battle Sites ★</span></label>
+      <label class="leg-item"><input type="checkbox" class="marker-tog" data-marker-type="treaty" checked>
+        <span class="leg-swatch dot" style="background:#1a6b2f"></span><span class="leg-label">Treaty Sites ◆</span></label>
+      <label class="leg-item"><input type="checkbox" class="marker-tog" data-marker-type="tradition" checked>
+        <span class="leg-swatch dot" style="background:#e8a830"></span><span class="leg-label">42 Domino Tradition 🁣</span></label>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="procline" checked>
+        <span class="leg-swatch dashed" style="--color:#7b45b8;width:22px"></span><span class="leg-label">Proclamation Line 1763</span></label>
+
+      <div class="leg-section-title">Political Boundaries</div>
+      <label class="leg-item" style="cursor:default">
+        <span class="leg-swatch" style="background:#b07010;height:10px;opacity:.8"></span>
+        <span class="leg-label" style="color:#9a6010">Colony (British, pre-statehood)</span>
+      </label>
+      <label class="leg-item" style="cursor:default">
+        <span class="leg-swatch" style="background:#2a5068;height:10px;border-top:2px dashed #2a5068;background:none"></span>
+        <span class="leg-label" style="color:#2a6080">Territory (organized, pre-statehood)</span>
+      </label>
+      <label class="leg-item" style="cursor:default">
+        <span class="leg-swatch" style="background:#3a3c5a;height:10px"></span>
+        <span class="leg-label">Admitted State</span>
+      </label>
+      <label class="leg-item" style="cursor:default">
+        <span class="leg-swatch" style="background:#0d0e1a;height:10px;border:1px solid #333"></span>
+        <span class="leg-label" style="color:#555">Not yet established</span>
+      </label>
+
+      <div class="leg-section-title">Map Detail</div>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="caps" checked>
+        <span class="leg-swatch" style="background:#4a4c70"></span><span class="leg-label">State Capitals</span></label>
+      <label class="leg-item"><input type="checkbox" class="layer-tog" data-layer="rivers" checked>
+        <span class="leg-swatch" style="background:#1e3a54"></span><span class="leg-label">Major Rivers</span></label>
+    </div>
+  </div>
+</div><!-- /body-row -->
+
+<!-- ── TIMELINE ─────────────────────────────────────────── -->
+<div id="timeline">
+  <div class="tl-top">
+    <div id="year-display">1620</div>
+    <button id="play-btn">▶</button>
+    <div id="era-description">Loading…</div>
+    <div id="convergence-meter">CONVERGENCE <b id="conv-score">—</b></div>
+  </div>
+  <div class="tl-slider-wrap">
+    <input type="range" id="tl-slider" min="1598" max="1965" value="1620" step="1">
+  </div>
+  <div class="tl-ticks">
+    <div class="tl-tick"><span>1620</span>Mayflower</div>
+    <div class="tl-tick"><span>1685</span>Huguenots</div>
+    <div class="tl-tick"><span>1737</span>Virtuous Grace</div>
+    <div class="tl-tick"><span>1763</span>Proc. Line</div>
+    <div class="tl-tick"><span>1775</span>Wilderness Rd</div>
+    <div class="tl-tick"><span>1778</span>Monmouth</div>
+    <div class="tl-tick"><span>1800</span>Natchez Trace</div>
+    <div class="tl-tick"><span>1803</span>Louisiana</div>
+    <div class="tl-tick"><span>1861</span>Civil War</div>
+    <div class="tl-tick"><span>1870</span>Katy RR</div>
+    <div class="tl-tick"><span>1887</span>42 Invented</div>
+    <div class="tl-tick"><span>1889</span>OK Land Run</div>
+    <div class="tl-tick"><span>1930</span>Owasso</div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+'use strict';
+
+/* ═══════════════════════════════════════════════════════════════
+   §1  ERA DESCRIPTIONS
+   ═══════════════════════════════════════════════════════════════ */
+const ERAS = [
+  { from:1598,to:1619, name:'Pre-Colonial Era',        desc:'Europe braces for religious wars. Edward Doty Sr. born in England 1598.' },
+  { from:1620,to:1680, name:'Colonial Establishment',  desc:'Mayflower lands at Plymouth (1620). Corporal John Gilbert arrives Virginia (1619). Early colonies struggle.' },
+  { from:1681,to:1739, name:'Great Migration Begins',  desc:'William Penn recruits Palatine Germans. Huguenots flee France after 1685 Edict revocation. Philadelphia becomes the gateway.' },
+  { from:1740,to:1762, name:'Great Wagon Road Era',    desc:'750-mile road from Philadelphia opens the southern backcountry. Scots-Irish and German Reformed families flood into Virginia and the Carolinas.' },
+  { from:1763,to:1774, name:'Pre-Revolution Tension',  desc:'Proclamation Line of 1763 forbids western settlement — and is immediately ignored. Land companies race to stake claims.' },
+  { from:1775,to:1783, name:'Revolutionary War',       desc:'Boone cuts the Wilderness Road. Henderson buys Kentucky from the Cherokee. Johann Testerman defects at Monmouth (1778).' },
+  { from:1784,to:1812, name:'Early Republic',          desc:'Virginia Military District opens for veterans. The Natchez Trace (1800) becomes the highway south. Kentucky and Tennessee are states. The frontier reaches the Ohio.' },
+  { from:1813,to:1845, name:'Frontier Expansion',      desc:'Indian Removal Act 1830 clears the Deep South. Allen and Poynor lines push west through western Tennessee into Missouri, Arkansas, and Illinois.' },
+  { from:1846,to:1865, name:'Civil War Era',           desc:'Testerman/Allen family members serve in the Civil War. The nation fractures. Family migration patterns shift dramatically after 1865.' },
+  { from:1866,to:1888, name:'Reconstruction & West',   desc:'Families move into Texas. The Katy (MKT) Railroad enters Indian Territory 1870. James Ambrose Testerman in Palo Pinto County, TX 1887 — near where 42 dominoes are invented.' },
+  { from:1889,to:1920, name:'Oklahoma Land Runs',      desc:'Oklahoma Territory opens 1889. Santa Fe ATSF, Frisco, and Rock Island all bring settlers. All five family lines converge in Oklahoma within a generation. Owasso becomes home.' },
+  { from:1921,to:1945, name:'Depression & WWII',       desc:'Foy Testerman builds C-47s in Long Beach, CA. The Dust Bowl scatters Oklahomans. The family holds on.' },
+  { from:1946,to:1965, name:'Post-War Oklahoma',       desc:'The Testerman family settles in Owasso. Jimmy Donald Testerman carries on the 42 domino tradition learned on his mother\'s lap.' },
+];
+function getEra(yr) { return ERAS.find(e => yr >= e.from && yr <= e.to) || ERAS[ERAS.length-1]; }
+
+/* ═══════════════════════════════════════════════════════════════
+   §2  MIGRATION CORRIDORS  (lon/lat, time-gated)
+   ═══════════════════════════════════════════════════════════════ */
+const CORRIDORS = [
+  { id:'wagon-road', name:'Great Wagon Road', color:'#d4780a', width:3.2, dash:null, startYear:1740,
+    coords:[[-75.16,39.95],[-76.30,40.04],[-76.73,39.96],[-77.72,39.64],[-78.16,39.18],[-79.07,38.15],[-79.94,37.27],[-80.97,36.95]] },
+  { id:'carolina-fork', name:'Carolina Fork', color:'#d4780a', width:2.0, dash:'7,4', startYear:1750,
+    coords:[[-80.97,36.95],[-80.73,36.76],[-80.24,36.10],[-80.47,35.67],[-80.84,35.23]] },
+  { id:'wilderness-road', name:'Wilderness Road', color:'#8b4513', width:3.2, dash:null, startYear:1775,
+    coords:[[-80.97,36.95],[-82.56,36.55],[-83.15,36.62],[-83.67,36.61],[-83.73,36.88],[-84.26,37.01],[-84.27,37.74]] },
+  { id:'western-ext', name:'Western Extension → Louisville', color:'#b07d47', width:2.0, dash:'8,5', startYear:1780,
+    coords:[[-84.27,37.74],[-84.77,37.65],[-85.76,38.25]] },
+  { id:'ohio-flatboat', name:'Ohio River Flatboat Route', color:'#5b8fa8', width:1.8, dash:'5,4', startYear:1790,
+    coords:[[-80.0,40.3],[-82.0,38.8],[-84.5,38.8],[-86.0,37.8],[-87.5,37.5],[-89.2,36.8]] },
+  { id:'southern-route', name:'Southern Expansion (TN→TX)', color:'#a04000', width:2.0, dash:'6,4', startYear:1820,
+    coords:[[-86.8,36.2],[-88.0,34.5],[-90.2,32.3],[-93.5,32.5],[-95.5,30.1],[-96.8,32.8],[-98.2,33.5]] },
+  { id:'texas-road', name:'Texas Road / Osage Trail', color:'#b83232', width:2.0, dash:'6,4', startYear:1840,
+    coords:[[-94.0,37.5],[-94.8,36.2],[-95.4,35.5],[-97.0,34.2],[-97.5,33.8]] },
+  { id:'missouri-route', name:'Missouri/Ozark Route', color:'#7f8c8d', width:1.8, dash:'5,4', startYear:1830,
+    coords:[[-84.5,39.1],[-87.6,38.0],[-90.2,38.6],[-92.2,38.6],[-94.0,37.5],[-94.3,36.5]] },
+  { id:'natchez-trace', name:'Natchez Trace', color:'#4e8c6a', width:2.2, dash:'8,4', startYear:1800,
+    coords:[[-86.78,36.17],[-86.87,35.93],[-87.04,35.61],[-87.33,35.24],[-87.55,34.95],[-88.00,34.65],[-88.70,34.26],[-89.59,33.06],[-90.18,32.30],[-90.98,31.96],[-91.40,31.56]] },
+];
+
+/* ═══════════════════════════════════════════════════════════════
+   §3  LAND GRANTS (polygon vertices, time-gated)
+   ═══════════════════════════════════════════════════════════════ */
+/*
+ * Each grant carries:
+ *   name      → short legend & on-map label
+ *   subtitle  → one-line context shown in popup byline
+ *   desc      → full HTML body for the click-popup
+ *   poly      → polygon vertices [lon,lat]
+ *   labelLon/Lat, color, startYear, endYear
+ */
+const LAND_GRANTS = [
+  // ── COLONIAL / EARLY REPUBLIC ─────────────────────────────────
+  { id:'loyal-land', name:'Loyal Land Co. (1749)',
+    subtitle:'Colonial speculation grant · 800,000 acres',
+    desc:'<b>Loyal Land Company (1749)</b><br>800,000-acre grant from the Virginia Council to a Williamsburg syndicate including Dr. Thomas Walker, who in 1750 led the survey through the <b>Cumberland Gap</b> — the route Boone would later cut as the Wilderness Road. The first formal speculation in trans-Appalachian land.',
+    color:'#884ea0', startYear:1749, endYear:1776,
+    poly:[[-82.6,36.5],[-80.0,36.5],[-80.0,37.9],[-82.6,37.9]],
+    labelLon:-81.3, labelLat:37.2 },
+  { id:'ohio-co', name:'Ohio Co. of Virginia (1749)',
+    subtitle:'Colonial speculation grant · 200,000 acres',
+    desc:'<b>Ohio Company of Virginia (1749)</b><br>200,000 acres in the upper Ohio Valley granted to a syndicate of Virginia gentry — including the Washingtons and Lees. Their effort to claim the Forks of the Ohio triggered the <b>French &amp; Indian War (1754)</b>. Voided by the Proclamation Line of 1763.',
+    color:'#1e8449', startYear:1749, endYear:1763,
+    poly:[[-80.6,38.5],[-79.1,38.5],[-79.1,39.9],[-80.6,39.9]],
+    labelLon:-79.85, labelLat:39.2 },
+  { id:'transylvania', name:'Transylvania Co. (1775)',
+    subtitle:'Henderson Purchase · ~17M acres',
+    desc:'<b>Transylvania Company (1775)</b><br>Judge Richard Henderson bought roughly 17 million acres from the Cherokee at <b>Sycamore Shoals (Mar 1775)</b> — Kentucky and northern Tennessee. He sent Daniel Boone immediately to cut the <b>Wilderness Road</b>. Virginia voided the purchase in 1778, but settlers had already poured through.',
+    color:'#c9a227', startYear:1775, endYear:1778,
+    poly:[[-83.7,36.5],[-86.9,36.5],[-87.3,37.1],[-87.3,38.6],[-84.5,38.6],[-83.9,37.8]],
+    labelLon:-85.7, labelLat:37.6 },
+  { id:'va-military', name:'VA Military District (1784)',
+    subtitle:'Continental veteran bounty land',
+    desc:'<b>Virginia Military District (1784)</b><br>Carved from the Northwest Territory to pay Virginia\'s Continental Line veterans in land instead of cash. Each soldier received acreage scaled to rank — captains and field officers got thousands of acres. Many Allen and Adams ancestors held bounty warrants.',
+    color:'#1a5276', startYear:1784, endYear:1852,
+    poly:[[-84.5,38.8],[-83.3,38.8],[-83.3,40.8],[-84.5,40.8]],
+    labelLon:-83.9, labelLat:39.8 },
+
+  // ── LOUISIANA PURCHASE (defining event · HIGHLIGHTED) ────────────
+  { id:'la-purchase', name:'Louisiana Purchase (1803)',
+    subtitle:'$15M · 828,000 sq mi · Doubled the United States overnight',
+    desc:'<b>Louisiana Purchase — April 30, 1803</b><br>President <b>Thomas Jefferson</b> paid Napoleon Bonaparte <b>$15 million</b> (~3¢ per acre) for <b>828,000 square miles</b> of French claim — the single largest land transaction in U.S. history, <b>doubling the country overnight</b>. James Monroe and Robert R. Livingston signed the treaty in Paris. Within 18 months Lewis &amp; Clark set out up the Missouri; within a century every acre of the Purchase had been organized into states or territories: <b>AR, IA, KS, LA, MN, MO, MT, NE, ND, OK, SD, WY</b>, and parts of <b>CO, NM, TX, MN, MT, MN</b>. <br><br><i style="color:#ffd700;">Every Testerman, Allen, Doty, Fiscus, and Gilbert migration west of the Mississippi after 1803 crossed Louisiana Purchase soil.</i> Harvey Samuel Testerman Sr. dying in Newton Co. MO (1853); James Ambrose settling in Love Co. OK (1901); Foy John born in Marietta OK (1911); Jimmy Donald born in Amber OK (1936) — <b>all of it</b> sits on the land Jefferson bought.',
+    highlight:true,
+    color:'#ffd700', startYear:1803, endYear:1860,
+    poly:[[-114.0,49.0],[-95.15,49.0],[-93.5,45.5],[-91.6,43.5],[-90.2,38.7],[-89.6,36.5],[-90.2,34.8],[-91.1,32.3],[-91.0,30.4],[-89.4,29.1],[-91.3,29.5],[-93.8,29.7],[-94.0,32.0],[-94.0,33.6],[-100.0,36.5],[-103.0,36.5],[-104.5,36.5],[-106.5,37.0],[-106.0,40.0],[-107.5,43.0],[-111.0,44.5],[-113.5,47.0],[-114.0,49.0]],
+    labelLon:-100.0, labelLat:42.5 },
+
+  // ── MISSOURI ──────────────────────────────────────────────────
+  { id:'new-madrid', name:'New Madrid Certificates (1815)',
+    subtitle:'Earthquake relief · ~500,000 acres',
+    desc:'<b>New Madrid Certificates (1815)</b><br>After the cataclysmic <b>New Madrid earthquakes of 1811–12</b> liquefied the Missouri Bootheel, Congress let survivors trade their ruined claims for federal certificates redeemable anywhere in Missouri Territory. The certificates were heavily speculated and ended up underwriting much of the early Missouri frontier — including the Ozark plateau where the <b>Allen, Doty, and Testerman</b> lines later settled.',
+    color:'#a04060', startYear:1815, endYear:1835,
+    poly:[[-90.30,36.00],[-89.50,36.00],[-89.50,36.72],[-90.30,36.72]],
+    labelLon:-89.90, labelLat:36.36 },
+  { id:'platte-purchase', name:'Platte Purchase (1836)',
+    subtitle:'NW Missouri · ~3,150 sq mi',
+    desc:'<b>Platte Purchase (1836)</b><br>The Iowa, Sac, and Fox tribes ceded the triangle of land between the Missouri River and the original NW corner of the state. Added to Missouri in 1837, opening the <b>St. Joseph</b> region — soon the jumping-off point for the Oregon and California Trails.',
+    color:'#7d3c98', startYear:1836, endYear:1860,
+    poly:[[-95.77,39.55],[-94.60,39.55],[-94.60,40.58],[-95.77,40.58]],
+    labelLon:-95.18, labelLat:40.06 },
+
+  // ── ARKANSAS ──────────────────────────────────────────────────
+  { id:'ar-bounty', name:"Arkansas Bounty &amp; Lovely's Purchase (1817–28)",
+    subtitle:'War of 1812 vet bounty + Cherokee cession',
+    desc:"<b>Arkansas Bounty Lands &amp; Lovely's Purchase (1817–1828)</b><br>Two overlapping openings filled the Arkansas and White River valleys. <b>Lovely's Purchase (1816)</b> was a Cherokee cession in NW Arkansas administered by Indian agent William L. Lovely. The 1817 <b>War of 1812 bounty</b> assigned three million acres to veterans. Together they pulled migrants out of Tennessee and Kentucky into the Ozarks — where the <b>Doty</b> and <b>Allen</b> lines lingered before pushing on to Newton County, Missouri and east Texas.",
+    color:'#cd6155', startYear:1817, endYear:1840,
+    poly:[[-94.62,34.30],[-91.00,34.30],[-91.00,36.50],[-94.62,36.50]],
+    labelLon:-92.80, labelLat:35.40 },
+
+  // ── KANSAS ────────────────────────────────────────────────────
+  { id:'ks-homestead', name:'Kansas Homestead Lands (1862)',
+    subtitle:'Homestead Act · 160 acres free',
+    desc:'<b>Kansas Homestead Lands (1862)</b><br>The <b>Homestead Act</b> let any head of household claim 160 acres of surveyed federal land for a $10 filing fee, gaining title after five years\' residence and improvement. Kansas — fresh out of <b>Bleeding Kansas</b> and admitted as a free state in 1861 — became the act\'s largest single proving ground. The Kansas Pacific and Santa Fe railroads sold the adjacent odd-numbered sections under their own land-grant charters, accelerating the rush.',
+    color:'#239b56', startYear:1862, endYear:1890,
+    poly:[[-99.00,37.00],[-94.60,37.00],[-94.60,39.50],[-99.00,39.50]],
+    labelLon:-96.80, labelLat:38.25 },
+  { id:'osage-trust', name:'Osage Trust Lands (1870)',
+    subtitle:'SE Kansas · Osage diminished reserve',
+    desc:'<b>Osage Trust Lands (1870)</b><br>The Osage Diminished Reserve in southeastern Kansas was sold to settlers at $1.25 per acre under the Drum Creek Treaty. Post–Civil War homesteaders flooded in, pushing the Osage south into Indian Territory — where their new reservation later struck oil and produced the wealthiest per-capita community in early-20th-century America.',
+    color:'#117a65', startYear:1870, endYear:1880,
+    poly:[[-96.50,37.00],[-94.60,37.00],[-94.60,38.00],[-96.50,38.00]],
+    labelLon:-95.55, labelLat:37.50 },
+
+  // ── TEXAS ─────────────────────────────────────────────────────
+  { id:'austin-colony', name:"Austin's Colony (1821)",
+    subtitle:'Old Three Hundred · Mexican empresario grant',
+    desc:'<b>Stephen F. Austin\'s Colony (1821)</b><br>The first legal Anglo settlement in Mexican Texas. Moses Austin negotiated the empresario grant from Spain in 1820; his son <b>Stephen F. Austin</b> inherited the contract and brought in the <b>"Old Three Hundred"</b> families between the Brazos and Colorado rivers. Each family head received ~4,605 acres (one league + one labor) in exchange for swearing allegiance to Mexico and converting (nominally) to Catholicism.',
+    color:'#b9770e', startYear:1821, endYear:1836,
+    poly:[[-96.80,28.80],[-95.00,28.80],[-95.00,31.00],[-96.80,31.00]],
+    labelLon:-95.90, labelLat:29.90 },
+  { id:'tx-headright', name:'Republic of Texas Headrights (1836–42)',
+    subtitle:'Independence-era land grants',
+    desc:'<b>Republic of Texas Headrights (1836–1842)</b><br>After independence the Republic granted land by class:<br>• <b>1st-class</b> — 4,605 acres to heads of family resident before March 2, 1836<br>• <b>2nd-class</b> — 1,280 acres to those arriving 1836–1837<br>• <b>3rd-class</b> — 640 acres for 1837–1842 arrivals<br>Single men received half. The system pulled migrants out of Tennessee, Mississippi, and Arkansas at exactly the moment the Allen and Doty lines were on the move.',
+    color:'#d68910', startYear:1836, endYear:1845,
+    poly:[[-99.50,29.00],[-94.50,29.00],[-94.50,33.50],[-99.50,33.50]],
+    labelLon:-97.00, labelLat:31.20 },
+  { id:'peters-colony', name:'Peters Colony (1841)',
+    subtitle:'North Texas empresario grant',
+    desc:'<b>Peters Colony (1841)</b><br>W.S. Peters and his Louisville investors took an empresario contract from the Republic of Texas to settle the rolling blackland prairie north of the Trinity. Over 10,000 families took grants of <b>640 acres (heads of family) or 320 acres (single men)</b> in what became <b>Dallas, Tarrant, Denton, and Collin counties</b> — the present-day DFW metroplex where Darrell lives today.',
+    color:'#ca6f1e', startYear:1841, endYear:1853,
+    poly:[[-98.50,32.70],[-96.00,32.70],[-96.00,33.90],[-98.50,33.90]],
+    labelLon:-97.25, labelLat:33.30 },
+
+  // ── NATIVE SOVEREIGNTY ────────────────────────────────────────
+  { id:'comancheria', name:'Comanchería',
+    subtitle:'Comanche Empire · ~1700–1875',
+    desc:'<b>Comanchería — The Comanche Empire</b><br>Around <b>1700</b>, the Comanche broke from their Shoshone kin in the central Rockies, acquired horses traded north out of Spanish New Mexico, and erupted onto the southern plains. Within a generation they had displaced the Apache and become the dominant military and economic power between the Arkansas and the Edwards Plateau — a sovereignty so complete that historian Pekka Hämäläinen calls it an "empire."<br><br>At its peak (~1840) <b>Comanchería</b> stretched from the Arkansas River south to the Hill Country, and from the Pecos east to the Cross Timbers. They controlled the bison economy, raided deep into northern Mexico, levied tribute from Spanish and Anglo settlers alike, and fought New Spain, Mexico, the Republic of Texas, and the United States in turn.<br><br>The empire ended in the <b>Red River War</b>: Col. Ranald Mackenzie destroyed the Comanche horse herd at the <b>Battle of Palo Duro Canyon</b> (Sep 28, 1874), and on <b>June 2, 1875</b> <b>Quanah Parker</b> — son of Comanche chief Peta Nocona and the captive Cynthia Ann Parker — led the last free Comanche band onto the reservation at Fort Sill.<br><br><i style="color:#e8a830;">Darrell carries a distant cousinship to Quanah Parker through the Parker line — a thread of the same southern frontier that produced both the Testermans of Palo Pinto County and the last war chief of the Comanche.</i>',
+    color:'#a93226', startYear:1700, endYear:1875,
+    poly:[[-104.50,33.00],[-103.50,38.00],[-99.50,38.00],[-97.00,37.50],[-97.50,35.50],[-98.00,32.50],[-99.50,30.00],[-101.00,29.50],[-103.00,30.50],[-104.50,33.00]],
+    labelLon:-101.00, labelLat:34.00 },
+
+  // ── OKLAHOMA / INDIAN TERRITORY ───────────────────────────────
+  { id:'unassigned-lands', name:'Unassigned Lands — Run of 1889',
+    subtitle:'~1.9M acres · noon, April 22, 1889',
+    desc:'<b>Unassigned Lands — The Land Run of 1889</b><br>At noon on <b>April 22, 1889</b>, the federal government opened ~1.9 million acres of central Indian Territory — the "Unassigned Lands" between the Creek and Cherokee outlets — to white settlement on a first-come basis. By sundown, <b>Guthrie</b> and <b>Oklahoma City</b> were tent cities of 10,000. The <b>Santa Fe ATSF</b> railroad was the supply artery; "Sooners" who jumped the gun gave Oklahoma its nickname.',
+    color:'#e8a830', startYear:1889, endYear:1907,
+    poly:[[-98.00,35.00],[-96.75,35.00],[-96.75,36.05],[-98.00,36.05]],
+    labelLon:-97.40, labelLat:35.55 },
+  { id:'cherokee-outlet', name:'Cherokee Outlet — Run of 1893',
+    subtitle:'~6.5M acres · largest land run in U.S. history',
+    desc:'<b>Cherokee Outlet — The Land Run of 1893</b><br>On <b>September 16, 1893</b>, ~6.5 million acres of the Cherokee Outlet were thrown open — the <b>largest land run in U.S. history</b>. Over 100,000 settlers staged along the Kansas border and raced south at noon. Most claims were dry plains; many were abandoned within five years. The run finalized the encirclement of the Five Tribes and set the stage for Oklahoma statehood (1907).',
+    color:'#f4a460', startYear:1893, endYear:1907,
+    poly:[[-100.00,36.50],[-96.00,36.50],[-96.00,37.00],[-100.00,37.00]],
+    labelLon:-98.00, labelLat:36.75 },
+];
+
+/* ═══════════════════════════════════════════════════════════════
+   §4  EVENT MARKERS (battles ★, treaties ◆, traditions 🁣)
+   ═══════════════════════════════════════════════════════════════ */
+const EVENT_MARKERS = [
+  { id:'battle-alamance',    lat:36.08, lon:-79.43, year:1771, type:'battle',  name:'Battle of Alamance (1771)',     desc:'NC Regulator uprising crushed. Many backcountry families flee west rather than submit.' },
+  { id:'battle-pt-pleasant', lat:38.85, lon:-82.13, year:1774, type:'battle',  name:"Battle of Point Pleasant (1774)", desc:"Dunmore's War — Shawnee defeated. Opens the Ohio Valley to colonial pressure." },
+  { id:'treaty-sycamore',    lat:36.34, lon:-82.21, year:1775, type:'treaty',  name:"Sycamore Shoals Treaty (Mar 1775)", desc:"Henderson's Transylvania Co. buys ~17M acres from the Cherokee. Boone leaves immediately after to cut the Wilderness Road." },
+  { id:'treaty-long-island', lat:36.55, lon:-82.56, year:1777, type:'treaty',  name:'Treaty of Long Island (1777)',  desc:'Cherokee cede the Holston Valley. Opens the staging ground for Kentucky migration.' },
+  { id:'battle-monmouth',    lat:40.26, lon:-74.26, year:1778, type:'battle',  name:'Battle of Monmouth (Jun 28, 1778)', desc:'Johann/Georg Testerman (Hessian mercenary) defects to the Continental side here, wounded. Takes an American name and settles in the Virginia frontier.' },
+  { id:'battle-kings-mtn',   lat:35.14, lon:-81.39, year:1780, type:'battle',  name:'Battle of Kings Mountain (1780)', desc:'Overmountain Men crush British loyalists. Turning point of the Southern campaign. Many Allen/Langston ancestors lived in this zone.' },
+  { id:'battle-blue-licks',  lat:38.44, lon:-83.99, year:1782, type:'battle',  name:'Battle of Blue Licks (Aug 1782)', desc:"Last major battle of the Revolution. Daniel Boone's son Israel killed here." },
+  { id:'domino-42', lat:32.77, lon:-98.32, year:1887, type:'tradition',
+    name:'The 42 Domino Game — Palo Pinto County, TX',
+    shortDesc:'42 invented nearby 1887. James Ambrose Testerman was here — the tradition passed 4 generations to Jimmy.',
+    desc:'<b style="color:#e8a830;font-family:\'Cinzel\',serif;font-size:12px;">The 42 Domino Tradition</b><br><br>In 1887, two schoolboys in Garner, Parker County — William Thomas and Charles Vásquez — invented 42 to sidestep their parents\' ban on card games. Parker County sits directly adjacent to Palo Pinto County.<br><br><b>James Ambrose Testerman</b> (b. 1866, Newton Co MO) was living in Palo Pinto County that same year — the precise time and place of the game\'s birth.<br><br><span style="color:#e8a830;font-weight:600;">Four generations of the tradition:</span><br>① James Ambrose learns 42 in Palo Pinto County, 1887<br>② Passes it to son Foy John Testerman (b. 1911)<br>③ Foy and Odela play 42 in their Owasso living room<br>④ Jimmy Donald learns sitting on Odela\'s lap<br><br><i style="color:#7a7a99;font-size:10px;">Jimmy documented this in a personal memoir note attached to his FamilySearch record.</i>' },
+];
+
+/* ═══════════════════════════════════════════════════════════════
+   §5  PROCLAMATION LINE OF 1763
+   ═══════════════════════════════════════════════════════════════ */
+const PROC_LINE = {
+  startYear:1763, endYear:1783,
+  coords:[[-76.0,41.1],[-77.3,40.3],[-78.4,39.5],[-79.4,38.5],[-80.3,37.6],[-81.4,36.8],[-82.4,35.7],[-83.6,35.1]],
+};
+
+/* ═══════════════════════════════════════════════════════════════
+   §6  HISTORICAL RAILROADS (time-gated, animated appearance)
+   ═══════════════════════════════════════════════════════════════ */
+const RAILROADS = [
+  { id:'ln', name:'Louisville & Nashville (L&N)', color:'#d4a657', width:2.0, startYear:1855,
+    desc:'Louisville KY → Nashville TN. Essential artery for Tennessee and Kentucky ancestors moving south. Allen family territory.',
+    coords:[[-85.76,38.25],[-85.90,37.68],[-86.44,37.07],[-86.78,36.17]] },
+  { id:'etvg', name:'E. Tennessee, Virginia & Georgia (Southern)', color:'#b8860b', width:1.8, startYear:1858,
+    desc:'Bristol VA → Knoxville TN → Chattanooga. Threaded the Appalachian corridor through Ashe County NC / Hancock County TN — Testerman and Allen territory.',
+    coords:[[-82.17,36.60],[-82.56,36.55],[-83.19,36.62],[-83.93,35.96],[-85.31,35.05]] },
+  { id:'katy', name:'Missouri–Kansas–Texas (MKT / Katy)', color:'#e05c5c', width:2.6, startYear:1870,
+    desc:'The Katy — first railroad into Indian Territory (1870), reaching Denison TX 1872. The primary route for ancestors moving from Newton County MO south through Indian Territory toward Texas.',
+    coords:[[-93.22,38.70],[-94.80,37.40],[-95.28,37.34],[-95.09,37.02],[-95.15,36.58],[-95.37,35.74],[-95.78,34.89],[-96.10,34.42],[-96.38,34.03],[-96.54,33.77]] },
+  { id:'ap', name:'Atlantic & Pacific (A&P) — St. Louis to Neosho', color:'#8e44ad', width:2.2, startYear:1871,
+    desc:'Chartered by Congress 1866 as the southern transcontinental route. Built west from St. Louis through the Missouri Ozarks — Pacific, Sullivan, Rolla, Lebanon, Springfield, Pierce City — and reached <b>Neosho, Newton County, MO in October 1871</b>, the same county where Harvey Samuel Testerman Sr. had died in 1853 and where his son Ambrose Marion Testerman (b.1845) was still living at age 26. The A&P bankrupted in 1875; the St. Louis & San Francisco (Frisco) acquired the line in 1876 and eventually pushed it to Sapulpa/Tulsa by 1882. The A&P and the later Frisco are effectively the same corridor under two names — this segment is the eastern half that existed eleven years before the Frisco brand took over.',
+    coords:[[-90.20,38.62],[-90.74,38.48],[-91.16,38.21],[-91.77,37.95],[-92.66,37.68],[-93.29,37.21],[-94.00,36.95],[-94.37,36.87]] },
+  { id:'ap-ext', name:'A&P extension — Neosho to Vinita (Cherokee Nation)', color:'#8e44ad', width:2.2, startYear:1872,
+    desc:'<b>A&P Phase 2</b>. By <b>August 1872</b> the A&P had pushed 8 miles west of Neosho to <b>Seneca, MO</b> at the Indian Territory line, then crossed into the <b>Cherokee Nation</b> and built southwest to <b>Vinita, IT</b> — where it crossed the Katy (MKT) in the famous A&P / Katy junction. This made Vinita the first true east-west rail transfer point in Indian Territory, and gave Newton County, MO families like Ambrose Marion Testerman (b.1845) a potential rail route south: <b>A&P to Vinita → Katy south to Denison, TX (Dec 1872) → H&TC south to Dallas</b>. Construction halted at Vinita after the 1875 bankruptcy; Frisco later resumed and reached Sapulpa 1886.',
+    coords:[[-94.37,36.87],[-94.61,36.84],[-94.82,36.75],[-95.00,36.65],[-95.15,36.58]] },
+  { id:'htc', name:'Houston & Texas Central (H&TC)', color:'#138d75', width:2.0, startYear:1872,
+    desc:'Chartered 1848, the <b>Houston & Texas Central</b> built north from the Gulf — Houston → Hempstead → Bryan → Hearne → Corsicana → <b>Dallas (1872)</b> → Sherman → <b>Denison (Dec 1872)</b>. At Denison the H&TC met the Katy coming south from Kansas through Indian Territory, creating the first continuous rail route from Missouri all the way to Houston. For Ambrose Marion Testerman migrating from Newton County, MO toward Erath County, TX (settled 1878), the H&TC was the Texas leg of a potential <b>A&P → Katy → H&TC</b> chain — though his actual t-rc waypoint at Colbert\'s Ferry (1873) leaves open whether he rode the rails or wagon-forded beside them. The last leg to Erath County was wagon either way; no rail reached Stephenville until 1889.',
+    coords:[[-95.37,29.76],[-96.08,30.10],[-96.30,30.62],[-96.60,30.88],[-96.90,31.31],[-96.47,32.10],[-96.80,32.78],[-96.61,33.64],[-96.54,33.76]] },
+  { id:'tp', name:'Texas & Pacific (T&P)', color:'#e8713a', width:2.2, startYear:1873,
+    desc:'Marshall TX → Dallas → Fort Worth → Palo Pinto. Ran directly through Erath County (Testerman settlement) and Palo Pinto County (Tisdale Doty / where 42 dominoes were invented 1887).',
+    coords:[[-94.37,32.54],[-95.93,32.73],[-96.80,32.78],[-97.29,32.75],[-97.84,32.54],[-98.37,32.45],[-98.70,32.45],[-99.08,32.45],[-100.04,32.50],[-101.84,33.14]] },
+  { id:'fwdc', name:'Fort Worth & Denver City (FW&DC)', color:'#cd853f', width:2.0, startYear:1882,
+    desc:'Built north-northwest out of Fort Worth beginning 1881: Fort Worth → Decatur → Bowie → Henrietta → <b>Wichita Falls (Sept 1882)</b>, then continued to Amarillo (1887) and Texline (1888) to meet the Colorado & Southern. <b>The missing leg of James Ambrose Testerman\'s 1898 migration:</b> this is how he moved from the T&P corridor (Abilene / Jones County) up to the Red River bend. His t-rd waypoint at Wichita Falls (1898) sits right on this line. From there, the final 100 miles east to Marietta, Love County OK (1901) were likely wagon — no direct east-bound rail existed between Wichita Falls and Gainesville/Marietta until 1903.',
+    coords:[[-97.33,32.75],[-97.59,33.24],[-97.85,33.56],[-98.20,33.82],[-98.49,33.91]] },
+  { id:'frisco', name:'St. Louis & San Francisco (Frisco)', color:'#9b59b6', width:2.0, startYear:1882,
+    desc:'St. Louis MO → Springfield → Indian Territory → Sapulpa/Tulsa. Connected Ozark families to the Creek Nation and Rogers County — where Poynor and Gilbert lines converged near Claremore and Collinsville.',
+    coords:[[-90.20,38.62],[-92.10,37.50],[-93.30,37.20],[-94.16,36.07],[-94.56,35.81],[-95.50,36.00],[-95.81,36.13],[-95.99,36.15]] },
+  { id:'atsf', name:'Atchison, Topeka & Santa Fe (ATSF / GC&SF)', color:'#c0392b', width:2.0, startYear:1887,
+    desc:'Entered Indian Territory 1887. The Santa Fe system — with its <b>Gulf, Colorado & Santa Fe (GC&SF)</b> subsidiary completing the Texas leg — ran Kansas → Guthrie → Oklahoma City → Purcell → Pauls Valley → Ardmore → <b>Marietta</b> → across Red River to Gainesville TX → Fort Worth. The main supply artery for the 1889 Oklahoma Land Run; settlers flooded the Unassigned Lands along this line. <b>For James Ambrose Testerman, this was the Oklahoma-arrival road:</b> the GC&SF put <b>Marietta, Love County</b> (his 1901 settlement, where he died 1937 and where Foy John was born 1911) squarely on the Santa Fe corridor.',
+    coords:[[-97.50,37.70],[-97.34,37.00],[-97.00,36.50],[-97.36,35.88],[-97.44,35.23],[-97.36,34.97],[-97.24,34.67],[-97.05,33.84]] },
+  { id:'rockisland', name:'Rock Island (CRI&P)', color:'#2980b9', width:1.8, startYear:1892,
+    desc:'Entered Oklahoma Territory from Kansas 1892. Main north-south line: Enid → Kingfisher → El Reno → <b>Amber</b> → Chickasha → Marlow → Duncan → Waurika, then crossed Red River at Terral → Ringgold TX. <b>This was Jimmy Donald Testerman\'s corridor</b>: born 1936 in <b>Amber, Grady County, OK</b>, right on the Rock Island main line. Not James Ambrose\'s road (his migration to Marietta 1898–1901 used T&P + FW&DC + Santa Fe further east) — the Rock Island\'s family relevance is the grandson\'s generation.',
+    coords:[[-99.56,36.04],[-99.00,36.10],[-97.88,36.39],[-97.93,35.52],[-97.87,35.17],[-97.93,35.05],[-97.93,34.74],[-98.08,34.00]] },
+];
+
+/* ═══════════════════════════════════════════════════════════════
+   §7  RIVERS
+   ═══════════════════════════════════════════════════════════════ */
+const RIVERS = [
+  { name:'Mississippi', coords:[[-90.5,46.5],[-90.2,44.0],[-89.5,41.0],[-89.2,38.0],[-89.5,36.0],[-90.0,33.0],[-91.0,30.5],[-90.1,29.5]] },
+  { name:'Ohio',        coords:[[-80.0,40.3],[-82.5,38.7],[-84.4,39.1],[-86.0,37.8],[-87.5,37.5],[-88.9,37.0],[-89.1,36.9]] },
+  { name:'Missouri',    coords:[[-96.4,43.5],[-96.0,41.5],[-95.5,41.3],[-94.0,39.5],[-93.5,38.8],[-90.4,38.8]] },
+  { name:'Tennessee',   coords:[[-84.0,35.7],[-85.5,35.2],[-86.8,35.5],[-87.6,34.9],[-88.1,35.0],[-87.5,37.1]] },
+  { name:'Cumberland',  coords:[[-83.7,36.6],[-85.0,36.5],[-86.8,36.4],[-87.5,37.0],[-88.4,37.1]] },
+  { name:'Red River',   coords:[[-100.0,34.5],[-97.5,33.8],[-95.0,33.8],[-93.0,33.6],[-91.5,33.5]] },
+  { name:'Arkansas',    coords:[[-96.0,36.5],[-94.5,35.5],[-92.5,34.5],[-91.0,33.8],[-91.0,33.8]] },
+];
+
+/* ═══════════════════════════════════════════════════════════════
+   §8  FAMILY LINE DATA  — DB-verified, sorted chronologically
+   ───────────────────────────────────────────────────────────────
+   v13 fixes vs v12:
+     • Allen line: duplicate al-r11/al-r12 ids replaced
+     • All waypoint arrays sorted by year before path generation
+       (handled in updateFamilyLines, not the source data, so the
+       human-readable order in the source is preserved)
+   ═══════════════════════════════════════════════════════════════ */
+const FAMILIES = {
+
+  // ① TESTERMAN ─────────────────────────────────────────────────
+  testerman:{
+    name:'Testerman', color:'#e74c3c',
+    waypoints:[
+      { id:'t-de',  name:'Lichtenberg, Neuruppin, Brandenburg',  lat:52.93, lon:-16, year:1753, type:'origin',
+        ancestor:'Johann Thomas Stephen Testerman Sr', desc:'Born 1753-08-28 in Lichtenberg, Neuruppin, Brandenburg (Prussia). Conscripted as Hessian mercenary for British service in American Revolution. DB confirmed.' },
+      { id:'t-nj',  name:'Battle of Monmouth, NJ', lat:40.26, lon:-74.26, year:1778, type:'battle',
+        ancestor:'Johann Thomas Stephen Testerman Sr', desc:'June 28, 1778 — Defects from Hessian forces. Wounded in battle. Joins Continental Army. DB confirmed.' },
+      { id:'t-r1',  name:'Philadelphia / Continental staging', lat:39.95, lon:-75.16, year:1779, type:'transit',
+        desc:'After defecting at Monmouth and being treated for his wound, Johann would have rejoined Continental ranks staging out of Philadelphia. Many former Hessians took American names here and were paroled into the Pennsylvania interior to work for German-speaking farmers.' },
+      { id:'t-r2',  name:'Winchester — Lower Shenandoah Valley, VA', lat:39.18, lon:-78.16, year:1781, type:'transit',
+        desc:'Winchester was the gateway from the Pennsylvania Germans (Pennsylvania Dutch) into the Shenandoah Valley. The "Great Wagon Road" funneled German-speaking veterans south through here toward the Virginia and Carolina backcountry.' },
+      { id:'t-r3',  name:'Augusta County, VA — Staunton', lat:38.15, lon:-79.07, year:1782, type:'transit',
+        desc:'Staunton, county seat of Augusta County, was the principal stop on the Valley Pike between Winchester and the upper Shenandoah. Scots-Irish and German Reformed settlers dominated the county.' },
+      { id:'t-r4',  name:'Botetourt County, VA — upper Roanoke Valley', lat:37.27, lon:-79.94, year:1783, type:'transit',
+        desc:'The upper Roanoke Valley was the next staging ground south of Augusta — the southwestern terminus of the Great Wagon Road before it branched toward the New River and the Holston. Many Revolutionary veterans took bounty land here.' },
+      { id:'t-r5',  name:'Fort Chiswell / New River corridor (then Montgomery Co., later Wythe), VA', lat:36.95, lon:-81.05, year:1784, type:'transit',
+        ancestor:'Johann Thomas Stephen Testerman Sr',
+        desc:'v15: retimed 1790→1784 and repositioned ~Fort Chiswell. In 1784 this ground was still Montgomery County, VA (formed 1776 from Fincastle); Wythe was not organized until 1790. The Great Wagon Road descending from the upper Roanoke crossed the divide here into the New River drainage near Fort Chiswell and the lead mines, then followed the New River SW toward Grayson. A wagon party bound from Botetourt (1783) to the NC line (Grayson 1785) had no realistic alternative to this corridor.' },
+      { id:'t-va',  name:'Grayson County, VA', lat:36.63, lon:-81.13, year:1785, type:'settlement',
+        ancestor:'Johann Thomas Stephen Testerman Sr', desc:'Settles in SW Virginia frontier. DB confirms children born here: Elizabeth (1786), Peter (1794), Thomas Jr (1798).' },
+      { id:'t-bnc', name:'Big Helton Creek, Ashe County, NC', lat:36.50, lon:-81.47, year:1800, type:'settlement',
+        ancestor:'Johann Thomas Stephen Testerman Sr', desc:'DB VERIFIED: Johann died 1829 in Big Helton Creek, Ashe County, NC. Harvey Samuel Testerman born here 1818.' },
+      { id:'t-r6',  name:'Greene/Hawkins County corridor, East TN', lat:36.20, lon:-83.20, year:1820, type:'transit',
+        desc:'The Holston Valley corridor through Greene and Hawkins counties was the wagon route from the Ashe County NC mountains down into Hancock County, TN — settled almost entirely by Carolina backcountry families spilling over the Blue Ridge.' },
+      { id:'t-tn',  name:'Sneedville, Hancock County, TN', lat:36.52, lon:-83.26, year:1840, type:'settlement',
+        ancestor:'Thomas Testerman Jr.', desc:'DB VERIFIED: Thomas Testerman Jr. (b.1798 Grayson Co VA) died 1840 in Sneedville, Hancock County, Tennessee.' },
+      { id:'t-r7',  name:'Nashville — Cumberland River crossing', lat:36.10, lon:-86.80, year:1845, type:'transit',
+        desc:'Nashville was the crossroads of every road heading west out of East Tennessee. The Natchez Trace ran south, the Memphis road ran west, and the Cumberland River carried freight north into Kentucky and the Ohio system.' },
+      { id:'t-r8',  name:'Cape Girardeau, MO — Mississippi crossing', lat:37.00, lon:-89.50, year:1848, type:'transit',
+        desc:'The Cape Girardeau ferry was one of the major Mississippi crossings for families moving from middle Tennessee or western Kentucky into the new Missouri frontier. Many landed here briefly before pushing west toward Springfield.' },
+      { id:'t-r9',  name:'Springfield, MO — Ozark crossroads', lat:37.00, lon:-92.00, year:1849, type:'transit',
+        desc:'Springfield (founded 1838) was the supply hub for the southwest Missouri Ozarks. The Wire Road — the Springfield-to-Fort-Smith telegraph route — funneled migrants south toward Newton County and the Indian Territory line.' },
+      { id:'t-mo',  name:'Newton County, MO', lat:36.88, lon:-94.33, year:1850, type:'settlement',
+        ancestor:'Harvey Samuel Testerman Sr', desc:'DB VERIFIED: Harvey Samuel Testerman Sr. b.1818 Ashe County NC; d.1853 Newton County MO. Son Ambrose Marion Testerman born here 1845-09-12.' },
+      { id:'t-ra',  name:'NW Arkansas — Indian Territory border', lat:36.50, lon:-94.80, year:1860, type:'transit',
+        desc:'The Cherokee Nation line ran just west of Newton County. After the Civil War, Testerman families staged here on the Arkansas side before crossing into the Creek Nation toward the eventual Texas migration.' },
+      { id:'t-rb',  name:'Creek Nation — eastern Indian Territory', lat:35.50, lon:-96.00, year:1868, type:'transit',
+        desc:'After the Civil War, the Reconstruction Treaties of 1866 forced the Five Civilized Tribes to allow non-Indian transit through Indian Territory. The MKT (Katy) railroad (1870) would soon cut south through this exact corridor.' },
+      { id:'t-rc',  name:'Red River crossing — near Colbert\'s Ferry, OK/TX', lat:34.00, lon:-97.10, year:1873, type:'transit',
+        desc:'Colbert\'s Ferry, owned by Chickasaw planter Benjamin Franklin Colbert, was the principal Red River crossing into Texas — the same crossing the Katy railroad bridged in 1872. The Testermans crossed here heading for the new ranching country of Erath County.' },
+      { id:'t-ks',  name:'Erath County, TX', lat:32.22, lon:-98.21, year:1878, type:'settlement',
+        ancestor:'Ambrose Marion Testerman', desc:'DB VERIFIED: Ambrose Marion Testerman (b.1845 Newton MO) settles here. Baptist minister. Son James Ambrose marries Leona Doty 1888.' },
+      { id:'t-tx2', name:'Avoca, Jones County, TX', lat:32.49, lon:-99.71, year:1887, type:'settlement',
+        ancestor:'Ambrose Marion Testerman', desc:'DB VERIFIED: Ambrose Marion died 1902-10-11 in Avoca, Jones County, TX. James Ambrose also present — 1887 is the precise era of the 42 domino game invention nearby in Palo Pinto County.' },
+      { id:'t-rd',  name:'Wichita Falls / Red River bend, TX', lat:33.50, lon:-98.50, year:1898, type:'transit',
+        desc:'After Ambrose Marion\'s years in Jones County, James Ambrose drifted northeast along the Red River frontier toward the Indian Territory line. Wichita Falls (founded 1882) was the main supply town on this route.' },
+      { id:'t-ok1', name:'Marietta, Love County, OK', lat:33.94, lon:-97.12, year:1901, type:'settlement',
+        ancestor:'James Ambrose Testerman', desc:'DB VERIFIED: James Ambrose Testerman (b.1866 Newton MO; d.1937 Love County OK). Foy John Testerman born 1911-06-03 Marietta; twin Roy James born same day at Cannon, OK.' },
+      { id:'t-amb', name:'Amber, Grady County, OK', lat:35.10, lon:-97.87, year:1936, type:'birth',
+        ancestor:'Jimmy Donald Testerman', desc:'DB VERIFIED: Jimmy Donald Testerman born 1936-06-07 in Amber, Grady County, Oklahoma. Grew up in Owasso. Died 2020-12-03 McKinney, Collin County, Texas.' },
+      { id:'t-ok2', name:'Owasso, Tulsa County, OK', lat:36.27, lon:-95.85, year:1945, type:'settlement',
+        ancestor:'Foy John Testerman', desc:'DB VERIFIED: Foy John Testerman (b.1911 Marietta OK; d.1993 Owasso). Built C-47 Skytrains at Douglas Aircraft Long Beach during WWII. Jimmy learned 42 dominoes on mother Odela\'s lap here.' },
+    ]
+  },
+
+  // ② ALLEN / LANGSTON ──────────────────────────────────────────
+  // v13 NOTE: This line has two parallel sub-branches that briefly diverge —
+  // William Jesse / Egbert Allen migrate down to Texas (Fort Bend), while
+  // Thomas Allen is born in Clay County MO and his line goes through Arkansas.
+  // The sort-by-year approach shows them as a single chronological flow.
+  // Duplicate ids al-r11/al-r12 from v12 have been renamed al-r15/al-r16.
+  // v13.1: every former 'route' inflection point now carries a name + desc
+  // and is rendered as a smaller 'transit' dot — explains why the line bends.
+  allen:{
+    name:'Allen / Langston', color:'#3498db',
+    waypoints:[
+      { id:'al-va1', name:'St Peters, New Kent, Virginia', lat:37.50, lon:-77.00, year:1704, type:'birth',
+        ancestor:'Lt. Robert Samuel David Allen Jr', desc:'DB VERIFIED: Lieut. Robert Samuel David Allen Jr born 1704-04-22 in St Peters, New Kent, Virginia.' },
+      { id:'al-r1',  name:'James River Piedmont — Cumberland County, VA', lat:37.20, lon:-78.10, year:1715, type:'transit',
+        desc:'The Allens followed the James River corridor inland from the Tidewater toward the upper Piedmont. By the 1710s, settlement was pushing past the fall line at Richmond into present-day Cumberland and Buckingham counties — the last good tobacco land before the Blue Ridge.' },
+      { id:'al-va2', name:'Amherst, Virginia', lat:37.60, lon:-79.10, year:1724, type:'birth',
+        ancestor:'William Carr Allen Sr.', desc:'DB VERIFIED: William Carr Allen Sr. born 1724-05-07 in Amherst, Manahoac Tribe Settlement, Colony of Virginia. Died 1789 in St James Parish, Mecklenburg, Virginia.' },
+      { id:'al-nc1', name:'Caswell County, NC', lat:36.40, lon:-79.30, year:1750, type:'settlement',
+        ancestor:'Lt. Robert Samuel David Allen Jr', desc:'DB VERIFIED: Lieut. Robert Allen Jr (b.1704 New Kent VA) died 1784 in Caswell County, North Carolina. Revolutionary War officer.' },
+      { id:'al-r2b', name:'Roanoke River crossing — VA/NC line', lat:36.60, lon:-78.90, year:1745, type:'transit',
+        desc:'The Allens crossed the Roanoke into North Carolina along the wagon roads feeding Caswell County — the gathering ground for Piedmont settlers heading west toward the Yadkin and the mountain gaps.' },
+      { id:'al-nc2', name:'North Carolina Interior', lat:35.50, lon:-79.00, year:1772, type:'birth',
+        ancestor:'Lewis Washington Allen Sr.', desc:'DB VERIFIED: Lewis Washington Allen Sr. born 1772 in North Carolina. He will carry the line into Indiana and Tennessee.' },
+      { id:'al-r3',  name:'Catawba River — Burke County, NC', lat:35.80, lon:-81.50, year:1785, type:'transit',
+        desc:'A major waypoint on the wagon road west across the Catawba toward the Blue Ridge passes. The Battle of Kings Mountain (1780) had just cleared the loyalist threat from the backcountry, opening the route west for Piedmont families.' },
+      { id:'al-r4',  name:'Knoxville, Tennessee — Holston River', lat:35.90, lon:-84.00, year:1793, type:'transit',
+        desc:'Knoxville (founded 1791) was the gateway from the Carolina backcountry into Middle Tennessee. The Treaty of Holston (1791) had just opened Cherokee land south of the river to white settlement.' },
+      { id:'al-tn',  name:'Tennessee (Henry County area)', lat:35.50, lon:-88.00, year:1801, type:'birth',
+        ancestor:'William Jesse Allen', desc:'DB VERIFIED: William Jesse Allen born 1801-08-25 in Tennessee. Family moves through western TN corridor.' },
+      { id:'al-r5',  name:'Cumberland River — Clarksville area, TN', lat:36.50, lon:-87.50, year:1810, type:'transit',
+        desc:'The Cumberland River corridor carried families from the Henry County area north toward Kentucky. Clarksville was the western terminus of the Nashville-to-Clarksville stage road by 1810.' },
+      { id:'al-r6',  name:'Hardin County, Kentucky', lat:37.50, lon:-86.80, year:1818, type:'transit',
+        desc:'Hardin County (Lincoln\'s birthplace, 1809) was the natural staging ground for families crossing the Ohio into the new state of Indiana, admitted to the Union in 1816.' },
+      { id:'al-in',  name:'French Lick, Orange County, IN', lat:38.55, lon:-86.62, year:1825, type:'settlement',
+        ancestor:'Lewis Washington Allen Sr.', desc:'DB VERIFIED: Lewis Washington Allen Sr. died 1860 in French Lick, Orange County, Indiana. Son Egbert Jesse Allen born here 1825.' },
+      { id:'al-r7',  name:'Vincennes — Wabash River, IN', lat:38.20, lon:-87.50, year:1840, type:'transit',
+        desc:'Vincennes — the oldest French settlement in Indiana and the first territorial capital — was the major Wabash River crossing for families moving from southern Indiana toward Illinois and Missouri.' },
+      { id:'al-r8',  name:'St. Louis — Mississippi crossing', lat:38.63, lon:-90.20, year:1845, type:'transit',
+        desc:'St. Louis was the principal upper-Mississippi crossing for Indiana families heading into Missouri. From here the route ran NW along the Missouri River toward the Kansas City frontier where Thomas Allen would be born in Clay County in 1850. R3 AUDIT (2026-04-06): Replaced Cape Girardeau (which forced an SE-MO detour incompatible with the next stop in NW MO).' },
+      { id:'al-mo1', name:'Clay County, Missouri', lat:39.30, lon:-94.30, year:1850, type:'birth',
+        ancestor:'Thomas Allen', desc:'DB VERIFIED: Thomas Allen born 1850-09-15 in Clay County, Missouri (Kansas City area).' },
+      { id:'al-r14', name:'North-central Arkansas Ozarks', lat:36.50, lon:-92.00, year:1885, type:'transit',
+        desc:'The Allen line settled briefly in the Ozark border country between Missouri and Arkansas before the Langston daughters were born in Cleveland County (Pine Bluff area) in the 1890s.' },
+      { id:'al-ar1', name:'Pine Bluff, Arkansas', lat:34.20, lon:-92.00, year:1890, type:'birth',
+        ancestor:'Louisa Victoria Langston', desc:'Louisa Victoria Langston born 1890 in Pine Bluff, Arkansas.' },
+      { id:'al-ar2', name:'Cleveland County, Arkansas', lat:33.90, lon:-92.20, year:1895, type:'birth',
+        ancestor:'William David Langston', desc:'William David Langston born 1895. Family converging toward Oklahoma Territory.' },
+      { id:'al-r16', name:'Atoka County, Indian Territory', lat:35.00, lon:-96.00, year:1910, type:'transit',
+        desc:'After Oklahoma statehood (1907), the Allens crossed into the former Chickasaw Nation, heading south toward Marietta in Love County where Odela Mae Allen was born in 1913.' },
+      { id:'al-ok1', name:'Marietta, Oklahoma', lat:33.90, lon:-97.10, year:1913, type:'birth',
+        ancestor:'Odela Mae Allen', desc:'Odela Mae Allen born 1913 in Marietta — will marry Foy Testerman. The Allen/Langston line converges with the Testerman line here. R6 NOTE: Thomas Allen\'s 1950 Thackerville death and Odela Mae\'s 2003 Owasso death were previously rendered as separate waypoints; both have been eliminated per R6 (descent line had moved on). Owasso is already represented in the Testerman line.' },
+    ]
+  },
+
+  // ③ GILBERT ────────────────────────────────────────────────────
+  gilbert:{
+    name:'Gilbert', color:'#2ecc71',
+    waypoints:[
+      { id:'gi-en',  name:'Yardley, Worcestershire, England', lat:52.45, lon:-22.0, year:1582, type:'origin',
+        ancestor:'Thomas Gilbert Sr (1582)', desc:'Thomas Gilbert Sr born 1582 in Yardley, Worcestershire, England. Father of Corporal John Gilbert who came to New England in the Great Migration of the 1630s. R1 AUDIT (2026-04-06): Added the deeper English ancestry that was missing from prior versions.' },
+      { id:'gi-ct0', name:'Hartford, Connecticut Colony', lat:41.76, lon:-72.67, year:1635, type:'settlement',
+        ancestor:'Corporal John Gilbert (immigrant)', desc:'Corporal John Gilbert (born 1620 Worcestershire, died 1690 Hartford CT) — the actual Gilbert immigrant ancestor, a Great Migration Puritan who arrived Hartford ca. 1635. NOT an 18th-century Scottish immigrant as the prior version implied. His son Joseph Gilbert (1666–1751) was also born and died in Hartford.' },
+      { id:'gi-sc0', name:'Edinburgh, Scotland (uncertain)', lat:55.95, lon:-18.0, year:1709, type:'origin',
+        ancestor:'Thomas Gilbert Sr (1709)', desc:'DATA ODDITY (FLAGGED): The GEDCOM records Thomas Gilbert Sr born 1709-09-27 in Edinburgh while his father Joseph died 1751 in Hartford CT. This Edinburgh entry is preserved as a family-tradition placeholder pending further documentation — the Hartford CT ancestry is the verified line. Quaker family settled Buckingham PA by 1740.' },
+      { id:'gi-pa',  name:'Buckingham, Bucks County, PA', lat:40.33, lon:-75.07, year:1740, type:'birth',
+        ancestor:'Caleb C Gilbert', desc:'DB VERIFIED: Caleb C. Gilbert born 1740-01-14 in Buckingham, Bucks County, Pennsylvania. Quaker line. War of 1812 service. Died 1806 in Newberry County, South Carolina.' },
+      { id:'gi-r0a', name:'Frederick / Hagerstown corridor, MD', lat:39.00, lon:-77.00, year:1760, type:'transit',
+        desc:'Pennsylvania Quakers and German Reformed families moved south through the Frederick and Hagerstown valleys, joining the Great Wagon Road at Winchester before turning down the Shenandoah toward the Carolinas.' },
+      { id:'gi-r0b', name:'VA / NC border — Surry County area', lat:36.50, lon:-80.00, year:1770, type:'transit',
+        desc:'The Virginia–North Carolina border country in present-day Surry County was the major branch point of the Great Wagon Road, where the route split between the Yadkin Valley (south) and the Watauga settlements (west).' },
+      { id:'gi-r1',  name:'Greenville District — upcountry SC', lat:34.90, lon:-82.50, year:1790, type:'transit',
+        desc:'The Greenville District in upcountry South Carolina was the southern terminus of the Great Wagon Road, settled heavily by Quakers and Scots-Irish from Pennsylvania and Virginia. The Cherokee cession of 1777 had just opened the area.' },
+      { id:'gi-tn0', name:'Giles County, Tennessee', lat:35.20, lon:-87.00, year:1793, type:'birth', pingpong:true,
+        ancestor:'Cary Gilbert Sr.', desc:'DB VERIFIED: Cary Gilbert Sr. born 1793-08-10 in Giles, Tennessee. Died 1855 in Bethel, Tennessee. <b>Biographical zigzag:</b> the family had pushed west into the Cumberland frontier by Cary\'s birth, then bounced back east to Newberry SC for the next generation\'s vital events before returning to Tennessee — a real back-and-forth preserved here over geometric smoothness.' },
+      { id:'gi-scn', name:'Newberry County, South Carolina', lat:34.30, lon:-81.60, year:1823, type:'birth', pingpong:true,
+        ancestor:'Thomas Henry "Harry" Gilbert', desc:'DB VERIFIED: Thomas Henry "Harry" Gilbert born 1823-03-20 in Newberry County, SC. <b>Biographical zigzag:</b> after Cary Gilbert Sr.\'s 1793 birth in Giles TN the family returned to upcountry SC where Harry was born, then moved back into Tennessee and on to Alabama — the dashed segment marks this real biographical loop. R6 NOTE: Caleb Gilbert\'s 1806 Newberry death was previously the rationale for this waypoint, but per R6 (parental death exclusion) it is now retained solely for Harry\'s 1823 birth.' },
+      { id:'gi-r2',  name:'Cumberland Plateau, TN', lat:35.40, lon:-85.00, year:1820, type:'transit',
+        desc:'The Cumberland Plateau formed the natural barrier between East Tennessee and the Nashville Basin. Wagon roads through Sequatchie Valley funneled families south toward the Tennessee River and the cotton frontier of north Alabama.' },
+      { id:'gi-r3',  name:'Tennessee River — Decatur/Huntsville, AL', lat:34.50, lon:-86.80, year:1835, type:'transit',
+        desc:'The Tennessee River bend at Decatur and Huntsville was the principal crossing for Tennessee families migrating into the new Alabama cotton lands. The 1830 Indian Removal Act had just cleared the Creek and Cherokee from northern Alabama.' },
+      { id:'gi-al',  name:'Limestone County, Alabama', lat:34.80, lon:-87.10, year:1854, type:'birth',
+        ancestor:'Lewis Calvin Gilbert', desc:'DB VERIFIED: Lewis Calvin Gilbert born Nov 1854 in Limestone County, Alabama. R6 NOTE: Thomas Gilbert\'s 1835 death in Gourdsville (Limestone Co) was previously cited here, but per R6 (parental death exclusion — son Cary was 42 and independent) the waypoint is now retained solely for Lewis Calvin\'s 1854 birth.' },
+      { id:'gi-r4',  name:'Columbus, MS — Tombigbee River', lat:33.50, lon:-88.50, year:1870, type:'transit',
+        desc:'The Tombigbee River corridor through Columbus, Mississippi was the post-Civil War migration route from north Alabama into the Mississippi cotton lands. Reconstruction-era cotton economics drew Tennessee and Alabama families south.' },
+      { id:'gi-r5',  name:'Jackson, MS — Pearl River', lat:32.50, lon:-90.20, year:1875, type:'transit',
+        desc:'Jackson sat at the junction of the Vicksburg-and-Meridian Railroad with the New Orleans-Jackson-and-Great Northern. The post-Reconstruction rail network finally made east-west migration through the Deep South practical.' },
+      { id:'gi-r6',  name:'Shreveport, LA — Texas gateway', lat:32.50, lon:-93.50, year:1885, type:'transit',
+        desc:'Shreveport was the gateway from the Mississippi cotton frontier into Texas. The Texas & Pacific railroad (1873) ran from Marshall TX through Shreveport east to Vicksburg, carrying a generation of Reconstruction-era migrants west.' },
+      { id:'gi-r7',  name:'Sulphur Springs / NE Texas blackland', lat:33.00, lon:-95.50, year:1890, type:'transit',
+        desc:'The Sulphur Springs / Hopkins County area was the eastern edge of the North Texas blackland prairie — prime cotton land that drew settlers from the worn-out Mississippi and Alabama soils throughout the 1880s and 1890s.' },
+      { id:'gi-tx2', name:'Nocona, Montague County, TX', lat:33.80, lon:-97.70, year:1903, type:'birth',
+        ancestor:'Clarence Lawrence Gilbert', desc:'DB VERIFIED: Clarence Lawrence Gilbert born 1903-12-29 in Nocona, Montague County, Texas. Carolyn LaRue Gilbert\'s father.' },
+      { id:'gi-r8',  name:'Red River crossing — near Marietta OK', lat:34.20, lon:-97.50, year:1918, type:'transit',
+        desc:'After Oklahoma statehood (1907) the Red River crossings near Marietta and Thackerville became the standard route from the Texas blackland prairie north into the former Chickasaw Nation. The Gilberts crossed here heading for Murray County.' },
+      { id:'gi-ok1', name:'Drake, Murray County, Oklahoma', lat:34.45, lon:-97.00, year:1921, type:'settlement',
+        ancestor:'Lewis Calvin Gilbert', desc:'DB VERIFIED: Lewis Calvin Gilbert died 1921-05-03 in Drake, Murray County, Oklahoma.' },
+      { id:'gi-okc', name:'Okmulgee, Okmulgee County, OK', lat:35.62, lon:-95.96, year:1943, type:'birth',
+        ancestor:'Carolyn LaRue Gilbert', desc:'DB VERIFIED: Carolyn LaRue Gilbert born 1943-07-13 in Okmulgee, Okmulgee County, Oklahoma — the convergence of the Gilbert paternal line with the Poynor maternal line. Mother Ada Alice Poynor died 3 days later (1943-07-16, Claremore) from childbirth complications; Carolyn was raised by aunt Mae Poynor and Henry Marvin Timbrook. Married Jimmy Donald Testerman 1964 at First Free Will Baptist Church in Owasso. Died 2024-04-20 in McKinney, Collin County, Texas.' },
+    ]
+  },
+
+  // ④ POYNOR / POYNER ────────────────────────────────────────────
+  poynor:{
+    name:'Poynor / Poyner', color:'#f39c12',
+    waypoints:[
+      { id:'py-en',  name:'Corfe Mullen, Dorset, England', lat:50.78, lon:-22.0, year:1640, type:'origin',
+        ancestor:'Peter Poyner (immigrant)', desc:'Peter Poyner born 1640 in Corfe Mullen, Dorset, England. Emigrated to coastal North Carolina ca. 1700, settling in Currituck County on the Albemarle Sound. The Poynor line was a Tidewater planter family — NOT Piedmont backcountry settlers as previously shown.' },
+      { id:'py-nc0', name:'Currituck County, NC (Albemarle Sound)', lat:36.40, lon:-75.98, year:1715, type:'settlement',
+        ancestor:'Peter Poyner', desc:'DB VERIFIED: The Poyner line settled in coastal Currituck County (Outer Banks side, Albemarle Sound) and remained there for FOUR generations — a Tidewater planter community on the salt-water side of NC, not a Piedmont backcountry family. Peter Poyner died 1715. His descendant Peter Poynor Poyner died 1796 in Currituck.' },
+      { id:'py-r0a', name:'Roanoke River corridor — interior NC', lat:36.30, lon:-77.50, year:1800, type:'transit',
+        desc:'When the Poynors finally left coastal Currituck, they followed the Roanoke River inland — the natural artery from the Albemarle Sound up through northeastern NC into the Piedmont. This was the OLD coastal-NC corridor, not the Great Wagon Road of the Scots-Irish.' },
+      { id:'py-nc1', name:'Caswell County, NC', lat:36.40, lon:-79.30, year:1820, type:'birth',
+        ancestor:'Rev. David Leroy Poynor Sr', desc:'DB VERIFIED: Rev. David Leroy Poynor Sr born 1820-07-03 in Caswell County, NC. Free Will Baptist minister — same denomination as the church where Jimmy and Carolyn married in Owasso. By this generation the Poynors had finally moved off the coast into the Piedmont border country.' },
+      { id:'py-r1',  name:'SW Virginia → middle TN corridor', lat:36.50, lon:-82.50, year:1830, type:'transit',
+        desc:'From Caswell County the Poynors followed the SW Virginia / east Tennessee route west — over the Blue Ridge through the Holston/Watauga settlements toward Middle Tennessee. R3 AUDIT (2026-04-06): Replaced an erroneous Salisbury / Yadkin Valley waypoint that wrongly placed the Poynors in the Piedmont backcountry origin.' },
+      { id:'py-tn1', name:'Henry County, Tennessee', lat:36.30, lon:-88.35, year:1832, type:'settlement',
+        ancestor:'Nancy Kendall McAdoo Poynor', desc:'DB VERIFIED: Nancy Mitchel Paschall Poynor died 1850 in Henry County, TN. Nancy Kendall McAdoo born 1832 in McNairy, Henry County, TN.' },
+      { id:'py-r3',  name:'Western KY — Mayfield/Hickman', lat:36.80, lon:-88.50, year:1845, type:'transit',
+        desc:'The Jackson Purchase (the western tip of Kentucky between the Tennessee and Mississippi rivers) was the natural staging ground for families heading north into southern Illinois — the only route was the Ohio River ferries.' },
+      { id:'py-r4',  name:'Cairo / Ohio River crossing, IL', lat:37.50, lon:-88.50, year:1848, type:'transit',
+        desc:'The Ohio River crossings at Cairo, Metropolis, and Shawneetown carried tens of thousands of southerners into the new state of Illinois. The Poynors crossed here heading for the Carbondale area in Jackson County.' },
+      { id:'py-il',  name:'Carbondale, Jackson County, IL', lat:37.73, lon:-89.22, year:1860, type:'settlement',
+        ancestor:'Nancy Kendall McAdoo Poynor', desc:'DB VERIFIED: Nancy Kendall McAdoo Poynor died 1880 in Carbondale, Jackson County, Illinois.' },
+      { id:'py-r5',  name:'St. Genevieve / Mississippi crossing, MO', lat:37.80, lon:-90.50, year:1865, type:'transit',
+        desc:'After the Civil War, the family crossed the Mississippi from southern Illinois into the Missouri Ozark frontier. The St. Genevieve and Cape Girardeau ferries were the main crossings into the southeast Missouri lead-mining region.' },
+      { id:'py-mo',  name:'Poynor, Ripley County, MO', lat:36.60, lon:-91.20, year:1877, type:'birth',
+        ancestor:"Adolphus 'Dolph' Poynor", desc:'DB VERIFIED: Adolphus Eugene "Dolph" Poynor born 1877-03-07 in Poynor, Ripley County, Missouri — the TOWN WAS NAMED FOR THIS FAMILY!' },
+      { id:'py-r6',  name:'Springfield / SW Missouri Ozarks', lat:36.80, lon:-93.00, year:1895, type:'transit',
+        desc:'The southwest Missouri Ozarks around Springfield were the staging ground for families pushing into the new Indian Territory. The Frisco railroad (1882) connected the area directly to Tulsa and the Creek Nation.' },
+      { id:'py-r7',  name:'Bartlesville / Pawhuska — Osage Nation', lat:36.50, lon:-95.80, year:1901, type:'transit',
+        desc:'After the 1893 Cherokee Outlet run, the Osage Nation just south became the next frontier. Bartlesville (founded 1873 as a trading post) and Pawhuska were the gateway towns; the railroads and the 1897 oil discovery accelerated the influx.' },
+      { id:'py-ks',  name:'Coffeyville, Montgomery County, KS', lat:37.04, lon:-95.62, year:1906, type:'birth',
+        ancestor:'Ada Alice Poynor', desc:'DB VERIFIED: Ada Alice Poynor born 1906-01-15 in Coffeyville, Montgomery County, Kansas.' },
+      { id:'py-ok3', name:'Claremore / Okmulgee, OK — Carolyn\'s birth', lat:35.62, lon:-95.96, year:1943, type:'birth',
+        ancestor:'Ada Alice Poynor → Carolyn LaRue Gilbert', desc:'DB VERIFIED: Carolyn LaRue Gilbert born 1943-07-13 in Okmulgee, OK. Her mother Ada Alice Poynor died 1943-07-16 in Claremore, Rogers County, Oklahoma — three days after the birth, from childbirth complications. This single event marks the convergence of the Poynor maternal line with the Gilbert paternal line. Carolyn was raised by her aunt Mae Poynor and her husband Henry Marvin Timbrook (NOT a biological ancestor). R6 NOTE: Dolph Poynor\'s 1958 Collinsville death was previously a separate waypoint; eliminated per R6 (Ada Alice was already deceased and Carolyn long since adopted by 1958).' },
+    ]
+  },
+
+  // ⑤ DOTY / MAYFLOWER ──────────────────────────────────────────
+  doty:{
+    name:'Doty / Mayflower', color:'#9b59b6',
+    waypoints:[
+      { id:'do-en',  name:'Thurburton Hill, Suffolk, England', lat:52.05, lon:-22.0, year:1598, type:'origin',
+        ancestor:'Edward Doty Sr.', desc:'DB VERIFIED: Edward Doty Sr. born 1598-05-14 in Thurburton Hill, Suffolk, England. Signed the Mayflower Compact. Fought the first duel in New England.' },
+      { id:'do-ma',  name:'Plymouth / Yarmouth, Massachusetts', lat:41.85, lon:-70.30, year:1620, type:'settlement',
+        ancestor:'Edward Doty Sr.', desc:'DB VERIFIED: Mayflower landing at Plymouth, November 1620. Edward Doty Sr. died 1655-08-23 in Yarmouth, Barnstable County, MA.' },
+      { id:'do-jd',  name:'Plymouth, Massachusetts', lat:41.96, lon:-70.67, year:1750, type:'birth',
+        ancestor:'John Doty Doten', desc:'DB VERIFIED: John Doty Doten born 1750-08-09 in Plymouth, MA. He moved to Rensselaer, NY where he died in 1786 — starting the southward migration out of New England.' },
+      { id:'do-mab', name:'Bristol County, Massachusetts', lat:41.75, lon:-71.10, year:1775, type:'birth',
+        ancestor:'Joseph W. Doty', desc:'DB VERIFIED: Joseph W. Doty born ~1775 in Bristol County, Massachusetts. R1 AUDIT (2026-04-06): The prior Nova Scotia / Down East Maine / Bay of Fundy waypoints were SIBLING ARTIFACTS belonging to Phebe and Hannah Doty Doten (collateral cousins, not on Darrell\'s direct descent line). Removed in v13.1.' },
+      { id:'do-r5',  name:'Western Massachusetts → upper Hudson Valley', lat:42.50, lon:-73.10, year:1790, type:'transit',
+        desc:'Post-Revolutionary land hunger pulled Yankees out of southeastern Massachusetts toward the cheap former-Iroquois lands New York had opened after 1784. The Boston Post Road and the Berkshire passes funneled Bristol County families across the Hudson into Rensselaer County and the Mohawk frontier.' },
+      { id:'do-ny1', name:'Rensselaer, Rensselaer County, NY', lat:42.65, lon:-73.75, year:1805, type:'birth',
+        ancestor:'Rensselaer Doty', desc:'DB VERIFIED: Rensselaer Doty born 1805 in Rensselaer County, NY (named for the same Dutch patroon family). His father Joseph W. Doty (b.1775 Bristol Co MA, d.1850 Rensselaer NY) had migrated west from Massachusetts after the Revolution. R6 NOTE: Joseph\'s 1850 Rensselaer death and Rensselaer Doty\'s 1872 Pompey death were previously separate waypoints; both rationales removed per R6 (descent line had moved on by both deaths). The waypoint is now anchored on Rensselaer Doty\'s birth.' },
+      { id:'do-pa',  name:'Pennsylvania (birth)', lat:41.20, lon:-77.00, year:1831, type:'birth',
+        ancestor:'Tisdale Gilbert Doty', desc:'DB VERIFIED: Tisdale Gilbert Doty born 1831-05-01 in Pennsylvania. Later enlisted from NY in 1862.' },
+      { id:'do-r6',  name:'Pittsburgh — Ohio River headwaters', lat:40.50, lon:-80.00, year:1866, type:'transit',
+        desc:'Pittsburgh was the gateway from the Northeast to the Old Northwest. By the 1860s the Pennsylvania Railroad and the National Road met here, and steamboats took emigrants down the Ohio River. Tisdale Gilbert Doty remained in Pennsylvania through the Civil War; the family\'s westward migration began only <b>after Appomattox (1865)</b>, with Pittsburgh as the first major stop on the road out of the Northeast.' },
+      { id:'do-r7',  name:'Columbus — central Ohio National Road', lat:40.00, lon:-83.00, year:1866, type:'transit',
+        desc:'The National Road through Columbus was the great east-west artery of the mid-century Midwest. After the Civil War, migrants out of Pennsylvania and New York used it to reach Indiana and Illinois, often staying for a season before moving on. The Dotys followed this corridor west in the summer of 1866.' },
+      { id:'do-r8',  name:'Indianapolis — Hoosier crossroads', lat:39.50, lon:-86.00, year:1866, type:'transit',
+        desc:'Indianapolis sat at the literal center of the Old Northwest, where the National Road crossed the Madison & Indianapolis Railroad. In the first full year after the Civil War, it was a staging point for Northern families moving toward the Mississippi. The Doty migration paused here briefly before crossing into Illinois.' },
+      { id:'do-r9',  name:'Quincy, IL — Mississippi River crossing', lat:39.50, lon:-90.50, year:1867, type:'transit',
+        desc:'Quincy on the Mississippi was a major postwar river crossing into Missouri. Tisdale Gilbert Doty had enlisted from New York in 1862 and survived the war; only after returning to Pennsylvania and waiting out the demobilization chaos did the family push west, crossing the great river here into a Missouri still rebuilding from its years as a contested border state.' },
+      { id:'do-r10', name:'Central Missouri — Boonslick country', lat:39.00, lon:-93.00, year:1867, type:'transit',
+        desc:'The "Boonslick" region of central Missouri (named for Daniel Boone\'s sons\' salt works) was the gateway to the Western frontier throughout the 19th century. The Santa Fe and Oregon Trails started here. The Dotys traversed this corridor moving southwest toward Indian Territory and Texas.' },
+      { id:'do-r11', name:'Wichita / southern Kansas frontier', lat:37.50, lon:-96.00, year:1867, type:'transit',
+        desc:'Just after the Civil War, southern Kansas was the staging ground for cattle drives up from Texas and for settlers moving down into Indian Territory. Wichita became a famous cowtown by 1872. The Doty family passed through this contested borderland on their way to Texas.' },
+      { id:'do-tx',  name:'Gordon, Palo Pinto County, TX', lat:32.54, lon:-98.37, year:1867, type:'settlement',
+        ancestor:'Tisdale Gilbert Doty', desc:'DB VERIFIED: Tisdale Gilbert Doty settles in Gordon, Palo Pinto County, TX ~1867. Leona Melvina Doty born ~1873 in Texas. Tisdale died 1908-09-16 in Gordon.' },
+      { id:'do-r13', name:'Red River crossing — near Marietta, IT', lat:33.80, lon:-97.50, year:1897, type:'transit',
+        desc:'The Red River crossing into the Chickasaw Nation (later Love County, OK) was the bridge between Texas and Indian Territory. After Tisdale Gilbert Doty\'s death in Gordon, TX (1908), his daughter Leona Melvina Doty had already crossed north into Marietta, Love County, where she would marry James Ambrose Testerman — fusing the Mayflower line with the Hessian line. This crossing also closed the loop with the 42 domino tradition that began in Palo Pinto County in 1887.' },
+      { id:'do-ok1', name:'Marietta, Love County, OK', lat:33.90, lon:-97.10, year:1900, type:'settlement',
+        ancestor:'Leona Melvina Doty (Testerman)', desc:'DB VERIFIED: Leona Melvina Doty (b.~1873 Texas) married James Ambrose Testerman in Marietta. The Mayflower line has fully merged with the Hessian Testerman line. R6 NOTE: Leona Melvina\'s 1957 Bridge Creek death was previously a separate waypoint; eliminated per R6 (her son Foy Testerman was 46 and long established in Owasso by then — see t-ok2).' },
+    ]
+  },
+
+};
+
+/* ═══════════════════════════════════════════════════════════════
+   §9  POLITICAL HISTORY (FIPS → era data)
+   ═══════════════════════════════════════════════════════════════ */
+const FIPS = {'01':'AL','02':'AK','04':'AZ','05':'AR','06':'CA','08':'CO','09':'CT','10':'DE','11':'DC','12':'FL','13':'GA','15':'HI','16':'ID','17':'IL','18':'IN','19':'IA','20':'KS','21':'KY','22':'LA','23':'ME','24':'MD','25':'MA','26':'MI','27':'MN','28':'MS','29':'MO','30':'MT','31':'NE','32':'NV','33':'NH','34':'NJ','35':'NM','36':'NY','37':'NC','38':'ND','39':'OH','40':'OK','41':'OR','42':'PA','44':'RI','45':'SC','46':'SD','47':'TN','48':'TX','49':'UT','50':'VT','51':'VA','53':'WA','54':'WV','55':'WI','56':'WY'};
+
+const POLITICAL_HISTORY = {
+  '51':{first:1607,state:1788,type:'colony',   era:'Virginia Colony (1607)'},
+  '25':{first:1620,state:1788,type:'colony',   era:'Massachusetts Bay Colony (1620)'},
+  '33':{first:1629,state:1788,type:'colony',   era:'New Hampshire Colony (1629)'},
+  '24':{first:1632,state:1788,type:'colony',   era:'Maryland Colony (1632)'},
+  '09':{first:1636,state:1788,type:'colony',   era:'Connecticut Colony (1636)'},
+  '44':{first:1636,state:1790,type:'colony',   era:'Rhode Island Colony (1636)'},
+  '10':{first:1638,state:1787,type:'colony',   era:'Delaware Colony (1638) — 1st to ratify'},
+  '37':{first:1653,state:1789,type:'colony',   era:'North Carolina Colony (1653)'},
+  '45':{first:1663,state:1788,type:'colony',   era:'South Carolina Colony (1663)'},
+  '34':{first:1664,state:1787,type:'colony',   era:'New Jersey Colony (1664)'},
+  '36':{first:1664,state:1788,type:'colony',   era:'New York Colony (1664, Dutch 1626)'},
+  '42':{first:1681,state:1787,type:'colony',   era:'Pennsylvania Colony (1681) — Quaker grant'},
+  '13':{first:1733,state:1788,type:'colony',   era:'Georgia Colony (1733) — last of the 13'},
+  '23':{first:1820,state:1820,type:'territory',era:'Maine (Mass. Colony until 1820)'},
+  '54':{first:1863,state:1863,type:'territory',era:'West Virginia (1863, Civil War split)'},
+  '50':{first:1724,state:1791,type:'territory',era:'Vermont (settlements 1724; state 1791)'},
+  '21':{first:1750,state:1792,type:'territory',era:'Kentucky (Virginia frontier 1750; state 1792)'},
+  '47':{first:1769,state:1796,type:'territory',era:'Tennessee (Watauga settlement 1769; state 1796)'},
+  '39':{first:1787,state:1803,type:'territory',era:'Northwest Territory → Ohio (state 1803)'},
+  '18':{first:1787,state:1816,type:'territory',era:'Northwest Territory → Indiana (state 1816)'},
+  '17':{first:1787,state:1818,type:'territory',era:'Northwest Territory → Illinois (state 1818)'},
+  '01':{first:1798,state:1819,type:'territory',era:'Mississippi Territory (1798) → Alabama (1819)'},
+  '28':{first:1798,state:1817,type:'territory',era:'Mississippi Territory (1798; state 1817)'},
+  '26':{first:1787,state:1837,type:'territory',era:'Northwest Territory → Michigan (state 1837)'},
+  '22':{first:1803,state:1812,type:'territory',era:'Louisiana / Orleans Territory → Louisiana (1812)'},
+  '29':{first:1803,state:1821,type:'territory',era:'Louisiana / Missouri Territory (state 1821)'},
+  '05':{first:1803,state:1836,type:'territory',era:'Louisiana / Arkansas Territory (state 1836)'},
+  '19':{first:1803,state:1846,type:'territory',era:'Louisiana / Iowa Territory (state 1846)'},
+  '55':{first:1787,state:1848,type:'territory',era:'Northwest / Wisconsin Territory (state 1848)'},
+  '27':{first:1803,state:1858,type:'territory',era:'Louisiana / Minnesota Territory (state 1858)'},
+  '20':{first:1803,state:1861,type:'territory',era:'Louisiana / Kansas Territory (state 1861)'},
+  '31':{first:1803,state:1867,type:'territory',era:'Louisiana / Nebraska Territory (state 1867)'},
+  '38':{first:1803,state:1889,type:'territory',era:'Dakota Territory (state 1889)'},
+  '46':{first:1803,state:1889,type:'territory',era:'Dakota Territory (state 1889)'},
+  '30':{first:1803,state:1889,type:'territory',era:'Montana Territory (state 1889)'},
+  '56':{first:1803,state:1890,type:'territory',era:'Wyoming Territory (state 1890)'},
+  '40':{first:1803,state:1907,type:'territory',era:'Indian Territory / Oklahoma (state 1907)'},
+  '12':{first:1819,state:1845,type:'territory',era:'Florida Territory (Spain ceded 1819; state 1845)'},
+  '48':{first:1836,state:1845,type:'territory',era:'Republic of Texas (1836) → State (1845)'},
+  '06':{first:1848,state:1850,type:'territory',era:'Mexican Cession → California (state 1850)'},
+  '35':{first:1848,state:1912,type:'territory',era:'New Mexico Territory (state 1912)'},
+  '49':{first:1848,state:1896,type:'territory',era:'Utah Territory (state 1896)'},
+  '04':{first:1848,state:1912,type:'territory',era:'Arizona Territory (state 1912)'},
+  '32':{first:1848,state:1864,type:'territory',era:'Nevada Territory (state 1864)'},
+  '08':{first:1848,state:1876,type:'territory',era:'Colorado Territory (state 1876)'},
+  '41':{first:1848,state:1859,type:'territory',era:'Oregon Territory (state 1859)'},
+  '53':{first:1848,state:1889,type:'territory',era:'Washington Territory (state 1889)'},
+  '16':{first:1848,state:1890,type:'territory',era:'Idaho Territory (state 1890)'},
+  '02':{first:1867,state:1959,type:'territory',era:'Alaska (purchased 1867; state 1959)'},
+  '15':{first:1898,state:1959,type:'territory',era:'Hawaii (annexed 1898; state 1959)'},
+  '11':{first:1791,state:1791,type:'territory',era:'District of Columbia (1791)'},
+};
+
+const CAPITALS=[['Montgomery','AL',32.3777,-86.3006],['Phoenix','AZ',33.4484,-112.074],['Little Rock','AR',34.7465,-92.2896],['Sacramento','CA',38.5816,-121.494],['Denver','CO',39.7392,-104.99],['Hartford','CT',41.7658,-72.6734],['Dover','DE',39.1582,-75.5244],['Tallahassee','FL',30.4383,-84.2807],['Atlanta','GA',33.749,-84.388],['Boise','ID',43.615,-116.202],['Springfield','IL',39.7817,-89.6501],['Indianapolis','IN',39.7684,-86.1581],['Des Moines','IA',41.5868,-93.625],['Topeka','KS',39.0473,-95.6752],['Frankfort','KY',38.2009,-84.8733],['Baton Rouge','LA',30.4515,-91.1871],['Augusta','ME',44.3106,-69.7795],['Annapolis','MD',38.9784,-76.4922],['Boston','MA',42.3601,-71.0589],['Lansing','MI',42.7325,-84.5555],['Saint Paul','MN',44.9537,-93.09],['Jackson','MS',32.2988,-90.1848],['Jefferson City','MO',38.5767,-92.1735],['Helena','MT',46.5958,-112.027],['Lincoln','NE',40.8136,-96.7026],['Carson City','NV',39.1638,-119.767],['Concord','NH',43.2081,-71.5376],['Trenton','NJ',40.2206,-74.7699],['Santa Fe','NM',35.687,-105.938],['Albany','NY',42.6526,-73.7562],['Raleigh','NC',35.7796,-78.6382],['Bismarck','ND',46.8083,-100.784],['Columbus','OH',39.9612,-82.9988],['Oklahoma City','OK',35.4676,-97.5164],['Harrisburg','PA',40.2732,-76.8867],['Columbia','SC',34.0007,-81.0348],['Nashville','TN',36.1627,-86.7816],['Austin','TX',30.2672,-97.7431],['Richmond','VA',37.5407,-77.436],['Charleston','WV',38.3498,-81.6326],['Madison','WI',43.0731,-89.4012],['Cheyenne','WY',41.14,-104.82]];
+
+/* ═══════════════════════════════════════════════════════════════
+   §10  TOUR STOPS  — story-mode auto-play sequence
+   Each stop: { year, lon, lat, k, title, body, focus? }
+   focus: family key to enter focus mode for that stop, or null
+   ═══════════════════════════════════════════════════════════════ */
+const TOUR_STOPS = [
+  { year:1620, lon:-71.5, lat:42.5, k:5.5, title:'The Mayflower Lands at Plymouth',
+    body:'November 1620. Edward Doty Sr. (b.1598 Suffolk, England) is among 102 souls aboard the Mayflower. He signs the Mayflower Compact and fights the first duel in New England. The Doty line begins here.', focus:'doty' },
+  { year:1709, lon:-95, lat:38, k:1, title:'Edinburgh, Scotland — Thomas Gilbert Sr. is Born',
+    body:'Half a world away, Thomas Gilbert Sr. is born to a Quaker family in Edinburgh. He will eventually settle in William Penn\'s Quaker grant of Pennsylvania, founding the Gilbert line that 280 years later will marry into the Testermans through Carolyn LaRue Gilbert.', focus:null },
+  { year:1737, lon:-75.07, lat:40.33, k:5.0, title:'Buckingham, Pennsylvania',
+    body:'The Gilbert family is established in Bucks County. Caleb C. Gilbert is born here in 1740. Pennsylvania has become the gateway for Palatine Germans, Scots-Irish, and Quakers fleeing European wars and religious persecution.', focus:'gilbert' },
+  { year:1763, lon:-79, lat:38, k:3.5, title:'The Proclamation Line of 1763',
+    body:'The British Crown forbids settlement west of the Appalachians — and is immediately ignored. Land companies race to stake claims. Within a generation, every Testerman ancestor will live west of this line.', focus:null },
+  { year:1775, lon:-83.9, lat:36.6, k:5.5, title:'Sycamore Shoals & the Wilderness Road',
+    body:'Henderson\'s Transylvania Company buys ~17 million acres from the Cherokee. Boone leaves the next day to cut the Wilderness Road through Cumberland Gap. Kentucky opens to settlement.', focus:null },
+  { year:1778, lon:-74.26, lat:40.26, k:6.5, title:'The Battle of Monmouth — Johann Testerman Defects',
+    body:'June 28, 1778. Johann Thomas Stephen Testerman, conscripted from Brandenburg as a Hessian mercenary for the British, is wounded at Monmouth. He defects to the Continental Army, takes an American name, and disappears into the Virginia frontier. The Testerman patriline in America begins here.', focus:'testerman' },
+  { year:1785, lon:-81.13, lat:36.63, k:6.0, title:'Grayson County, Virginia',
+    body:'Johann Testerman settles in the SW Virginia frontier. Children born here include Elizabeth (1786), Peter (1794), and Thomas Jr (1798). The Hessian deserter has become an American patriarch.', focus:'testerman' },
+  { year:1800, lon:-89, lat:33.5, k:3.5, title:'The Natchez Trace Opens',
+    body:'A 450-mile road from Nashville to Natchez. The Allen family will follow this exact corridor pushing southwest from Tennessee toward Texas. Steamboats will eventually replace it, but for forty years it is the highway of the Deep South.', focus:null },
+  { year:1850, lon:-94.33, lat:36.88, k:5.5, title:'Newton County, Missouri',
+    body:'Harvey Samuel Testerman Sr. (b.1818 Ashe NC) brings the family west to Missouri. His son Ambrose Marion Testerman is born here in 1845 — the man who will take the line into Texas.', focus:'testerman' },
+  { year:1875, lon:-95.53, lat:29.62, k:5.5, title:'Missouri City, Texas — The Allens Reach the Coast',
+    body:'William Jesse Allen and Egbert Jesse Allen both die in Fort Bend County, Texas. The Allen line has traveled from New Kent VA (1704) → Caswell NC → Indiana → Missouri → Texas in five generations.', focus:'allen' },
+  { year:1887, lon:-98.32, lat:32.77, k:5.5, title:'Palo Pinto County — 42 Dominoes Are Invented',
+    body:'Two boys in Garner TX invent 42 to sidestep their parents\' ban on card games. James Ambrose Testerman is living in Palo Pinto County the same year. The tradition will pass through four generations to Jimmy Testerman, learning the game on his mother Odela\'s lap in Owasso.', focus:null },
+  { year:1889, lon:-97.5, lat:35.5, k:4.0, title:'The Oklahoma Land Run',
+    body:'April 22, 1889 — at noon, the Unassigned Lands open. Within hours, Guthrie and Oklahoma City are tent cities of 10,000. The Santa Fe ATSF brings settlers from Kansas; the Frisco from St. Louis; the Rock Island will cross the territory N→S three years later. All five family lines are converging.', focus:null },
+  { year:1903, lon:-97.7, lat:33.8, k:5.0, title:'Nocona, Texas — Clarence Lawrence Gilbert',
+    body:'Carolyn LaRue Gilbert\'s father is born in Montague County, Texas. The Gilbert line — Edinburgh → Bucks Co PA → Giles TN (1793) → back to Newberry SC (1823) → Limestone AL (1854) → North Texas — has reached its second-to-last stop before joining the Testermans. The SC↔TN biographical zigzag is rendered as a dashed loop on the map.', focus:'gilbert' },
+  { year:1911, lon:-97.12, lat:33.94, k:5.5, title:'Marietta, Oklahoma — Foy Testerman Is Born',
+    body:'June 3, 1911. Foy John Testerman and his twin Roy James are born — Foy in Marietta (Love County), Roy at Cannon, Oklahoma. Foy will marry Odela Mae Allen in 1933, joining the Testerman and Allen lines.', focus:'testerman' },
+  { year:1936, lon:-97.87, lat:35.10, k:5.5, title:'Amber, Grady County — Jimmy Donald Is Born',
+    body:'June 7, 1936. Jimmy Donald Testerman is born in Amber, Grady County, Oklahoma — the same town where his great-grandmother Leona Melvina Doty is buried. Five lines have funneled into one boy in a Dust Bowl town.', focus:'testerman' },
+  { year:1945, lon:-95.85, lat:36.27, k:5.5, title:'Owasso — Five Lines, One Living Room',
+    body:'Foy and Odela settle in Owasso. Jimmy learns 42 dominoes on his mother\'s lap. In 1964 he will marry Carolyn LaRue Gilbert at the First Free Will Baptist Church on N. Atlanta Street — joining the Gilbert and Poynor lines to the Testerman/Allen/Doty line. Five centuries of migration have arrived.', focus:null },
+];
+
+/* ═══════════════════════════════════════════════════════════════
+   §11  SETUP — projection, layers, zoom behavior
+   ═══════════════════════════════════════════════════════════════ */
+const mapEl = document.getElementById('map-container');
+const svgEl = document.getElementById('the-svg');
+const svg   = d3.select('#the-svg');
+const W = () => mapEl.clientWidth;
+const H = () => mapEl.clientHeight;
+
+const projection = d3.geoAlbersUsa().scale(1200).translate([W()/2, H()/2]);
+const path = d3.geoPath().projection(projection);
+
+function proj(lon, lat) {
+  // v14 fix: do NOT clip to viewport bounds here. d3.geoAlbersUsa() already
+  // returns null for coords outside the US composite (Europe, mid-Atlantic,
+  // etc.) -- that is the ONLY null we want. The previous viewport-clip check
+  // silently dropped every East-Coast ancestor on narrow (phone) viewports
+  // where the projected x lands beyond W(), because `projection` never
+  // changes when the user zooms/pans (only gMap's transform does). That
+  // meant zoom-out/pan could never recover culled points. Removed.
+  return projection([lon, lat]);
+}
+
+let currentK = 1;
+let focusedFamily = null;  // v13: lineage focus mode state
+let tourActive   = false;
+
+const gMap       = svg.append('g').attr('id','g-map');
+const gStates    = gMap.append('g').attr('id','g-states');
+const gRivers    = gMap.append('g').attr('id','g-rivers');
+const gGrants    = gMap.append('g').attr('id','g-grants');
+const gProcLine  = gMap.append('g').attr('id','g-procline');
+const gCorridors = gMap.append('g').attr('id','g-corridors');
+const gRailroads = gMap.append('g').attr('id','g-railroads');
+const gMarkers   = gMap.append('g').attr('id','g-markers');
+const gConverge  = gMap.append('g').attr('id','g-converge');  // v13: convergence layer
+const gFamLines  = gMap.append('g').attr('id','g-fam-lines');
+const gFamDots   = gMap.append('g').attr('id','g-fam-dots');
+const gCaps      = gMap.append('g').attr('id','g-caps');
+const gLabels    = gMap.append('g').attr('id','g-labels');
+const gFixed     = svg.append('g').attr('id','g-fixed');
+const gDefs      = svg.append('defs');
+
+const zoomBehavior = d3.zoom()
+  .scaleExtent([0.5, 14])
+  .on('zoom', (event) => {
+    const t = event.transform;
+    currentK = t.k;
+    gMap.attr('transform', t);
+    rescaleElements(t.k);
+    document.getElementById('zoom-pct').textContent = Math.round(t.k * 100) + '%';
+  });
+
+svg.call(zoomBehavior).on('dblclick.zoom', null);
+
+function rescaleElements(k) {
+  gFamDots.selectAll('.fam-dot').attr('r', function() {
+    const base = parseFloat(this.getAttribute('data-br') || 6);
+    return base / k;
+  });
+  gFamLines.selectAll('.fam-path').attr('stroke-width', 2.5 / Math.sqrt(k));
+  CORRIDORS.forEach(c => {
+    gCorridors.select(`#cor-base-${c.id}`).attr('stroke-width', c.width * 0.55 / Math.sqrt(k));
+    gCorridors.select(`#cor-flow-${c.id}`).attr('stroke-width', c.width / Math.sqrt(k));
+  });
+  RAILROADS.forEach(r => {
+    const ks = Math.sqrt(k);
+    gRailroads.select(`#rr-bed-${r.id}`).attr('stroke-width', r.width * 3.5 / ks);
+    gRailroads.select(`#rr-col-${r.id}`).attr('stroke-width', r.width * 2.6 / ks);
+    gRailroads.select(`#rr-gap-${r.id}`).attr('stroke-width', r.width * 0.9 / ks);
+    gRailroads.select(`#rr-cross-${r.id}`).attr('stroke-width', r.width * 3.5 / ks);
+  });
+  gProcLine.selectAll('.proc-line').attr('stroke-width', 2 / Math.sqrt(k));
+  gMarkers.selectAll('.ev-marker text')
+    .attr('font-size', d => (d && d.type === 'battle' ? 16 : 14) / Math.sqrt(k) + 'px');
+  gMarkers.select('#ev-domino-42').select('.domino-sym')
+    .attr('transform', `scale(${1 / Math.sqrt(k)})`);
+  gMarkers.select('#ev-domino-42').select('circle')
+    .attr('r', 16 / Math.sqrt(k));
+  gLabels.select('.conv-ring').attr('r', 90 / k);
+  gConverge.selectAll('.conv-arc').attr('stroke-width', 1.6 / Math.sqrt(k));
+  // v13 fix: stable opacity for state labels (no more data-base-op dependency)
+  const stateLblOpacity = currentK > 3 ? Math.max(0, 1 - (currentK - 3) * 0.4) : 1;
+  gStates.selectAll('.state-lbl').each(function() {
+    const baseOp = 0.22;
+    this.setAttribute('opacity', baseOp * stateLblOpacity);
+  });
+  gStates.selectAll('.state-lbl').attr('font-size', 9 / Math.sqrt(k) + 'px');
+  gCaps.selectAll('.cap-dot').attr('r', 2.5 / k);
+  gCaps.selectAll('.cap-lbl').attr('font-size', 7 / Math.sqrt(k) + 'px');
+}
+
+function doZoom(factor) { svg.transition().duration(320).call(zoomBehavior.scaleBy, factor); }
+function doReset() {
+  svg.transition().duration(480).call(zoomBehavior.transform, d3.zoomIdentity);
+}
+function doZoomToRegion(lonCenter, latCenter, k, dur=520) {
+  const c = projection([lonCenter, latCenter]);
+  if (!c) return;
+  const tx = W()/2 - c[0] * k;
+  const ty = H()/2 - c[1] * k;
+  svg.transition().duration(dur).call(
+    zoomBehavior.transform,
+    d3.zoomIdentity.translate(tx, ty).scale(k)
+  );
+}
+
+/* v14: On narrow viewports the default zoom=1 view crops most of the
+   ancestor footprint off-screen (the US is ~1100 projected px wide, a
+   phone viewport is ~400 px). This fits the union bbox of every named
+   ancestor waypoint across every family and snaps to it on first paint,
+   leaving the zoom transform so pan/zoom/reset behave normally after.
+   Wide viewports (>= 900 px) are unchanged. */
+function fitInitialViewToAncestors() {
+  if (W() >= 900) return;  // desktop: no change
+  const pts = [];
+  lineKeys.forEach(k => {
+    FAMILIES[k].waypoints.forEach(w => {
+      if (w.type === 'route') return;  // skip pure inflection points
+      const p = projection([w.lon, w.lat]);
+      if (p) pts.push(p);
+    });
+  });
+  if (pts.length < 2) return;
+  const xs = pts.map(p => p[0]);
+  const ys = pts.map(p => p[1]);
+  const minX = Math.min(...xs), maxX = Math.max(...xs);
+  const minY = Math.min(...ys), maxY = Math.max(...ys);
+  const padX = 30, padY = 40;
+  const bw = (maxX - minX) + padX * 2;
+  const bh = (maxY - minY) + padY * 2;
+  const k  = Math.min(W() / bw, H() / bh, 2.5);  // cap at 2.5x
+  if (!isFinite(k) || k <= 0) return;
+  const cx = (minX + maxX) / 2;
+  const cy = (minY + maxY) / 2;
+  const tx = W()/2 - cx * k;
+  const ty = H()/2 - cy * k;
+  svg.call(zoomBehavior.transform, d3.zoomIdentity.translate(tx, ty).scale(k));
+}
+
+document.getElementById('zc-in').addEventListener('click',    () => doZoom(1.5));
+document.getElementById('zc-out').addEventListener('click',   () => doZoom(1/1.5));
+document.getElementById('zc-reset').addEventListener('click', () => { doReset(); exitFocusMode(); });
+
+document.querySelectorAll('.zc-region').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const lon = parseFloat(btn.dataset.cx);
+    const lat = parseFloat(btn.dataset.cy);
+    const k   = parseFloat(btn.dataset.k);
+    doZoomToRegion(lon, lat, k);
+  });
+});
+
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (e.key === '=' || e.key === '+') doZoom(1.5);
+  if (e.key === '-' || e.key === '_') doZoom(1/1.5);
+  if (e.key === '0')                  { doReset(); exitFocusMode(); }
+  if (e.key === 'Escape')             { closeAncestorCard(); if (tourActive) exitTour(); exitFocusMode(); }
+});
+
+// Arrowhead markers per family
+const lineKeys = ['testerman','allen','gilbert','poynor','doty'];
+lineKeys.forEach(k => {
+  gDefs.append('marker').attr('id',`arr-${k}`)
+    .attr('markerWidth',8).attr('markerHeight',8)
+    .attr('refX',7).attr('refY',3).attr('orient','auto')
+    .append('polygon').attr('points','0 0, 8 3, 0 6')
+    .attr('fill', FAMILIES[k].color);
+});
+
+const lineGen = d3.line().curve(d3.curveCatmullRom.alpha(0.5));
+
+/* ═══════════════════════════════════════════════════════════════
+   §12  STATIC LAYER DRAWING
+   ═══════════════════════════════════════════════════════════════ */
+function drawRivers() {
+  RIVERS.forEach(r => {
+    const pts = r.coords.map(([lon,lat]) => projection([lon,lat])).filter(Boolean);
+    if (pts.length < 2) return;
+    gRivers.append('path').attr('class','river').attr('d', lineGen(pts));
+  });
+}
+
+function drawCorridors() {
+  CORRIDORS.forEach(c => {
+    const pts = c.coords.map(([lon,lat]) => projection([lon,lat])).filter(Boolean);
+    if (pts.length < 2) return;
+    const d = lineGen(pts);
+    gCorridors.append('path').attr('class','corridor').attr('id',`cor-base-${c.id}`)
+      .attr('d', d).attr('stroke', c.color).attr('stroke-width', c.width * 0.55).attr('opacity', 0);
+    gCorridors.append('path').attr('class','corridor').attr('id',`cor-flow-${c.id}`)
+      .attr('d', d).attr('stroke', c.color).attr('stroke-width', c.width)
+      .attr('stroke-dasharray','14,26').attr('stroke-linecap','round')
+      .attr('opacity', 0).style('animation','cor-flow 2.2s linear infinite');
+  });
+}
+
+const animatedCorridors = new Set();
+function updateCorridors(yr) {
+  CORRIDORS.forEach(c => {
+    const vis  = yr >= c.startYear;
+    const base = gCorridors.select(`#cor-base-${c.id}`);
+    const flow = gCorridors.select(`#cor-flow-${c.id}`);
+    if (vis && !animatedCorridors.has(c.id)) {
+      animatedCorridors.add(c.id);
+      const node = base.node();
+      if (!node) return;
+      const len = node.getTotalLength();
+      const dur = Math.min(3200, Math.max(1200, len * 2.8));
+      base.interrupt()
+        .attr('stroke-dasharray', `${len} ${len}`)
+        .attr('stroke-dashoffset', len)
+        .attr('opacity', 0.50)
+        .transition().duration(dur).ease(d3.easeLinear)
+        .attr('stroke-dashoffset', 0)
+        .on('end', function() {
+          d3.select(this).attr('stroke-dasharray', null).attr('stroke-dashoffset', null);
+          flow.transition().duration(900).attr('opacity', 0.85);
+        });
+    } else if (vis && animatedCorridors.has(c.id)) {
+      base.attr('opacity', 0.50);
+      flow.attr('opacity', 0.85);
+    } else {
+      animatedCorridors.delete(c.id);
+      base.interrupt().attr('opacity', 0).attr('stroke-dasharray', null).attr('stroke-dashoffset', null);
+      flow.interrupt().attr('opacity', 0);
+    }
+  });
+}
+
+function drawRailroads() {
+  RAILROADS.forEach(r => {
+    const pts = r.coords.map(([lon,lat]) => projection([lon,lat])).filter(Boolean);
+    if (pts.length < 2) return;
+    const d = lineGen(pts);
+    gRailroads.append('path').attr('class','railroad').attr('id',`rr-bed-${r.id}`).attr('data-rr',r.id)
+      .attr('d', d).attr('stroke','#2a2018').attr('stroke-width', r.width * 3.5)
+      .attr('stroke-linecap','butt').attr('pointer-events','none').attr('opacity', 0);
+    gRailroads.append('path').attr('class','railroad').attr('id',`rr-col-${r.id}`).attr('data-rr',r.id)
+      .attr('d', d).attr('stroke', r.color).attr('stroke-width', r.width * 2.6)
+      .attr('stroke-linecap','butt').attr('opacity', 0)
+      .on('mouseover', function(event) {
+        showTT(event, r.name, 'Railroad · est. ' + r.startYear, r.desc);
+        d3.select(this).attr('stroke-width', r.width * 3.2 / Math.sqrt(currentK));
+      })
+      .on('mouseout', function() {
+        hideTT();
+        d3.select(this).attr('stroke-width', r.width * 2.6 / Math.sqrt(currentK));
+      })
+      .on('click', () => showCard({
+        kind:'railroad', name:r.name, line:'Railroad · Established '+r.startYear, body:r.desc
+      }));
+    gRailroads.append('path').attr('class','railroad').attr('id',`rr-gap-${r.id}`).attr('data-rr',r.id)
+      .attr('d', d).attr('stroke','#0d0e1a').attr('stroke-width', r.width * 0.9)
+      .attr('stroke-linecap','butt').attr('pointer-events','none').attr('opacity', 0);
+    gRailroads.append('path').attr('class','railroad').attr('id',`rr-cross-${r.id}`).attr('data-rr',r.id)
+      .attr('d', d).attr('stroke','#6a4e28').attr('stroke-width', r.width * 3.5)
+      .attr('stroke-dasharray','3,14').attr('stroke-linecap','butt')
+      .attr('pointer-events','none').attr('opacity', 0);
+  });
+}
+
+function updateRailroads(yr) {
+  // Car-era fade: rail was the dominant long-distance family-migration mode
+  // until the 1920s. Model T (1908) -> ~8M cars by 1920 -> ~23M by 1930 ->
+  // Okie migration (1935) overwhelmingly by car. Linear fade 1920 -> 1940.
+  const RR_FADE_START = 1920, RR_FADE_END = 1940;
+  let fadeK = 1;
+  if (yr >= RR_FADE_END)        fadeK = 0;
+  else if (yr >= RR_FADE_START) fadeK = 1 - (yr - RR_FADE_START) / (RR_FADE_END - RR_FADE_START);
+
+  RAILROADS.forEach(r => {
+    const vis = yr >= r.startYear;
+    gRailroads.select(`#rr-bed-${r.id}`).transition().duration(600).attr('opacity', vis ? 0.90 * fadeK : 0);
+    gRailroads.select(`#rr-col-${r.id}`).transition().duration(600).attr('opacity', vis ? 0.88 * fadeK : 0);
+    gRailroads.select(`#rr-gap-${r.id}`).transition().duration(600).attr('opacity', vis ? 1.00 * fadeK : 0);
+    gRailroads.select(`#rr-cross-${r.id}`).transition().duration(600).attr('opacity', vis ? 0.72 * fadeK : 0);
+  });
+}
+
+function drawGrants() {
+  LAND_GRANTS.forEach(g2 => {
+    const pts = g2.poly.map(([lon,lat]) => projection([lon,lat])).filter(Boolean);
+    if (pts.length < 3) return;
+    const pathStr = 'M' + pts.map(p=>p.join(',')).join('L') + 'Z';
+
+    // Group wraps polygon + label so a single per-grant toggle hides both.
+    const grp = gGrants.append('g')
+      .attr('class','grant-group')
+      .attr('id', `gra-grp-${g2.id}`)
+      .attr('data-grant', g2.id)
+      .style('cursor','pointer');
+
+    grp.append('path')
+      .attr('class','grant-poly')
+      .attr('id',`gra-${g2.id}`)
+      .attr('d', pathStr)
+      .attr('fill', g2.color).attr('stroke', g2.color)
+      .attr('stroke-width', g2.highlight ? 2.0 : 1.5)
+      .attr('fill-opacity', 0).attr('stroke-opacity', 0);
+
+    const lp = projection([g2.labelLon, g2.labelLat]);
+    if (lp) {
+      // Single-line short label only — highlighted grants get a modestly larger, semi-bold label.
+      grp.append('text')
+        .attr('id',`gra-lbl-${g2.id}`)
+        .attr('x', lp[0]).attr('y', lp[1])
+        .attr('text-anchor','middle')
+        .attr('fill', g2.color)
+        .attr('font-size', g2.highlight ? '12px' : '9px')
+        .attr('font-weight', g2.highlight ? '700' : '600')
+        .attr('font-family','Source Sans 3,sans-serif')
+        .attr('letter-spacing', g2.highlight ? '0.5px' : '0')
+        .attr('paint-order','stroke')
+        .attr('stroke','#0d0e1a')
+        .attr('stroke-width', g2.highlight ? '3px' : '2.5px')
+        .attr('stroke-linejoin','round')
+        .attr('opacity', 0)
+        .text(g2.name.replace(/&amp;/g,'&'));
+    }
+
+    // Hover tooltip + click → ancestor card popup
+    grp.on('mouseover', function(event) {
+        showTT(event, g2.name.replace(/&amp;/g,'&'), 'Land Grant · '+g2.startYear, g2.subtitle || '');
+      })
+      .on('mouseout', hideTT)
+      .on('click', () => showCard({
+        kind:'event',
+        name:g2.name.replace(/&amp;/g,'&'),
+        line:g2.subtitle || ('Land Grant · '+g2.startYear),
+        body:g2.desc,
+        year:g2.startYear
+      }));
+  });
+}
+
+function updateGrants(yr) {
+  LAND_GRANTS.forEach(g2 => {
+    const vis = yr >= g2.startYear && yr <= g2.endYear;
+    const hl  = g2.highlight === true;
+    gGrants.select(`#gra-${g2.id}`).transition().duration(400)
+      .attr('fill-opacity',   vis ? (hl ? 0.18 : 0.22) : 0)
+      .attr('stroke-opacity', vis ? (hl ? 0.72 : 0.55) : 0);
+    gGrants.select(`#gra-lbl-${g2.id}`).transition().duration(400)
+      .attr('opacity', vis ? (hl ? 0.95 : 0.92) : 0);
+    // Disable pointer events when invisible so the polygon doesn't trap clicks.
+    gGrants.select(`#gra-grp-${g2.id}`).style('pointer-events', vis ? 'auto' : 'none');
+  });
+}
+
+function drawProcLine() {
+  const pts = PROC_LINE.coords.map(([lon,lat]) => projection([lon,lat])).filter(Boolean);
+  if (pts.length < 2) return;
+  gProcLine.append('path').attr('class','proc-line').attr('d', lineGen(pts)).attr('opacity',0);
+  const mid = pts[Math.floor(pts.length/2)];
+  gProcLine.append('text').attr('id','proc-lbl')
+    .attr('x', mid[0]+8).attr('y', mid[1])
+    .attr('fill','#9b6bd8').attr('font-size','9px').attr('font-style','italic')
+    .attr('font-family','Source Sans 3,sans-serif').attr('opacity',0)
+    .text('Proclamation Line of 1763');
+}
+
+function updateProcLine(yr) {
+  const vis = yr >= PROC_LINE.startYear && yr <= PROC_LINE.endYear;
+  gProcLine.selectAll('.proc-line, #proc-lbl').transition().duration(400).attr('opacity', vis ? 1 : 0);
+}
+
+function drawMarkers() {
+  EVENT_MARKERS.forEach(ev => {
+    const p = projection([ev.lon, ev.lat]);
+    if (!p) return;
+    const isBattle    = ev.type === 'battle';
+    const isTradition = ev.type === 'tradition';
+    const color = isBattle ? '#dd2200' : isTradition ? '#e8a830' : '#1a7a3a';
+    const label = isBattle ? 'Battle' : isTradition ? 'Family Tradition' : 'Treaty';
+    const g2 = gMarkers.append('g').attr('id',`ev-${ev.id}`).attr('class','ev-marker')
+      .attr('data-marker-type', ev.type)
+      .attr('opacity',0).attr('transform',`translate(${p[0]},${p[1]})`);
+    if (isTradition) {
+      g2.append('circle').attr('r', 16).attr('fill','none')
+        .attr('stroke','#e8a830').attr('stroke-width',1.5)
+        .style('animation','domino-pulse 2.2s infinite ease-in-out');
+      const dg = g2.append('g').attr('class','domino-sym');
+      dg.append('rect').attr('x',-10).attr('y',-6).attr('width',20).attr('height',12)
+        .attr('rx',2).attr('fill','#12131f').attr('stroke','#e8a830').attr('stroke-width',1.4);
+      dg.append('line').attr('x1',0).attr('y1',-5).attr('x2',0).attr('y2',5)
+        .attr('stroke','#e8a830').attr('stroke-width',0.8);
+      [[-6.5,-3],[-3.5,-3],[-6.5,3],[-3.5,3]].forEach(([cx,cy]) =>
+        dg.append('circle').attr('cx',cx).attr('cy',cy).attr('r',1.2).attr('fill','#e8a830'));
+      [[4.5,-2.5],[4.5,2.5]].forEach(([cx,cy]) =>
+        dg.append('circle').attr('cx',cx).attr('cy',cy).attr('r',1.2).attr('fill','#e8a830'));
+      dg.append('text').attr('text-anchor','middle').attr('y',16)
+        .attr('font-size','7px').attr('font-family',"'Cinzel',serif")
+        .attr('fill','#e8a830').attr('font-weight','600').text('42');
+      g2.on('mouseover', function(event) { showTT(event, ev.name, label, ev.shortDesc || ev.desc); })
+        .on('mouseout', hideTT)
+        .on('click', () => showCard({kind:'event', name:ev.name, line:'Family Tradition · Palo Pinto County TX · 1887', body:ev.desc, year:ev.year}));
+    } else {
+      g2.on('mouseover', function(event) { showTT(event, ev.name, label, ev.desc); })
+        .on('mouseout', hideTT)
+        .on('click', () => showCard({kind:'event', name:ev.name, line:(isBattle?'Battle Site':'Treaty Site'), body:ev.desc, year:ev.year}));
+      if (isBattle) {
+        g2.append('text').attr('text-anchor','middle').attr('dy','0.35em')
+          .attr('font-size','16px').attr('fill',color)
+          .attr('filter','drop-shadow(0 0 3px rgba(0,0,0,0.8))').text('★');
+      } else {
+        g2.append('text').attr('text-anchor','middle').attr('dy','0.35em')
+          .attr('font-size','14px').attr('fill',color)
+          .attr('filter','drop-shadow(0 0 3px rgba(0,0,0,0.8))').text('◆');
+      }
+    }
+  });
+}
+
+function updateMarkers(yr) {
+  EVENT_MARKERS.forEach(ev => {
+    const vis = yr >= ev.year;
+    gMarkers.select(`#ev-${ev.id}`).transition().duration(400).attr('opacity', vis ? 1 : 0);
+  });
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   §13  FAMILY LINES + DOTS
+   ───────────────────────────────────────────────────────────────
+   v13: paths use chronologically-sorted waypoints, fixing the
+   v12 zigzag where Allen line went TX 1875 → TX 1848 → MO 1850.
+   ═══════════════════════════════════════════════════════════════ */
+function drawFamilyElements() {
+  lineKeys.forEach(k => {
+    const fam = FAMILIES[k];
+    gFamLines.append('path').attr('class','fam-path').attr('id',`fam-path-${k}`)
+      .attr('stroke', fam.color).attr('stroke-width', 2.5).attr('marker-end',`url(#arr-${k})`);
+  });
+  // Pingpong overlay paths — dashed segments highlighting real biographical zigzags
+  // that violate triangle-inequality (R3) but are preserved as historical fact (R5).
+  gFamLines.append('path').attr('class','fam-pingpong').attr('id','fam-pingpong-gilbert')
+    .attr('fill','none').attr('stroke', FAMILIES.gilbert.color)
+    .attr('stroke-width', 2.5).attr('stroke-dasharray','6,5')
+    .attr('opacity', 0).style('pointer-events','stroke').style('cursor','help')
+    .on('mouseover', function(event) {
+      showTT(event, 'Gilbert SC↔TN biographical zigzag',
+        'R3 exception · preserved as historical fact',
+        'Cary Gilbert Sr. was born in Giles County, Tennessee in 1793, but the family then returned to Newberry County, South Carolina where Caleb C. Gilbert died in 1806 and Thomas Henry "Harry" Gilbert was born in 1823 — before the line moved back into Tennessee. The dashed segment marks this real back-and-forth, which fails the triangle-inequality test (8.6×) but is protected as a direct-ancestor birth/death event.');
+    })
+    .on('mouseout', hideTT);
+}
+
+function drawConvergenceRing() {
+  const ok = projection([-97.5, 35.5]);
+  if (!ok) return;
+  gLabels.append('circle').attr('class','conv-ring').attr('cx',ok[0]).attr('cy',ok[1]).attr('r',90);
+  gLabels.append('text').attr('class','conv-lbl')
+    .attr('x',ok[0]).attr('y',ok[1]+24).attr('opacity',0).attr('id','conv-lbl')
+    .text('All Lines Converge 1900–1920');
+}
+
+function updateFamilyLines(yr) {
+  lineKeys.forEach(k => {
+    const fam = FAMILIES[k];
+    // v13 fix: sort by year before building path geometry
+    const visible = fam.waypoints
+      .filter(w => w.year <= yr)
+      .slice()
+      .sort((a,b) => a.year - b.year);
+
+    const projPts = visible
+      .map(w => {
+        if (w.lon < -100 && w.lat > 40) return null;
+        return proj(w.lon, w.lat);
+      })
+      .filter(Boolean);
+
+    const pathEl = gFamLines.select(`#fam-path-${k}`);
+    if (projPts.length >= 2) {
+      pathEl.attr('d', lineGen(projPts)).attr('opacity', 0.9);
+    } else {
+      pathEl.attr('d','').attr('opacity', 0);
+    }
+
+    // Render full ancestor dots AND smaller transit dots (skip pure 'route' inflections)
+    const named = visible.filter(w => w.type !== 'route');
+    const dots = gFamDots.selectAll(`.dot-${k}`).data(named, d => d.id);
+
+    const baseR = d => (d.type==='origin'||d.type==='settlement') ? 7
+                     : (d.type==='transit') ? 3
+                     : 5;
+
+    dots.enter().append('circle')
+      .attr('class', d => `fam-dot dot-${k}` + (d.type==='transit' ? ' fam-dot-transit' : ''))
+      .attr('cx', d => { const p = proj(d.lon, d.lat); return p ? p[0] : -999; })
+      .attr('cy', d => { const p = proj(d.lon, d.lat); return p ? p[1] : -999; })
+      .attr('r', d => baseR(d) / currentK)
+      .attr('data-br', d => baseR(d))
+      .attr('fill', fam.color)
+      .attr('fill-opacity', d => d.type==='transit' ? 0.55 : 1)
+      .attr('stroke','#1a1c2e')
+      .attr('stroke-width', d => (d.type==='transit' ? 0.8 : 1.5) / currentK)
+      .attr('data-fam', k).attr('opacity',0)
+      .on('mouseover', function(event, d) {
+        const tag = d.type==='transit' ? 'Transit waypoint' : (fam.name+' Line');
+        showTT(event, d.name, tag, (d.ancestor?'<b>'+d.ancestor+'</b><br>':'')+d.desc+'<br><i>Year: '+d.year+'</i>');
+        d3.select(this).transition().attr('r', (baseR(d) + 4) / currentK);
+      })
+      .on('mouseout', function(event, d) {
+        hideTT();
+        d3.select(this).transition().attr('r', baseR(d) / currentK);
+      })
+      .on('click', (event, d) => showCard({kind:'waypoint', famKey:k, waypoint:d}))
+      .transition().duration(300).attr('opacity',1);
+
+    dots.exit().transition().duration(200).attr('opacity',0).remove();
+  });
+
+  // ── Pingpong overlay: Gilbert SC↔TN biographical zigzag ──────────
+  // Render r1→tn0→scn→r2 as a dashed overlay once all four are visible.
+  const gilFam = FAMILIES.gilbert;
+  const ppIds  = ['gi-r1','gi-tn0','gi-scn','gi-r2'];
+  const ppPath = gFamLines.select('#fam-pingpong-gilbert');
+  if (gilFam) {
+    const ppWps = ppIds
+      .map(id => gilFam.waypoints.find(w => w.id === id))
+      .filter(w => w && w.year <= yr);
+    if (ppWps.length >= 2) {
+      const ppPts = ppWps.map(w => proj(w.lon, w.lat)).filter(Boolean);
+      if (ppPts.length >= 2) {
+        ppPath.attr('d', lineGen(ppPts)).attr('opacity', 0.85);
+      } else {
+        ppPath.attr('d','').attr('opacity', 0);
+      }
+    } else {
+      ppPath.attr('d','').attr('opacity', 0);
+    }
+  }
+
+  // Re-apply focus dimming after dot rebuild
+  if (focusedFamily) applyFocusDim();
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   §14  CONVERGENCE VISUALIZATION  (v13 NEW)
+   ───────────────────────────────────────────────────────────────
+   For each year ≥ 1850, finds the latest visible *named* waypoint
+   per family, draws faint dashed arcs from each to the centroid
+   of OK (-97.5, 35.5), and computes a convergence score = mean
+   inverse-distance from each line's frontier to the centroid.
+   Score is 0 (everyone in Europe) → 100 (everyone at the centroid).
+   ═══════════════════════════════════════════════════════════════ */
+const CONVERGENCE_CENTROID = [-97.5, 35.5];
+
+function updateConvergence(yr) {
+  gConverge.selectAll('*').remove();
+
+  if (yr < 1850) {
+    document.getElementById('conv-score').textContent = '—';
+    return;
+  }
+
+  const center = projection(CONVERGENCE_CENTROID);
+  if (!center) return;
+
+  let totalScore = 0;
+  let lineCount  = 0;
+  const arcs = [];
+
+  lineKeys.forEach(k => {
+    const fam = FAMILIES[k];
+    // Latest visible named (non-route) waypoint
+    const visible = fam.waypoints
+      .filter(w => w.year <= yr && w.type !== 'route' && w.type !== 'transit')
+      .slice()
+      .sort((a,b) => a.year - b.year);
+    if (!visible.length) return;
+    const last = visible[visible.length - 1];
+    const p = proj(last.lon, last.lat);
+    if (!p) return;
+
+    // Score: inverse normalized distance (in projected px) — closer = higher
+    const dx = p[0] - center[0];
+    const dy = p[1] - center[1];
+    const dist = Math.sqrt(dx*dx + dy*dy);
+    const lineScore = Math.max(0, 100 - (dist / 6));  // 600px ≈ score 0
+    totalScore += lineScore;
+    lineCount++;
+    arcs.push({ from:p, color:fam.color, score:lineScore });
+  });
+
+  if (lineCount === 0) {
+    document.getElementById('conv-score').textContent = '—';
+    return;
+  }
+
+  // Draw arcs
+  arcs.forEach(a => {
+    // Quadratic curve for visual interest
+    const mx = (a.from[0] + center[0]) / 2;
+    const my = (a.from[1] + center[1]) / 2 - 30;
+    gConverge.append('path')
+      .attr('class','conv-arc')
+      .attr('d', `M${a.from[0]},${a.from[1]} Q${mx},${my} ${center[0]},${center[1]}`)
+      .attr('stroke', a.color)
+      .attr('stroke-width', 1.6 / Math.sqrt(currentK))
+      .attr('fill','none')
+      .attr('opacity', 0)
+      .transition().duration(500).attr('opacity', 0.55);
+  });
+
+  // Pulsing centroid ring
+  gConverge.append('circle')
+    .attr('class','conv-ring2')
+    .attr('cx', center[0]).attr('cy', center[1])
+    .attr('r', 4)
+    .style('animation','conv-pulse 2.4s infinite ease-out');
+
+  const avg = totalScore / lineCount;
+  document.getElementById('conv-score').textContent = Math.round(avg) + '%';
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   §15  HISTORICAL BOUNDARIES
+   ═══════════════════════════════════════════════════════════════ */
+function updateBoundaries(yr) {
+  gStates.selectAll('.sp').each(function() {
+    const fips = this.getAttribute('data-fips');
+    const hist = POLITICAL_HISTORY[fips];
+    let cls = 'sp ';
+    if (!hist || yr >= hist.state) {
+      cls += (fips === '40') ? 'sp-ok' : 'sp-state';
+    } else if (yr >= hist.first) {
+      cls += (hist.type === 'colony') ? 'sp-colony' : 'sp-territory';
+    } else {
+      cls += 'sp-hidden';
+    }
+    this.setAttribute('class', cls);
+  });
+
+  gStates.selectAll('.state-lbl').each(function() {
+    const fips = this.getAttribute('data-fips');
+    const hist = POLITICAL_HISTORY[fips];
+    let opacity = 0;
+    let lblCls  = 'state-lbl';
+    if (!hist || yr >= hist.state) {
+      opacity = 0.22;
+    } else if (yr >= hist.first) {
+      opacity = 0.22;
+      lblCls  = 'state-lbl ' + (hist.type === 'colony' ? 'lbl-colony' : 'lbl-territory');
+    }
+    const zoomFade = currentK > 3 ? Math.max(0, 1 - (currentK-3)*0.4) : 1;
+    this.setAttribute('class', lblCls);
+    this.setAttribute('opacity', opacity * zoomFade);
+  });
+
+  const numEstablished = Object.values(POLITICAL_HISTORY).filter(h => yr >= h.first).length;
+  const meshOpacity = 0.18 + Math.min(0.28, numEstablished * 0.006);
+  d3.select('#state-mesh').attr('opacity', meshOpacity);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   §16  MASTER UPDATE
+   ═══════════════════════════════════════════════════════════════ */
+function updateAll(yr) {
+  updateBoundaries(yr);
+  updateCorridors(yr);
+  updateRailroads(yr);
+  updateGrants(yr);
+  updateProcLine(yr);
+  updateMarkers(yr);
+  updateFamilyLines(yr);
+  updateConvergence(yr);
+
+  gLabels.select('#conv-lbl').transition().duration(400).attr('opacity', yr >= 1900 ? 0.7 : 0);
+
+  const era = getEra(yr);
+  document.getElementById('era-badge').textContent = era.name;
+  document.getElementById('era-description').textContent = era.desc;
+
+  const pct = ((yr-1598)/(1965-1598)*100).toFixed(1)+'%';
+  document.getElementById('tl-slider').style.setProperty('--pct', pct);
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   §17  TOOLTIP
+   ═══════════════════════════════════════════════════════════════ */
+const ttEl = document.getElementById('tooltip');
+function showTT(event, name, line, body) {
+  document.getElementById('tt-name').textContent = name;
+  document.getElementById('tt-line').textContent = line;
+  document.getElementById('tt-body').innerHTML = body;
+  ttEl.style.display = 'block';
+  ttEl.style.left = (event.clientX + 14) + 'px';
+  ttEl.style.top  = (event.clientY + 14) + 'px';
+}
+function hideTT() { ttEl.style.display = 'none'; }
+document.getElementById('map-container').addEventListener('mousemove', e => {
+  if (ttEl.style.display !== 'none') {
+    ttEl.style.left = (e.clientX + 14) + 'px';
+    ttEl.style.top  = (e.clientY + 14) + 'px';
+  }
+});
+
+/* ═══════════════════════════════════════════════════════════════
+   §18  ANCESTOR CARD  (v13 — replaces simple detail panel)
+   ───────────────────────────────────────────────────────────────
+   Three modes:
+     • waypoint  — click on a family dot; shows ancestor with prev/next
+     • event     — click on a battle/treaty/tradition marker
+     • railroad  — click on a railroad line
+   For waypoints, prev/next navigates by year through the same family's
+   *named* (non-route) waypoints. The "⊙ Focus" button enters lineage
+   focus mode for that family.
+   ═══════════════════════════════════════════════════════════════ */
+const cardEl = document.getElementById('ancestor-card');
+let cardState = null;  // { kind, famKey, waypoint, ... }
+
+function showCard(state) {
+  cardState = state;
+
+  if (state.kind === 'waypoint') {
+    const fam = FAMILIES[state.famKey];
+    const w   = state.waypoint;
+    document.getElementById('ac-bar').style.background = fam.color;
+    document.getElementById('ac-line').textContent =
+      `${fam.name.toUpperCase()} LINE · ${(w.type||'').toUpperCase()}`;
+    document.getElementById('ac-name').textContent = w.name;
+    // Compute generation index = position among named waypoints sorted by year
+    const named = fam.waypoints.filter(x => x.type !== 'route' && x.type !== 'transit').slice().sort((a,b)=>a.year-b.year);
+    const idx = named.findIndex(x => x.id === w.id);
+    document.getElementById('ac-meta').innerHTML =
+      `<span><b>Year:</b> ${w.year}</span>` +
+      `<span><b>Stop:</b> ${idx+1} of ${named.length}</span>` +
+      `<span><b>Type:</b> ${w.type}</span>`;
+    document.getElementById('ac-ancestor').textContent = w.ancestor || '';
+    document.getElementById('ac-desc').innerHTML = w.desc || '';
+
+    // Prev / next buttons
+    const prevBtn = document.getElementById('ac-prev');
+    const nextBtn = document.getElementById('ac-next');
+    prevBtn.disabled = idx <= 0;
+    nextBtn.disabled = idx >= named.length - 1;
+    prevBtn.onclick = () => { if (idx > 0) navToWaypoint(state.famKey, named[idx-1]); };
+    nextBtn.onclick = () => { if (idx < named.length-1) navToWaypoint(state.famKey, named[idx+1]); };
+
+    // Focus button
+    const focusBtn = document.getElementById('ac-focus');
+    focusBtn.style.display = '';
+    focusBtn.onclick = () => enterFocusMode(state.famKey);
+
+  } else {
+    // event / railroad — simpler layout
+    document.getElementById('ac-bar').style.background = state.kind === 'railroad' ? '#6a4e28' : '#e8a830';
+    document.getElementById('ac-line').textContent = (state.line||'').toUpperCase();
+    document.getElementById('ac-name').textContent = state.name;
+    document.getElementById('ac-meta').innerHTML =
+      state.year ? `<span><b>Year:</b> ${state.year}</span>` : '';
+    document.getElementById('ac-ancestor').textContent = '';
+    document.getElementById('ac-desc').innerHTML = state.body || '';
+    document.getElementById('ac-prev').disabled = true;
+    document.getElementById('ac-next').disabled = true;
+    document.getElementById('ac-prev').onclick = null;
+    document.getElementById('ac-next').onclick = null;
+    document.getElementById('ac-focus').style.display = 'none';
+  }
+
+  cardEl.classList.add('show');
+}
+
+function navToWaypoint(famKey, w) {
+  // Advance the timeline if needed so the waypoint is "visible"
+  const slider = document.getElementById('tl-slider');
+  if (parseInt(slider.value) < w.year) {
+    slider.value = w.year;
+    document.getElementById('year-display').textContent = w.year;
+    updateAll(w.year);
+  }
+  // Pan to the waypoint at a moderate zoom
+  doZoomToRegion(w.lon, w.lat, Math.max(currentK, 4.5), 600);
+  showCard({kind:'waypoint', famKey, waypoint:w});
+}
+
+function closeAncestorCard() { cardEl.classList.remove('show'); cardState = null; }
+document.getElementById('ac-close').addEventListener('click', closeAncestorCard);
+
+/* ═══════════════════════════════════════════════════════════════
+   §19  LINEAGE FOCUS MODE  (v13 NEW)
+   ───────────────────────────────────────────────────────────────
+   Click the ⊙ button next to a family in the legend (or in the
+   ancestor card) to dim all other families to ~12% opacity and
+   zoom-fit the bounding box of the focused family's named
+   waypoints. Click the focus banner or hit Escape/0 to exit.
+   ═══════════════════════════════════════════════════════════════ */
+function enterFocusMode(famKey) {
+  focusedFamily = famKey;
+  applyFocusDim();
+  // Compute bbox of named waypoints with valid projection
+  const fam = FAMILIES[famKey];
+  const pts = fam.waypoints
+    .filter(w => w.type !== 'route' && w.type !== 'transit')
+    .map(w => proj(w.lon, w.lat))
+    .filter(Boolean);
+  if (pts.length >= 2) {
+    const xs = pts.map(p => p[0]);
+    const ys = pts.map(p => p[1]);
+    const minX = Math.min(...xs), maxX = Math.max(...xs);
+    const minY = Math.min(...ys), maxY = Math.max(...ys);
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    const padding = 60;
+    const w = Math.max(maxX - minX, 1) + padding * 2;
+    const h = Math.max(maxY - minY, 1) + padding * 2;
+    const k = Math.min(W() / w, H() / h, 8);
+    const tx = W()/2 - cx * k;
+    const ty = H()/2 - cy * k;
+    svg.transition().duration(680).call(
+      zoomBehavior.transform,
+      d3.zoomIdentity.translate(tx, ty).scale(k)
+    );
+  }
+
+  // Update banner
+  const banner = document.getElementById('focus-banner');
+  document.getElementById('fb-text').textContent = 'FOCUS: ' + fam.name;
+  banner.style.borderColor = fam.color;
+  document.getElementById('fb-text').style.color = fam.color;
+  banner.classList.add('show');
+
+  // Mark legend buttons
+  document.querySelectorAll('.fam-focus-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.fam === famKey);
+  });
+}
+
+function exitFocusMode() {
+  if (!focusedFamily) return;
+  focusedFamily = null;
+  gFamLines.selectAll('.fam-path').classed('dimmed', false);
+  gFamDots.selectAll('.fam-dot').classed('dimmed', false);
+  document.getElementById('focus-banner').classList.remove('show');
+  document.querySelectorAll('.fam-focus-btn').forEach(b => b.classList.remove('active'));
+}
+
+function applyFocusDim() {
+  if (!focusedFamily) return;
+  lineKeys.forEach(k => {
+    const dim = k !== focusedFamily;
+    gFamLines.select(`#fam-path-${k}`).classed('dimmed', dim);
+    gFamDots.selectAll(`.dot-${k}`).classed('dimmed', dim);
+  });
+}
+
+document.getElementById('focus-banner').addEventListener('click', exitFocusMode);
+
+document.querySelectorAll('.fam-focus-btn').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.preventDefault(); e.stopPropagation();
+    const fam = btn.dataset.fam;
+    if (focusedFamily === fam) exitFocusMode();
+    else enterFocusMode(fam);
+  });
+});
+
+/* ═══════════════════════════════════════════════════════════════
+   §20  STORY-MODE TOUR  (v13 NEW)
+   ───────────────────────────────────────────────────────────────
+   Defined in TOUR_STOPS. Auto-advances every 9 seconds, can be
+   paused, manually navigated with prev/next, or exited.
+   ═══════════════════════════════════════════════════════════════ */
+let tourIdx     = 0;
+let tourPaused  = false;
+let tourTimer   = null;
+const TOUR_DURATION_MS = 9000;
+
+const tourCaption = document.getElementById('tour-caption');
+const tcStop      = document.getElementById('tc-stop');
+const tcTitle     = document.getElementById('tc-title');
+const tcBody      = document.getElementById('tc-body');
+const tcProgress  = document.getElementById('tc-progress');
+const tcPause     = document.getElementById('tc-pause');
+
+function startTour() {
+  if (tourActive) return;
+  tourActive = true;
+  tourIdx = 0;
+  tourPaused = false;
+  tcPause.textContent = '⏸ Pause';
+  document.getElementById('tour-btn').textContent = '⏹ STOP';
+  // Stop slider playback if running
+  if (playing) document.getElementById('play-btn').click();
+  showTourStop(0);
+}
+
+function exitTour() {
+  if (!tourActive) return;
+  tourActive = false;
+  clearTimeout(tourTimer);
+  tourCaption.classList.remove('show');
+  document.getElementById('tour-btn').textContent = '▶ TOUR';
+  exitFocusMode();
+}
+
+function showTourStop(idx) {
+  if (idx < 0 || idx >= TOUR_STOPS.length) { exitTour(); return; }
+  tourIdx = idx;
+  const stop = TOUR_STOPS[idx];
+
+  // Update slider + map state
+  const slider = document.getElementById('tl-slider');
+  slider.value = stop.year;
+  document.getElementById('year-display').textContent = stop.year;
+  updateAll(stop.year);
+
+  // Pan/zoom to stop location
+  if (stop.k > 1) {
+    doZoomToRegion(stop.lon, stop.lat, stop.k, 900);
+  } else {
+    doReset();
+  }
+
+  // Apply lineage focus if requested
+  if (stop.focus) enterFocusMode(stop.focus);
+  else            exitFocusMode();
+
+  // Caption
+  tcStop.textContent  = `STOP ${idx+1} OF ${TOUR_STOPS.length}`;
+  tcTitle.textContent = stop.title;
+  tcBody.textContent  = stop.body;
+  tcProgress.textContent = `${idx+1}/${TOUR_STOPS.length}`;
+  tourCaption.classList.add('show');
+
+  // Schedule next
+  clearTimeout(tourTimer);
+  if (!tourPaused) {
+    tourTimer = setTimeout(() => showTourStop(idx + 1), TOUR_DURATION_MS);
+  }
+}
+
+document.getElementById('tour-btn').addEventListener('click', () => {
+  if (tourActive) exitTour();
+  else            startTour();
+});
+document.getElementById('tc-prev').addEventListener('click', () => {
+  if (tourIdx > 0) showTourStop(tourIdx - 1);
+});
+document.getElementById('tc-next').addEventListener('click', () => {
+  if (tourIdx < TOUR_STOPS.length - 1) showTourStop(tourIdx + 1);
+  else exitTour();
+});
+document.getElementById('tc-exit').addEventListener('click', exitTour);
+tcPause.addEventListener('click', () => {
+  tourPaused = !tourPaused;
+  tcPause.textContent = tourPaused ? '▶ Resume' : '⏸ Pause';
+  if (tourPaused) clearTimeout(tourTimer);
+  else            tourTimer = setTimeout(() => showTourStop(tourIdx + 1), TOUR_DURATION_MS);
+});
+
+/* ═══════════════════════════════════════════════════════════════
+   §21  PLAY / PAUSE (slider scrub)
+   ═══════════════════════════════════════════════════════════════ */
+let playing = false; let playTimer = null;
+document.getElementById('play-btn').addEventListener('click', function() {
+  playing = !playing;
+  this.textContent = playing ? '⏸' : '▶';
+  if (playing) {
+    if (tourActive) exitTour();
+    playTimer = setInterval(() => {
+      const sl = document.getElementById('tl-slider');
+      let v = parseInt(sl.value) + 2;
+      if (v > 1965) { v = 1598; }
+      sl.value = v;
+      document.getElementById('year-display').textContent = v;
+      updateAll(v);
+    }, 60);
+  } else {
+    clearInterval(playTimer);
+  }
+});
+
+/* ═══════════════════════════════════════════════════════════════
+   §22  LAYER & FAMILY TOGGLES
+   ═══════════════════════════════════════════════════════════════ */
+document.querySelectorAll('.layer-tog').forEach(cb => {
+  cb.addEventListener('change', function() {
+    const layer = this.dataset.layer;
+    const vis   = this.checked;
+    const disp  = vis ? null : 'none';
+    if (layer === 'corridors')   gCorridors.style('display', disp);
+    if (layer === 'grants')      gGrants.style('display', disp);
+    if (layer === 'markers')     gMarkers.style('display', disp);
+    if (layer === 'procline')    gProcLine.style('display', disp);
+    if (layer === 'caps')        gCaps.style('display', disp);
+    if (layer === 'rivers')      gRivers.style('display', disp);
+    if (layer === 'convergence') gConverge.style('display', disp);
+  });
+});
+
+document.querySelectorAll('.rr-tog').forEach(cb => {
+  cb.addEventListener('change', function() {
+    const id   = this.dataset.rrId;
+    const disp = this.checked ? null : 'none';
+    gRailroads.selectAll(`[data-rr="${id}"]`).style('display', disp);
+  });
+});
+
+// Per-marker-type toggle (Battle Sites / Treaty Sites / 42 Domino Tradition)
+document.querySelectorAll('.marker-tog').forEach(cb => {
+  cb.addEventListener('change', function() {
+    const type = this.dataset.markerType;
+    const disp = this.checked ? null : 'none';
+    gMarkers.selectAll(`[data-marker-type="${type}"]`).style('display', disp);
+  });
+});
+
+// Per-grant toggle (each row in the Land Grants legend)
+document.querySelectorAll('.grant-tog').forEach(cb => {
+  cb.addEventListener('change', function() {
+    const id   = this.dataset.grantId;
+    const disp = this.checked ? null : 'none';
+    gGrants.select(`#gra-grp-${id}`).style('display', disp);
+  });
+});
+
+// "all" master button — toggles every grant on/off at once
+const grantsMaster = document.getElementById('grants-master');
+if (grantsMaster) {
+  grantsMaster.addEventListener('click', () => {
+    const cbs = document.querySelectorAll('.grant-tog');
+    const anyOff = Array.from(cbs).some(cb => !cb.checked);
+    const target = anyOff; // if any are off, turn all on; otherwise turn all off
+    cbs.forEach(cb => {
+      if (cb.checked !== target) {
+        cb.checked = target;
+        cb.dispatchEvent(new Event('change'));
+      }
+    });
+    grantsMaster.textContent = target ? 'none' : 'all';
+  });
+}
+
+document.querySelectorAll('.fam-tog').forEach(cb => {
+  cb.addEventListener('change', function() {
+    const k    = this.dataset.fam;
+    const disp = this.checked ? null : 'none';
+    gFamLines.select(`#fam-path-${k}`).style('display', disp);
+    gFamDots.selectAll(`.dot-${k}`).style('display', disp);
+  });
+});
+
+/* ═══════════════════════════════════════════════════════════════
+   §23  SLIDER
+   ═══════════════════════════════════════════════════════════════ */
+document.getElementById('tl-slider').addEventListener('input', function() {
+  const yr = parseInt(this.value);
+  document.getElementById('year-display').textContent = yr;
+  updateAll(yr);
+});
+
+/* ═══════════════════════════════════════════════════════════════
+   §24  MOBILE DRAWER
+   ═══════════════════════════════════════════════════════════════ */
+const drawerBtn = document.getElementById('drawer-btn');
+const sidebar   = document.getElementById('sidebar');
+drawerBtn.addEventListener('click', () => sidebar.classList.toggle('open'));
+// Tap outside the drawer (on the map) closes it on mobile
+document.getElementById('map-container').addEventListener('click', () => {
+  if (window.innerWidth <= 900 && sidebar.classList.contains('open')) {
+    sidebar.classList.remove('open');
+  }
+});
+
+/* v14: Full re-render of every projection-dependent layer.
+   Called on window resize (orientation change, drawer open/close that
+   reflows the map flex child, browser-window resize) so that after the
+   projection's translate has been updated, all state paths, rivers,
+   grants, railroads, corridors, markers, capitals, family dots/lines,
+   and the convergence ring get repositioned to match. Without this,
+   a rotation leaves every element at its pre-resize pixel location. */
+let _lastStates = null;  // cached topojson states feature collection
+let _lastTopo   = null;  // cached raw topojson for state-mesh regeneration
+function rerenderProjectedLayers() {
+  if (!_lastStates || !_lastTopo) return;  // first load not finished yet
+
+  // 1) Clear every group that holds projection-dependent geometry.
+  gStates.selectAll('*').remove();
+  gRivers.selectAll('*').remove();
+  gCorridors.selectAll('*').remove();
+  gRailroads.selectAll('*').remove();
+  gGrants.selectAll('*').remove();
+  gProcLine.selectAll('*').remove();
+  gMarkers.selectAll('*').remove();
+  gCaps.selectAll('*').remove();
+  gFamLines.selectAll('*').remove();
+  gFamDots.selectAll('*').remove();
+  gConverge.selectAll('*').remove();
+  gLabels.select('.conv-ring').remove();
+  gLabels.select('#conv-lbl').remove();
+
+  // Reset animation guard so corridors re-animate cleanly.
+  animatedCorridors.clear();
+
+  // 2) Redraw the state backdrop using cached topojson.
+  _lastStates.forEach(st => {
+    const fips = String(st.id).padStart(2,'0');
+    gStates.append('path')
+      .attr('class','sp sp-hidden')
+      .attr('id','sp-' + fips)
+      .attr('data-fips', fips)
+      .attr('d', path(st));
+  });
+  gStates.append('path').attr('id','state-mesh')
+    .attr('fill','none').attr('stroke','#3a3c5a').attr('stroke-width','0.7px')
+    .attr('opacity', 0.35).attr('pointer-events','none')
+    .datum(topojson.mesh(_lastTopo, _lastTopo.objects.states, (a,b) => a!==b))
+    .attr('d', path);
+  _lastStates.forEach(st => {
+    const fips = String(st.id).padStart(2,'0');
+    const abbr = FIPS[fips];
+    if (!abbr || ['AK','HI'].includes(abbr)) return;
+    const c = path.centroid(st);
+    if (isNaN(c[0])) return;
+    gStates.append('text').attr('class','state-lbl').attr('id','sl-' + fips)
+      .attr('data-fips', fips).attr('x', c[0]).attr('y', c[1]).attr('opacity', 0).text(abbr);
+  });
+
+  // 3) Redraw capitals.
+  CAPITALS.forEach(([name,abbr,lat,lon]) => {
+    const p = projection([lon,lat]);
+    if (!p) return;
+    gCaps.append('circle').attr('class','cap-dot').attr('cx',p[0]).attr('cy',p[1]).attr('r',2.5);
+    gCaps.append('text').attr('class','cap-lbl').attr('x',p[0]+4).attr('y',p[1]+3).text(name);
+  });
+
+  // 4) Redraw projection-dependent geometry.
+  drawRivers();
+  drawCorridors();
+  drawRailroads();
+  drawGrants();
+  drawProcLine();
+  drawMarkers();
+  drawFamilyElements();
+  drawConvergenceRing();
+
+  // 5) Re-apply current-year visibility/animation state.
+  const slider = document.getElementById('tl-slider');
+  const yr = slider ? parseInt(slider.value, 10) : 1620;
+  updateAll(yr);
+
+  // 6) Re-apply current zoom-k-dependent element sizing.
+  rescaleElements(currentK);
+
+  // 7) Preserve focus-mode dim if active.
+  if (focusedFamily) applyFocusDim();
+}
+
+// Debounced resize -> translate projection, then full redraw.
+let _resizeT = null;
+window.addEventListener('resize', () => {
+  projection.translate([W()/2, H()/2]);
+  if (_resizeT) clearTimeout(_resizeT);
+  _resizeT = setTimeout(rerenderProjectedLayers, 120);
+});
+
+/* ═══════════════════════════════════════════════════════════════
+   §25  LOAD MAP DATA & INITIALIZE
+   ═══════════════════════════════════════════════════════════════ */
+d3.json('https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json').then(us => {
+  const states = topojson.feature(us, us.objects.states).features;
+  _lastTopo   = us;      // v14: cache for rerenderProjectedLayers()
+  _lastStates = states;  // v14: cache for rerenderProjectedLayers()
+
+  states.forEach(st => {
+    const fips = String(st.id).padStart(2,'0');
+    gStates.append('path')
+      .attr('class','sp sp-hidden')
+      .attr('id','sp-' + fips)
+      .attr('data-fips', fips)
+      .attr('d', path(st));
+  });
+
+  gStates.append('path').attr('id','state-mesh')
+    .attr('fill','none').attr('stroke','#3a3c5a').attr('stroke-width','0.7px')
+    .attr('opacity', 0.35).attr('pointer-events','none')
+    .datum(topojson.mesh(us, us.objects.states, (a,b) => a!==b))
+    .attr('d', path);
+
+  states.forEach(st => {
+    const fips = String(st.id).padStart(2,'0');
+    const abbr = FIPS[fips];
+    if (!abbr || ['AK','HI'].includes(abbr)) return;
+    const c = path.centroid(st);
+    if (isNaN(c[0])) return;
+    gStates.append('text').attr('class','state-lbl').attr('id','sl-' + fips)
+      .attr('data-fips', fips).attr('x', c[0]).attr('y', c[1]).attr('opacity', 0).text(abbr);
+  });
+
+  CAPITALS.forEach(([name,abbr,lat,lon]) => {
+    const p = projection([lon,lat]);
+    if (!p) return;
+    gCaps.append('circle').attr('class','cap-dot').attr('cx',p[0]).attr('cy',p[1]).attr('r',2.5);
+    gCaps.append('text').attr('class','cap-lbl').attr('x',p[0]+4).attr('y',p[1]+3).text(name);
+  });
+
+  drawRivers();
+  drawCorridors();
+  drawRailroads();
+  drawGrants();
+  drawProcLine();
+  drawMarkers();
+  drawFamilyElements();
+  drawConvergenceRing();
+
+  // Off-map origin labels (Brandenburg / Worcestershire / Dorset / Suffolk) — fixed screen position
+  const originLabels = [
+    { text:'← Brandenburg, Germany',     x:46, y:58,  color:'#e74c3c', startYr:1753 },
+    { text:'← Worcestershire, England',  x:46, y:80,  color:'#2ecc71', startYr:1582 },
+    { text:'← Dorset, England',          x:46, y:102, color:'#f39c12', startYr:1640 },
+    { text:'← Suffolk, England',         x:46, y:124, color:'#9b59b6', startYr:1598 },
+  ];
+  originLabels.forEach(ol => {
+    gFixed.append('text')
+      .attr('id', 'orig-' + ol.text.replace(/\W/g,''))
+      .attr('x', ol.x).attr('y', ol.y)
+      .attr('fill', ol.color).attr('font-size','10px')
+      .attr('font-style','italic').attr('font-family','Source Sans 3,sans-serif')
+      .attr('opacity', 0.85)
+      .text(ol.text);
+  });
+
+  const hint = document.getElementById('zoom-hint');
+  hint.classList.add('show');
+  setTimeout(() => hint.classList.remove('show'), 3400);
+
+  const initYear = 1620;
+  document.getElementById('tl-slider').value = initYear;
+  document.getElementById('year-display').textContent = initYear;
+  updateAll(initYear);
+
+  // v14: on narrow viewports, fit the view to the full ancestor footprint
+  // so pre-1793 East-Coast waypoints are visible without manual zoom-out.
+  fitInitialViewToAncestors();
+
+}).catch(err => {
+  console.error('Map load failed:', err);
+  svg.append('text').attr('x',100).attr('y',100).attr('fill','#e74c3c')
+    .text('Error loading map data. Check network connection.');
+});
+</script>
+</body>
+</html>

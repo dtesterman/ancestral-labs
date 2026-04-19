@@ -1,0 +1,1174 @@
+{
+  "focus": "Palatine Crisis wave narrative - Fiscus, Thomas, Knoedler immigrant ancestors and their German/Huguenot origins, Pennsylvania colonial settlement, Reformed and Quaker faith traditions",
+  "generated_at": "2026-04-01T19:33:14.267366+00:00",
+  "stats": {
+    "total_persons_in_tree": 139,
+    "total_relationships_in_tree": 124,
+    "persons_in_payload": 29,
+    "relationships_in_payload": 29
+  },
+  "persons": [
+    {
+      "id": "a4504178-d9c0-45a0-8162-b8679454fffd",
+      "name": "Anna Marie Blankenbuhler (292566729827, 1687-1762)",
+      "given": "Anna Marie Blankenbuhler (292566729827,",
+      "surname": "1687-1762)",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "c3bd0fea-b77b-458a-9950-3caff74be6c8",
+      "name": "Mary Ann Warrenton Thomas (292569715888, 1730-1795)",
+      "given": "Mary Ann Warrenton Thomas (292569715888,",
+      "surname": "1730-1795)",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "ad8c4530-8276-429e-9544-c96bce42e63f",
+      "name": "William Stokesberry (292563880765, 1752-1797)",
+      "given": "William Stokesberry (292563880765,",
+      "surname": "1752-1797)",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "283cec99-5e89-4427-bb4e-d7905ee529f4",
+      "name": "Soloman Sharp (292549429534, 1765-1845)",
+      "given": "Soloman Sharp (292549429534,",
+      "surname": "1765-1845)",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "04cff87f-86bb-47fe-91f6-bf85a0b10384",
+      "name": "Rev Aden James Antrim (292541016436, 1785-1833)",
+      "given": "Rev Aden James Antrim (292541016436,",
+      "surname": "1785-1833)",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "56acb140-477b-40f1-8064-9f0562fbd706",
+      "name": "Adam Isaac Shroyer (292541016335, 1817-1895)",
+      "given": "Adam Isaac Shroyer (292541016335,",
+      "surname": "1817-1895)",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "189c1b85-1497-43cb-8def-a5c0bb28b36f",
+      "name": "Johann Friedrich Fiscus (IMMIGRANT ANCESTOR)",
+      "given": "Johann Friedrich Fiscus (IMMIGRANT",
+      "surname": "ANCESTOR)",
+      "ancestry_person_id": "292619399387",
+      "birth": {
+        "date": "1707-01-14",
+        "date_raw": "14 January 1707",
+        "location": "Wolfsheim, Mainz-Bingen, Rheinland-Pfalz, Germany (AKA Woeffshoem / Ober Saulheim, Pfalz)"
+      },
+      "death": {
+        "date": "1772-01-19",
+        "date_raw": "19 January 1772",
+        "location": "Bethania, Forsyth County (present day), North Carolina"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "IMMIGRANT ANCESTOR — emigrated from Rhineland-Palatinate, Germany to colonial Pennsylvania"
+        },
+        {
+          "text": "Burial: Shore Cemetery, Forsyth County, Province of North Carolina"
+        },
+        {
+          "text": "Probate: 1772, Surry, North Carolina"
+        },
+        {
+          "text": "Residence: Surry County, North Carolina"
+        },
+        {
+          "text": "Two marriages: (1) Anna Elisabetha Schwind (1710-1761), married 1729 in Ober, Germany; (2) Eva Maria Hamen (1710-1786)"
+        },
+        {
+          "text": "Jacob Frederick Fiscus (our ancestor) was son of second wife Eva Maria Hamen"
+        },
+        {
+          "text": "Father Johan Gerhardt Fiscus died when Johann Friedrich was only 10 years old (1717)"
+        },
+        {
+          "text": "Mother Selma Ottmer died 1743 in Waldmohr, Kusel, Rheinland-Pfalz, Germany"
+        },
+        {
+          "text": "Children from wife #1 (Schwind): Anna Kunigunda (1734), Sophia Maria (1742), Eleanor Margaretha (1746), Elisabeth (1750), Johann Adam (1759)"
+        },
+        {
+          "text": "Children from wife #2 (Hamen): Jacob Frederick (1748), Eva Maria (1762)"
+        },
+        {
+          "text": "German Palatine immigrant — part of the massive Palatine migration to colonial Pennsylvania"
+        },
+        {
+          "text": "Migration: Wolfsheim, Rhineland-Palatinate Germany → Conestoga, Lancaster County, PA → Rowan County, NC → Bethania, Surry/Forsyth County, NC"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alabama, U.S., Surname Files Expanded, 1702-1981"
+        },
+        {
+          "title": "North Carolina, U.S., Wills and Probate Records, 1665-1998"
+        },
+        {
+          "title": "U.S., Find a Grave Index"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Web: Netherlands, GenealogieOnline Trees Index, 1000-2015"
+        }
+      ]
+    },
+    {
+      "id": "7f4880a4-8134-46c0-b595-f6a80f9a1b3e",
+      "name": "Anna Barbara Albrecht",
+      "given": "Anna Barbara",
+      "surname": "Albrecht",
+      "ancestry_person_id": "292564280503",
+      "birth": {
+        "date": "1664"
+      },
+      "death": {
+        "date": "1718-04-28",
+        "date_raw": "28 Apr 1718",
+        "location": "Neuenbürg, Karlsruhe, Duchy of Württemberg, Holy Roman Empire"
+      },
+      "gender": "female",
+      "lineages": [
+        "line10_thomas",
+        "line10_thomas.germanAncestors_thomas"
+      ],
+      "generation": 13,
+      "notable_details": [
+        {
+          "text": "Mother of immigrant John Johannes Thoma Thomas"
+        },
+        {
+          "text": "Died in Neuenbürg, Germany — did not emigrate to Virginia with her son"
+        },
+        {
+          "text": "Died 1718, two years before her son John Johannes died in Virginia (1720)"
+        }
+      ]
+    },
+    {
+      "id": "fd51a5dc-2926-4eb0-b1da-fd2f40e32a1d",
+      "name": "Martha Keziah Antrim",
+      "given": "Martha Keziah",
+      "surname": "Antrim",
+      "ancestry_person_id": "292541016378",
+      "birth": {
+        "date": "1826-07-26",
+        "date_raw": "26 Jul 1826",
+        "location": "Richland, Clinton, Ohio, USA"
+      },
+      "death": {
+        "date": "1904-12-09",
+        "date_raw": "9 Dec 1904",
+        "location": "Lamar, Ottawa County, Kansas, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Orphaned by age 9 — father died 1833, mother died 1835"
+        },
+        {
+          "text": "KEY BRIDGE: Daughter of Rev Aden James Antrim and Mary 'Dolly' Sharp — connecting the Antrim family to the Shroyer/Fiscus line"
+        },
+        {
+          "text": "Migration: Clinton County Ohio → Jay County Indiana → Greene County Iowa → Ottawa County Kansas"
+        },
+        {
+          "text": "Lived to age 78"
+        }
+      ]
+    },
+    {
+      "id": "acdfa6c2-4483-497d-9ef0-0f9e71471fe6",
+      "name": "Rev Aden James Antrim",
+      "given": "Rev Aden James",
+      "surname": "Antrim",
+      "ancestry_person_id": "292541016436",
+      "birth": {
+        "date": "1785"
+      },
+      "death": {
+        "date_raw": "7 March 1833, Sabina, Clinton County, Ohio"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "d81e5649-5fd7-4a69-b19a-0a58ed2482d0",
+      "name": "Anna Marie Blankenbuhler",
+      "given": "Anna Marie",
+      "surname": "Blankenbuhler",
+      "ancestry_person_id": "292566729827",
+      "birth": {
+        "date": "1687"
+      },
+      "death": {
+        "date": "1762-12-28",
+        "date_raw": "28 December 1762",
+        "location": "Culpeper, Virginia, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line10_thomas",
+        "line10_thomas.germanAncestors_thomas"
+      ],
+      "generation": 12,
+      "notable_details": [
+        {
+          "text": "Wife of immigrant John Johannes Thoma Thomas"
+        },
+        {
+          "text": "Married 18 November 1711 in Neuenbürg, Germany"
+        },
+        {
+          "text": "Emigrated with husband to Virginia ~1712-1713"
+        },
+        {
+          "text": "Widowed 1720 at ~age 33 with 5 surviving children"
+        },
+        {
+          "text": "Lived until age 75 — died in Culpeper, Virginia"
+        },
+        {
+          "text": "Raised the family alone in colonial Virginia after husband's early death"
+        }
+      ]
+    },
+    {
+      "id": "c05538de-2419-4bae-9f79-efac54a42a78",
+      "name": "Henry Fiscus",
+      "given": "Henry",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292553748982",
+      "birth": {
+        "date": "1803-06-09",
+        "date_raw": "9 June 1803",
+        "location": "Stokes County, North Carolina, USA"
+      },
+      "death": {
+        "date": "1891-12-02",
+        "date_raw": "2 December 1891",
+        "location": "Owen County, Indiana, USA"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Married Elizabeth Conder (1804-1887) on 11 October 1827, Owen, Indiana"
+        },
+        {
+          "text": "Burial: Freedom, Owen County, Indiana (with wife Elizabeth)"
+        },
+        {
+          "text": "Enormous family — 16+ children born 1820-1848 in Owen County, Indiana"
+        },
+        {
+          "text": "Farmer — listed on 1850 and 1860 census in Jefferson, Owen, Indiana"
+        },
+        {
+          "text": "Lived to age 88"
+        },
+        {
+          "text": "Parents: John Adam Fiscus Sr (1775-1864) and Anna Catherine Arney (1779-1865)"
+        },
+        {
+          "text": "Siblings include Jacob Fiscus, John Fiscus, Abraham Fiscus, Daniel Fiscus, John Adam 'Horsemill Adam' Fiscus Jr"
+        },
+        {
+          "text": "Resided Jefferson Township, Owen County IN from at least 1840 through death in 1891"
+        },
+        {
+          "text": "Multiple census records: 1840, 1850, 1860, 1870, 1880 — all in Jefferson, Owen, Indiana"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1840 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "1870 United States Federal Census"
+        },
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "Indiana, U.S., Compiled Marriages, 1802-1850"
+        },
+        {
+          "title": "Indiana, U.S., Death Certificates, 1899-2017"
+        },
+        {
+          "title": "U.S., Find a Grave Index"
+        },
+        {
+          "title": "U.S., General Land Office Records, 1776-2015"
+        }
+      ]
+    },
+    {
+      "id": "1a43c416-b8ad-44f4-99d8-a4e771c4f428",
+      "name": "Jacob Frederick Fiscus",
+      "given": "Jacob Frederick",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292554208068",
+      "birth": {
+        "date": "1748-09-04",
+        "date_raw": "04 September 1748",
+        "location": "Conestoga, Conestoga Township, Lancaster, Pennsylvania, USA"
+      },
+      "death": {
+        "date": "1830-04-02",
+        "date_raw": "02 April 1830",
+        "location": "Washington County, Indiana, USA"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "AKA 'Jacob Frederick Fiscus (2nd husband)' — indicates second marriage context in tree"
+        },
+        {
+          "text": "Married Maria Magdalena Schmidt (1746-1809) — she was his wife #2"
+        },
+        {
+          "text": "Born in colonial Lancaster County, Pennsylvania — German Palatine community"
+        },
+        {
+          "text": "Parents: Johann Friedrich Fiscus (IMMIGRANT ANCESTOR) and Eva Maria Hamen"
+        },
+        {
+          "text": "Half-siblings include Elisabeth Fiscus Walk, Johann Adam Fiscus, Eva Maria Fiscus Hilsabeck"
+        },
+        {
+          "text": "Father died 1772 in Bethania, Forsyth County, NC when Jacob was 23"
+        },
+        {
+          "text": "Mother Eva Maria Hamen died 1786 in Bethania, Surry, NC"
+        },
+        {
+          "text": "Migration: Lancaster County, PA → Surry/Stokes County, NC → Washington County, Indiana"
+        }
+      ],
+      "sources": [
+        {
+          "title": "North Carolina, U.S., Wills and Probate Records, 1665-1998"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        }
+      ]
+    },
+    {
+      "id": "16558ddd-28ef-415c-b107-fd771074bfa6",
+      "name": "Johan Gerhardt Fiscus",
+      "given": "Johan Gerhardt",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292626036219",
+      "birth": {
+        "date": "1683",
+        "location": "Alsace Ober, Germany"
+      },
+      "death": {
+        "date": "1717-07-15",
+        "date_raw": "15 July 1717",
+        "location": "Greensburg, Westmoreland, Pennsylvania, United States"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "TARGET ANCESTOR — earliest known Fiscus in this line"
+        },
+        {
+          "text": "Born in Alsace/Upper Rhine region of Germany"
+        },
+        {
+          "text": "Died young at approximately age 34 in Pennsylvania"
+        },
+        {
+          "text": "Wife: Selma Ottmer (1675-1743, died Waldmohr, Kusel, Rheinland-Pfalz, Germany)"
+        },
+        {
+          "text": "Potential father: Gerhart Fiscus (no dates, no linked profile — listed as 'potential father')"
+        },
+        {
+          "text": "Mother: Mary Magdalena Fisch (1659-1743)"
+        },
+        {
+          "text": "Only known child: Johann Friedrich Fiscus (1707-1772, IMMIGRANT ANCESTOR)"
+        },
+        {
+          "text": "Early German settler in Pennsylvania — died before son Johann Friedrich was 11"
+        },
+        {
+          "text": "Surname origin: German/Alsatian — Fiscus/Fisch lineage"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneanet Community Trees Index"
+        }
+      ]
+    },
+    {
+      "id": "828446fa-0f9b-4fff-bb6c-44209b01db5b",
+      "name": "John Adam Fiscus Sr",
+      "given": "John Adam",
+      "surname": "Fiscus",
+      "suffix": "Sr",
+      "ancestry_person_id": "292554207853",
+      "birth": {
+        "date": "1775-11-15",
+        "date_raw": "15 November 1775",
+        "location": "Surry County, North Carolina, United States of America"
+      },
+      "death": {
+        "date": "1864-11-08",
+        "date_raw": "8 November 1864",
+        "location": "Owen County, Indiana, United States of America"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Married Anna Catherine Arney (1779-1865) in 1801, Stokes, North Carolina"
+        },
+        {
+          "text": "Burial: Freedom, Owen County, Indiana"
+        },
+        {
+          "text": "Occupation: Farmer (1850, 1860 census)"
+        },
+        {
+          "text": "Probated in Owen, Indiana"
+        },
+        {
+          "text": "Parents: Jacob Frederick Fiscus (1748-1830) and Maria Magdalena Schmidt (1746-1809)"
+        },
+        {
+          "text": "Son John Adam 'Horsemill Adam' Fiscus Jr (1816-1904) — notable nickname"
+        },
+        {
+          "text": "Migration: Surry County, NC → Stokes County, NC → Owen County, Indiana (by 1820s)"
+        },
+        {
+          "text": "Residence: Raleigh NC 1813, Stokes NC 1820, Owen IN 1830-1864"
+        },
+        {
+          "text": "Lived to age 88"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1820 United States Federal Census"
+        },
+        {
+          "title": "1830 United States Federal Census"
+        },
+        {
+          "title": "1840 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "Indiana, U.S., Death Certificates, 1899-2017"
+        },
+        {
+          "title": "Indiana, U.S., Marriages, 1810-2001"
+        },
+        {
+          "title": "Indiana, U.S., Wills and Probate Records, 1798-1999"
+        },
+        {
+          "title": "U.S., Find a Grave Index"
+        },
+        {
+          "title": "U.S., General Land Office Records, 1776-2015"
+        }
+      ]
+    },
+    {
+      "id": "59b13258-6859-4a2b-98df-a08f15ed406b",
+      "name": "Matilda \"Tildia\" Fiscus",
+      "given": "Matilda Tildia",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292540977216",
+      "birth": {
+        "date": "1880"
+      },
+      "death": {
+        "date": "1960"
+      },
+      "lineages": [
+        "line4_poynor_fiscus.fiscus_side",
+        "line9_fiscus"
+      ],
+      "generation": 3,
+      "notable_details": [
+        {
+          "text": "Second wife of Adolphus Eugene Poynor"
+        },
+        {
+          "text": "Second wife of Adolphus Eugene 'Dolph' Poynor (line4 poynor_side Gen 1)"
+        },
+        {
+          "text": "Mother of Ada Alice Poynor (line4 Gen 0 connection)"
+        },
+        {
+          "text": "Parents: Solomon Adam Fiscus and Sarah Catherine Shroyer Fiscus"
+        }
+      ]
+    },
+    {
+      "id": "1b4bbb4d-fffd-41d5-aa68-c5f7c1a6f14d",
+      "name": "Sarah Catherine Shroyer Fiscus",
+      "given": "Sarah Catherine Shroyer",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292540977459",
+      "birth": {
+        "date": "1853-06-14",
+        "date_raw": "14 June 1853",
+        "location": "Iowa City, Wright, Iowa, USA"
+      },
+      "death": {
+        "date": "1908-01-22",
+        "date_raw": "22 Jan 1908",
+        "location": "Coffeyville, Montgomery County, Kansas, USA"
+      },
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Mother of Matilda 'Tildia' Fiscus (1880-1960) — the connection person in line9"
+        },
+        {
+          "text": "Named son Aden Antrim Fiscus (1887-1926) after her grandfather Rev Aden James Antrim"
+        },
+        {
+          "text": "Married Solomon Adam Fiscus who was 36 years her senior"
+        },
+        {
+          "text": "Migrated from Iowa to Kansas to Arkansas and back to Kansas"
+        }
+      ]
+    },
+    {
+      "id": "98cd19f9-b376-4935-af47-31a5732b9ace",
+      "name": "Solomon Adam Fiscus",
+      "given": "Solomon Adam",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292540977437",
+      "birth": {
+        "date": "1827-07-19",
+        "date_raw": "19 July 1827",
+        "location": "Jefferson, Owen, Indiana, USA"
+      },
+      "death": {
+        "date": "1901"
+      },
+      "lineages": [
+        "line10_thomas",
+        "line9_fiscus"
+      ],
+      "generation": 4,
+      "notable_details": [
+        {
+          "text": "Son of Henry Fiscus and Elizabeth Conder"
+        },
+        {
+          "text": "Married Sarah Catherine Shroyer Fiscus (1853-1908)"
+        },
+        {
+          "text": "Born in Owen County, Indiana where Fiscus family settled after migrating from North Carolina"
+        },
+        {
+          "text": "Civil War draft era — massive Fiscus family presence in Owen County"
+        },
+        {
+          "text": "Migration: Owen County IN → Iowa → Kansas → Arkansas"
+        }
+      ]
+    },
+    {
+      "id": "ca69e8b0-5a5c-4008-8b48-8cc3317742a1",
+      "name": "Mary 'Dolly' Sharp",
+      "given": "Mary Dolly",
+      "surname": "Sharp",
+      "ancestry_person_id": "292541016455",
+      "birth": {
+        "date": "1794-02-20",
+        "date_raw": "20 February 1794",
+        "location": "Mason, Kentucky, United States"
+      },
+      "death": {
+        "date": "1835-07-27",
+        "date_raw": "27 July 1835",
+        "location": "Clinton County, Ohio, United States of America"
+      },
+      "gender": "female",
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Died young at age 41, same day as son Jesse (age 11)"
+        },
+        {
+          "text": "Married Rev Aden James Antrim — a minister"
+        },
+        {
+          "text": "12 children in 22 years of marriage"
+        },
+        {
+          "text": "Father Soloman Sharp was from Mason County, Kentucky"
+        }
+      ]
+    },
+    {
+      "id": "8319de8d-c239-4743-8ce2-5150dc7a1de6",
+      "name": "Soloman Sharp",
+      "given": "Soloman",
+      "surname": "Sharp",
+      "ancestry_person_id": "292549429534",
+      "birth": {
+        "date": "1765-10-10",
+        "date_raw": "10 October 1765",
+        "location": "New Jersey, USA"
+      },
+      "death": {
+        "date": "1845-03-20",
+        "date_raw": "20 March 1845",
+        "location": "Lees Creek, Clinton, Ohio, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas",
+        "line11_howland"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Born in New Jersey, orphaned young — father died 1774, mother died 1766"
+        },
+        {
+          "text": "Migrated from New Jersey to Kentucky (Bourbon/Mason/Mercer counties) to Clinton County, Ohio"
+        },
+        {
+          "text": "Settled in Lees Creek, Clinton County — a Quaker settlement area"
+        },
+        {
+          "text": "Father of Mary 'Dolly' Sharp (line10 Gen 3) — the bridge to the Antrim-Shroyer-Fiscus chain"
+        },
+        {
+          "text": "Lived to age 79"
+        }
+      ]
+    },
+    {
+      "id": "131cd338-b382-4566-b187-5babaa9339ff",
+      "name": "Adam Isaac Shroyer",
+      "given": "Adam Isaac",
+      "surname": "Shroyer",
+      "ancestry_person_id": "292541016335",
+      "birth": {
+        "date": "1817"
+      },
+      "death": {
+        "date_raw": "18 April 1895, Lamar, Ottawa County, Kansas, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "da530fb6-c85b-4bd9-bb15-0ef7b563afad",
+      "name": "Rebecca Stokesberry",
+      "given": "Rebecca",
+      "surname": "Stokesberry",
+      "ancestry_person_id": "292549429959",
+      "birth": {
+        "date": "1776-01-16",
+        "date_raw": "16 January 1776",
+        "location": "United States of America"
+      },
+      "death": {
+        "date": "1856-11-03",
+        "date_raw": "3 November 1856",
+        "location": "Clinton County, Ohio, United States of America"
+      },
+      "gender": "female",
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Born during American Revolution (January 1776)"
+        },
+        {
+          "text": "Lived to age 80"
+        },
+        {
+          "text": "Family migrated from Pennsylvania/Kentucky to Clinton County, Ohio — Quaker country"
+        },
+        {
+          "text": "Husband Soloman Sharp died 1845 at Lees Creek, Clinton County — a Quaker settlement area"
+        }
+      ]
+    },
+    {
+      "id": "f9182c49-1f9d-416b-9a61-c0a6de5b13a1",
+      "name": "William Stokesberry",
+      "given": "William",
+      "surname": "Stokesberry",
+      "ancestry_person_id": "292563880765",
+      "birth": {
+        "date": "1752"
+      },
+      "death": {
+        "date_raw": "1797, Baltimore, Maryland"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "d542ad8f-5ac2-4d07-b957-a6d9e53cfd22",
+      "name": "Evan Thomas",
+      "given": "Evan",
+      "surname": "Thomas",
+      "ancestry_person_id": "292563879727",
+      "birth": {
+        "date": "1733",
+        "location": "PA"
+      },
+      "death": {
+        "date": "1783",
+        "location": "Pennsylvania, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "Quaker — documented in U.S. Quaker Meeting Records"
+        },
+        {
+          "text": "Probate in Philadelphia 1784"
+        },
+        {
+          "text": "Residence in Philadelphia 1754"
+        },
+        {
+          "text": "Pennsylvania Quaker family — connects to the White/Quaker Pennsylvania line noted in project context"
+        }
+      ],
+      "sources": [
+        {
+          "title": "U.S., Quaker Meeting Records, 1681-1935"
+        },
+        {
+          "title": "Pennsylvania, U.S., Wills and Probate Records, 1683-1993"
+        }
+      ]
+    },
+    {
+      "id": "9fb3a3e3-d6fc-484f-9afe-2be20963dc8b",
+      "name": "John Johannes Thoma Thomas",
+      "given": "John Johannes Thoma",
+      "surname": "Thomas",
+      "ancestry_person_id": "292563879903",
+      "birth": {
+        "date": "1685-12-20",
+        "date_raw": "20 December 1685",
+        "location": "Neuenbürg, Karlsruhe, Duchy of Württemberg, Holy Roman Empire, Baden Württemberg, Germany"
+      },
+      "death": {
+        "date": "1720",
+        "location": "Virginia, United States"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 12,
+      "notable_details": [
+        {
+          "text": "GERMAN PALATINATE IMMIGRANT — emigrated from Neuenbürg, Duchy of Württemberg to Virginia"
+        },
+        {
+          "text": "Married in Germany 1711, first child Hans Wendel born Germany 1712"
+        },
+        {
+          "text": "Lewis (our ancestor) born Virginia 1713 — family emigrated between April 1712 and 1713"
+        },
+        {
+          "text": "Part of the massive German Palatinate emigration wave to British colonies (1709-1714)"
+        },
+        {
+          "text": "Died young (~35) in Virginia, 1720 — leaving wife Anna Marie with 5 surviving children"
+        },
+        {
+          "text": "Anna Margaret born 1718 in Essex/Spotsylvania County, Virginia — places the family in the Northern Neck/Piedmont region"
+        },
+        {
+          "text": "Surname evolution: Thoma/Thome → Thomas (Anglicized in Virginia)"
+        },
+        {
+          "text": "Father Albrecht survived him, dying 1731"
+        }
+      ]
+    },
+    {
+      "id": "4b755d19-94a9-4ca9-91e4-dce65fcac645",
+      "name": "Lewis Thomas",
+      "given": "Lewis",
+      "surname": "Thomas",
+      "ancestry_person_id": "292563879839",
+      "birth": {
+        "date": "1713",
+        "location": "Virginia, British Colonial America, Virginia, USA"
+      },
+      "death": {
+        "date": "1763",
+        "location": "PA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 11,
+      "notable_details": [
+        {
+          "text": "Born in Virginia — his father died when Lewis was ~7 years old"
+        },
+        {
+          "text": "Moved from Virginia to Pennsylvania"
+        },
+        {
+          "text": "Only one child documented: Evan Thomas (1733-1783)"
+        },
+        {
+          "text": "Minimal source documentation — only Geneanet Community Trees"
+        }
+      ]
+    },
+    {
+      "id": "bfca8eb4-86bb-42b9-baad-814f041e6794",
+      "name": "Mary Ann Warrenton Thomas",
+      "given": "Mary Ann Warrenton",
+      "surname": "Thomas",
+      "ancestry_person_id": "292569715888",
+      "birth": {
+        "date": "1730"
+      },
+      "death": {
+        "date": "1795-03-19",
+        "date_raw": "19 March 1795"
+      },
+      "gender": "female",
+      "lineages": [
+        "line10_thomas"
+      ]
+    },
+    {
+      "id": "2e9f7994-2ea2-4e61-a605-4ba5dd521fbf",
+      "name": "Susannah Thomas",
+      "given": "Susannah",
+      "surname": "Thomas",
+      "ancestry_person_id": "292549444959",
+      "birth": {
+        "date": "1751-09-16",
+        "date_raw": "16 Sep 1751",
+        "location": "Bucks County, Pennsylvania, United States of America"
+      },
+      "death": {
+        "date": "1810-10-22",
+        "date_raw": "22 Oct 1810",
+        "location": "Lisbon-Center, Columbiana, Ohio, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line10_thomas"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Born in Bucks County, Pennsylvania — Quaker heartland"
+        },
+        {
+          "text": "Married in Somerset, Pennsylvania"
+        },
+        {
+          "text": "Husband William Stokesberry died 1797 in Baltimore, Maryland"
+        },
+        {
+          "text": "Died 1810 in Columbiana, Ohio — early Ohio frontier settlement"
+        },
+        {
+          "text": "At least 9 children documented"
+        }
+      ]
+    },
+    {
+      "id": "20c5d767-e937-4385-a018-73c1bdbb1568",
+      "name": "Albrecht (Schlundt) Thomas Thome",
+      "given": "Albrecht (Schlundt) Thomas",
+      "surname": "Thome",
+      "ancestry_person_id": "292564280461",
+      "birth": {
+        "date": "1658"
+      },
+      "death": {
+        "date": "1731"
+      },
+      "gender": "male",
+      "lineages": [
+        "line10_thomas",
+        "line10_thomas.germanAncestors_thomas"
+      ],
+      "generation": 13,
+      "notable_details": [
+        {
+          "text": "Father of immigrant John Johannes Thoma Thomas"
+        },
+        {
+          "text": "Surname Schlundt/Thome — original German family name before Anglicization to Thomas"
+        },
+        {
+          "text": "Born during the aftermath of the Thirty Years War (1618-1648)"
+        },
+        {
+          "text": "Survived his son John Johannes by 11 years"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "type": "parent_child",
+      "person1_id": "131cd338-b382-4566-b187-5babaa9339ff",
+      "person2_id": "1b4bbb4d-fffd-41d5-aa68-c5f7c1a6f14d",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "fd51a5dc-2926-4eb0-b1da-fd2f40e32a1d",
+      "person2_id": "1b4bbb4d-fffd-41d5-aa68-c5f7c1a6f14d",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "1b4bbb4d-fffd-41d5-aa68-c5f7c1a6f14d",
+      "person2_id": "98cd19f9-b376-4935-af47-31a5732b9ace",
+      "marriage_date": "1876-07-02",
+      "marriage_location": "Greene County, Iowa, USA"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "acdfa6c2-4483-497d-9ef0-0f9e71471fe6",
+      "person2_id": "fd51a5dc-2926-4eb0-b1da-fd2f40e32a1d",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "ca69e8b0-5a5c-4008-8b48-8cc3317742a1",
+      "person2_id": "fd51a5dc-2926-4eb0-b1da-fd2f40e32a1d",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "fd51a5dc-2926-4eb0-b1da-fd2f40e32a1d",
+      "person2_id": "56acb140-477b-40f1-8064-9f0562fbd706",
+      "marriage_date": "1844-03-24",
+      "marriage_location": "Clinton, Ohio, USA"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "8319de8d-c239-4743-8ce2-5150dc7a1de6",
+      "person2_id": "ca69e8b0-5a5c-4008-8b48-8cc3317742a1",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "da530fb6-c85b-4bd9-bb15-0ef7b563afad",
+      "person2_id": "ca69e8b0-5a5c-4008-8b48-8cc3317742a1",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "ca69e8b0-5a5c-4008-8b48-8cc3317742a1",
+      "person2_id": "04cff87f-86bb-47fe-91f6-bf85a0b10384",
+      "marriage_date": "1810-11-04",
+      "marriage_location": "Clinton, Ohio, USA"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "f9182c49-1f9d-416b-9a61-c0a6de5b13a1",
+      "person2_id": "da530fb6-c85b-4bd9-bb15-0ef7b563afad",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "2e9f7994-2ea2-4e61-a605-4ba5dd521fbf",
+      "person2_id": "da530fb6-c85b-4bd9-bb15-0ef7b563afad",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "da530fb6-c85b-4bd9-bb15-0ef7b563afad",
+      "person2_id": "283cec99-5e89-4427-bb4e-d7905ee529f4"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "d542ad8f-5ac2-4d07-b957-a6d9e53cfd22",
+      "person2_id": "2e9f7994-2ea2-4e61-a605-4ba5dd521fbf",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "bfca8eb4-86bb-42b9-baad-814f041e6794",
+      "person2_id": "2e9f7994-2ea2-4e61-a605-4ba5dd521fbf",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "2e9f7994-2ea2-4e61-a605-4ba5dd521fbf",
+      "person2_id": "ad8c4530-8276-429e-9544-c96bce42e63f",
+      "marriage_date": "1773-05-13",
+      "marriage_location": "Pennsylvania, Somerset, Pennsylvania, USA"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "4b755d19-94a9-4ca9-91e4-dce65fcac645",
+      "person2_id": "d542ad8f-5ac2-4d07-b957-a6d9e53cfd22",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "d542ad8f-5ac2-4d07-b957-a6d9e53cfd22",
+      "person2_id": "c3bd0fea-b77b-458a-9950-3caff74be6c8"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "9fb3a3e3-d6fc-484f-9afe-2be20963dc8b",
+      "person2_id": "4b755d19-94a9-4ca9-91e4-dce65fcac645",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "d81e5649-5fd7-4a69-b19a-0a58ed2482d0",
+      "person2_id": "4b755d19-94a9-4ca9-91e4-dce65fcac645",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "20c5d767-e937-4385-a018-73c1bdbb1568",
+      "person2_id": "9fb3a3e3-d6fc-484f-9afe-2be20963dc8b",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "7f4880a4-8134-46c0-b595-f6a80f9a1b3e",
+      "person2_id": "9fb3a3e3-d6fc-484f-9afe-2be20963dc8b",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "9fb3a3e3-d6fc-484f-9afe-2be20963dc8b",
+      "person2_id": "a4504178-d9c0-45a0-8162-b8679454fffd",
+      "marriage_date": "1711-11-18",
+      "marriage_location": "Neuenbürg, Karlsruhe, Duchy of Württemberg, Holy Roman Empire"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "7f4880a4-8134-46c0-b595-f6a80f9a1b3e",
+      "person2_id": "d81e5649-5fd7-4a69-b19a-0a58ed2482d0"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "98cd19f9-b376-4935-af47-31a5732b9ace",
+      "person2_id": "59b13258-6859-4a2b-98df-a08f15ed406b"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "c05538de-2419-4bae-9f79-efac54a42a78",
+      "person2_id": "98cd19f9-b376-4935-af47-31a5732b9ace"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "828446fa-0f9b-4fff-bb6c-44209b01db5b",
+      "person2_id": "c05538de-2419-4bae-9f79-efac54a42a78"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "1a43c416-b8ad-44f4-99d8-a4e771c4f428",
+      "person2_id": "828446fa-0f9b-4fff-bb6c-44209b01db5b"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "189c1b85-1497-43cb-8def-a5c0bb28b36f",
+      "person2_id": "1a43c416-b8ad-44f4-99d8-a4e771c4f428"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "16558ddd-28ef-415c-b107-fd771074bfa6",
+      "person2_id": "189c1b85-1497-43cb-8def-a5c0bb28b36f"
+    }
+  ]
+}

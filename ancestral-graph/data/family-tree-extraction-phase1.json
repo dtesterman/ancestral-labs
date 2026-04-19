@@ -1,0 +1,3691 @@
+{
+  "treeId": "193776865",
+  "treeName": "Testerman Family Tree",
+  "extractedAt": "2026-03-31",
+  "lines": {
+    "line1_testerman": {
+      "name": "TESTERMAN (Paternal Grandfather)",
+      "people": [
+        {
+          "generation": 0,
+          "name": "James D Testerman",
+          "personId": null,
+          "relationship": "Self",
+          "birth": {
+            "date": "1967",
+            "location": null
+          },
+          "death": {
+            "date": "Living",
+            "location": null
+          },
+          "notableDetails": [],
+          "sources": []
+        },
+        {
+          "generation": 1,
+          "name": "Foy John Testerman",
+          "personId": "292540785840",
+          "relationship": "Paternal Grandfather",
+          "birth": {
+            "date": "3 June 1911",
+            "location": "Marietta, Love County, Oklahoma, USA"
+          },
+          "death": {
+            "date": "28 March 1993",
+            "location": "Owasso, Tulsa County, Oklahoma, USA"
+          },
+          "notableDetails": [
+            "Twin with Roy James Testerman (1911-1972), born in Marietta, OK",
+            "Parents: James Ambrose Testerman (1866-1937) and Leona Melvina Doty (1872-1957)",
+            "Siblings: Ralph Wilson (1907-1956), Virgil Lawrence (1914-1996), Vergie C (b. abt 1915), Wilbur Ambers (1892-1977), Linnie Cordelia (1901-1989)",
+            "1920 Census: age 9, Hickory, Love County, OK — listed as son, single",
+            "1930 Census: age 19, Pocasset, Grady County, OK — listed as son, single",
+            "Married Odela Mae Allen (1913-2003) on 13 Jan 1934, Chickasaw, Murray County, OK",
+            "Children: Jimmy 'Jim' Donald (1936-2020), Linnie Nell (b. 1940), Jesse Robert (1944-2017), Angela Jean (b. 1964)",
+            "1940 Census: Vincent, Grady County, OK — head of household, married",
+            "Registered for WWII draft 16 Oct 1940 at Lindsey, OK",
+            "Aircraft worker during WWII — worked at Douglas Aircraft Factory in Long Beach, CA (c. 1942), likely building C-47 Skytrain transport planes",
+            "Douglas stopped C-47 manufacturing at Long Beach on 29 Aug 1944",
+            "1950 Census: Tulare, Tulare County, California — head of household, married",
+            "Worked at Douglas Aircraft Company in Tulsa, OK (B-47 Stratojet production at Air Force Plant No. 3, 1951-1957)",
+            "1953: Blanchard, Grady County, OK — worked at Tinker Air Force Base maintaining aircraft, possibly Douglas B-47",
+            "Ordained as Deacon on 28 Aug 1953 at Vera, Washington County, OK",
+            "Resided in Owasso, Tulsa County, OK (final residence); also lived in Chickasha, OK and Rush Springs, OK",
+            "Burial: 31 Mar 1993, Owasso, Tulsa County, OK",
+            "Family taught card game '21' — grandchildren learned at Friday night gatherings at Foy & Odela's house"
+          ],
+          "sources": [
+            "1920 United States Federal Census",
+            "1930 United States Federal Census",
+            "1940 United States Federal Census",
+            "1950 United States Federal Census",
+            "Oklahoma, U.S., County Marriage Records, 1890-1995",
+            "U.S., World War II Draft Cards Young Men, 1940-1947",
+            "U.S., Social Security Applications and Claims Index, 1936-2007",
+            "U.S., Social Security Death Index, 1935-2014",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "U.S., Newspapers.com Obituary Index, 1800s-current",
+            "U.S., Newspapers.com Marriage Index, 1800s-current",
+            "U.S., Public Records Index, 1950-1993, Volume 2",
+            "U.S., City Directories, 1822-1995",
+            "Ancestry Family Trees"
+          ]
+        },
+        {
+          "generation": 2,
+          "name": "James Ambrose Testerman",
+          "personId": "292540787881",
+          "relationship": "Great-grandfather",
+          "birth": {
+            "date": "10 November 1866",
+            "location": "Neosho, Newton County, Missouri, USA"
+          },
+          "death": {
+            "date": "28 July 1937",
+            "location": "Amber, Grady, Oklahoma, USA"
+          },
+          "notableDetails": [
+            "Married Leona Melvina Doty (1872-1957) on 19 Aug 1888 in Palo Pinto County, Texas",
+            "Mother Louisa Tipton died when James was 9 (1876)",
+            "Father Ambrose Marion died when James was 35 (1902)",
+            "Farmer; lived in Texas (McLennan, Erath, Jones counties) and Oklahoma (Love, Grady counties)",
+            "Twin sons: Foy John and Roy James Testerman, born 3 June 1911 in Marietta, OK",
+            "Lost daughter Ada M (1898) and son Albert T (1903-1908) in childhood",
+            "Resided in Wyandotte, Oklahoma at some point",
+            "Buried in Amber, Grady County, Oklahoma"
+          ],
+          "sources": [
+            "1870 United States Federal Census",
+            "1880 United States Federal Census",
+            "1900 United States Federal Census",
+            "1910 United States Federal Census",
+            "1920 United States Federal Census",
+            "1930 United States Federal Census",
+            "U.S., Social Security Applications and Claims Index, 1936-2007",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        },
+        {
+          "generation": 3,
+          "name": "Ambrose Marion Testerman",
+          "personId": "292540870605",
+          "relationship": "Great-great-grandfather",
+          "birth": {
+            "date": "12 Sep 1845",
+            "location": "Marion, Newton, Missouri, USA"
+          },
+          "death": {
+            "date": "11 Oct 1902",
+            "location": "Avoca, Jones, Texas, United States"
+          },
+          "notableDetails": [
+            "Union soldier: 6th Kansas Cavalry Regiment, Company G (enlisted April 5, 1862, age 16)",
+            "Battles: First Newtonia (MO), Old Fort Wayne (AR), Prairie Grove (AR), Honey Springs (OK), Poison Spring (AR), Massard Prairie (AR)",
+            "Mustered out May 19, 1865 at DeValls Bluff, Arkansas",
+            "Father Harvey Samuel died when Ambrose was 8 years old",
+            "Baptist minister in later years (Erath County and Jones County, TX)",
+            "First wife Louisa Tipton (1835-1876); second wife Malinda Parker (1855-1891)",
+            "Lost two children (Ida Lonalee and Albert) in 1900",
+            "Buried at Swans Chapel Cemetery, Anson, Jones County, TX"
+          ],
+          "sources": [
+            "Kansas Civil War Soldiers",
+            "U.S., Civil War Soldier Records and Profiles, 1861-1865",
+            "1890 Veterans Schedules",
+            "U.S., Civil War Pension Index: General Index to Pension Files, 1861-1934"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "Harvey Samuel Testerman",
+          "personId": "292540965380",
+          "relationship": "Great-great-great-grandfather",
+          "birth": {
+            "date": "1818",
+            "location": "Ashe County, North Carolina, USA"
+          },
+          "death": {
+            "date": "1853",
+            "location": "Newton County, Missouri, USA"
+          },
+          "notableDetails": [
+            "Migrated from Ashe County NC to Newton County MO (near Neosho, founded 1829)",
+            "Married Nancy Faye Eads (1822-1888) on 20 Nov 1841 in Osage, Missouri",
+            "Mother Agnes Stanifer (1795-1843) died 2 years after Harvey's marriage",
+            "Father Thomas Testerman Jr died in 1840 — Harvey orphaned at ~22",
+            "Died young at approximately age 35 in Newton County MO, leaving 8 children",
+            "Children: James Monoa (1842), Lewis Ambers (1844), Ambrose Marion (1845), Jacob Monroe (1847), Emily Jane (1849), William Alison (1851), Sarah Fay E (1853), Lucinda Catherine (1860)",
+            "Siblings: Monoah/Noah (1819), George Thomas Hamilton (1822-1844), Alfred Gaither (1823), Evelyn (1825), Shadrack Staniford (1828), Martha Jane (1828)"
+          ],
+          "sources": [
+            "1850 United States Federal Census",
+            "Missouri, U.S., Compiled Marriages, 1754-1850"
+          ]
+        },
+        {
+          "generation": 5,
+          "name": "Thomas Testerman Jr",
+          "personId": "292540967471",
+          "relationship": "Great-great-great-great-grandfather",
+          "birth": {
+            "date": "1795",
+            "location": "Grayson County, Virginia, USA"
+          },
+          "death": {
+            "date": "1840",
+            "location": "Ashe County, North Carolina, USA"
+          },
+          "notableDetails": [
+            "Born in Grayson County VA, lived in Ashe County NC (Big Helton Creek area)",
+            "Married Agnes Stanifer (1795-1843) in 1818 in Ashe County, NC",
+            "Mother Mary Jane Anderson (1770-1803) died when Thomas was ~8",
+            "Father Johann Thomas Stephen died 1820 — Thomas was ~25",
+            "Son Abraham W Testerman (1811-1862) born when Thomas was only 16 — before marriage to Agnes",
+            "Had at least 9 children with Agnes: Harvey Samuel, Monoah/Noah, George Thomas, Alfred Gaither, Evelyn, Shadrack, Martha Jane, and others",
+            "Died 1840 in Ashe County NC at age ~45"
+          ],
+          "sources": [
+            "1800 United States Federal Census",
+            "1810 United States Federal Census",
+            "North Carolina, U.S., Compiled Census and Census Substitutes Index, 1790-1890",
+            "U.S. and International Marriage Records, 1560-1900",
+            "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "Johann Thomas Stephen Testerman Sr",
+          "personId": "292540967677",
+          "relationship": "Great-great-great-great-great-grandfather",
+          "birth": {
+            "date": "28 Aug 1753",
+            "location": "Wittenberg, Saxony-Anhalt, Germany"
+          },
+          "death": {
+            "date": "1820",
+            "location": "Big Helton Creek, Ashe, North Carolina, United States"
+          },
+          "notableDetails": [
+            "Born in Wittenberg, Saxony-Anhalt, Germany — suspected Hessian soldier who switched sides or deserted",
+            "Parents: Johann Martin Testermann (1721-1817) and Maria Juliana Tackmann (1723-1803) — tree extends further into Germany",
+            "Revolutionary War: Served in Grayson's Additional Continental Regiment, Battle of Monmouth Court House (Jun 1778)",
+            "Montgomery County VA militia: Capt. Osborn's Company musters (Feb 1783, Apr 1783, Apr 1785)",
+            "Delinquent from private muster Feb 3, 1783 — suggests incomplete compliance with militia duty",
+            "Married Mary Jane Anderson abt 1777 in Grayson County, Virginia",
+            "Wife Mary Jane Anderson (1770-1803) died when Johann was ~50",
+            "Had at least 14 children including Thomas Jr, William Penn, Jesse A, Jacob, John, Elisha, Elizabeth, James Stephen, Susannah, Peter, Nancy (x2), Mary (x2)",
+            "Resided in Ashe County, NC from at least 1800 until death in 1820",
+            "Buried in Ashe County, North Carolina"
+          ],
+          "sources": [
+            "1800 United States Federal Census",
+            "1810 United States Federal Census",
+            "1820 United States Federal Census",
+            "North Carolina, U.S., Compiled Census and Census Substitutes Index, 1790-1890",
+            "North Carolina, U.S., Land Grant Files, 1693-1960",
+            "U.S. and International Marriage Records, 1560-1900",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+          ]
+        }
+      ]
+    },
+    "line2_allen_langston": {
+      "name": "ALLEN/LANGSTON (Paternal Grandmother)",
+      "allen_side": [
+        {
+          "generation": 1,
+          "name": "Odela Mae Allen",
+          "personId": "292540785962",
+          "relationship": "Paternal Grandmother",
+          "birth": {
+            "date": "30 Jul 1913",
+            "location": "Marietta, Love, Oklahoma"
+          },
+          "death": {
+            "date": "11 Aug 2003",
+            "location": "Owasso, Tulsa, Oklahoma"
+          },
+          "notableDetails": [
+            "10 siblings including half-siblings",
+            "Married Foy John Testerman 13 Jan 1934"
+          ],
+          "sources": []
+        },
+        {
+          "generation": 2,
+          "name": "Thomas Allen",
+          "personId": "292540787972",
+          "relationship": "Grandfather",
+          "birth": {
+            "date": "15 Sep 1850",
+            "location": "Clay County, Missouri"
+          },
+          "death": {
+            "date": "12 Mar 1924",
+            "location": "Thackerville, Love, Oklahoma"
+          },
+          "notableDetails": [
+            "Civil War veteran - Private, Indiana",
+            "Two wives: Josephine Mary Adams Allen (1863-1896) and Louisa Victoria Langston (1875-1944)"
+          ],
+          "sources": [
+            "Civil War records"
+          ]
+        },
+        {
+          "generation": 3,
+          "name": "Egbert Jesse Allen",
+          "personId": "292540870742",
+          "relationship": "Great-grandfather",
+          "birth": {
+            "date": "1825",
+            "location": "Orange, Indiana"
+          },
+          "death": {
+            "date": "1880",
+            "location": "Missouri"
+          },
+          "notableDetails": [
+            "Confederate soldier records",
+            "Military entry 1861 North Carolina"
+          ],
+          "sources": [
+            "Confederate military records"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "William Jesse Allen",
+          "personId": "292540965934",
+          "relationship": "Great-great-grandfather",
+          "birth": {
+            "date": "25 Aug 1801",
+            "location": "Tennessee"
+          },
+          "death": {
+            "date": "31 Aug 1875",
+            "location": "Reynolds County, Missouri"
+          },
+          "notableDetails": [
+            "Married Matildy Matilda Fort 1821 Orange County, Indiana"
+          ],
+          "sources": []
+        },
+        {
+          "generation": 5,
+          "name": "Lewis Washington Allen Sr",
+          "personId": "292541866911",
+          "relationship": "Great-great-great-grandfather",
+          "birth": {
+            "date": "1772",
+            "location": "North Carolina"
+          },
+          "death": {
+            "date": "1860",
+            "location": "French Lick, Orange, Indiana"
+          },
+          "notableDetails": [
+            "War of 1812 service records",
+            "Migration: North Carolina → Tennessee → Knox, Indiana → Orange County, Indiana"
+          ],
+          "sources": [
+            "War of 1812 service records",
+            "Census records 1790-1850"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "William Carr Allen Sr",
+          "personId": "292541867342",
+          "relationship": "Great-great-great-great-grandfather",
+          "birth": {
+            "date": "7 May 1724",
+            "location": "St Peters, New Kent, Virginia"
+          },
+          "death": {
+            "date": "8 Apr 1789",
+            "location": "St James Parrish, Mecklenburg, Virginia"
+          },
+          "notableDetails": [
+            "Revolutionary War service"
+          ],
+          "sources": [
+            "Revolutionary War pension records",
+            "Revolutionary War bounty-land records",
+            "Revolutionary War Rolls"
+          ]
+        },
+        {
+          "generation": 7,
+          "name": "Lieut. Robert Samuel David Allen Jr",
+          "personId": "292542341501",
+          "relationship": "Great-great-great-great-great-grandfather",
+          "birth": {
+            "date": "7 May 1704",
+            "location": "St Peters, New Kent, Virginia"
+          },
+          "death": {
+            "date": "10 Mar 1784",
+            "location": "Caswell County, North Carolina"
+          },
+          "notableDetails": [
+            "Military rank: Lieutenant",
+            "Military entry 1777"
+          ],
+          "sources": [
+            "Connecticut Revolutionary War Military Lists"
+          ]
+        },
+        {
+          "generation": 8,
+          "name": "Robert Allen",
+          "personId": null,
+          "relationship": "Great-great-great-great-great-great-grandfather",
+          "birth": {
+            "date": "1675",
+            "location": "Virginia"
+          },
+          "death": {
+            "date": "1755",
+            "location": "Virginia"
+          },
+          "notableDetails": [],
+          "sources": []
+        },
+        {
+          "generation": 8,
+          "name": "Sarah Elizabeth Walker",
+          "personId": null,
+          "relationship": "Great-great-great-great-great-great-grandmother (mother of Robert Allen)",
+          "birth": {
+            "date": "1679",
+            "location": "Virginia"
+          },
+          "death": {
+            "date": "1758",
+            "location": "Virginia"
+          },
+          "notableDetails": [],
+          "sources": []
+        }
+      ],
+      "langston_side": [
+        {
+          "generation": 2,
+          "name": "Louisa Victoria Langston",
+          "personId": "292540788026",
+          "relationship": "Grandmother (Odela Mae Allen's mother)",
+          "birth": {
+            "date": "10 Mar 1875",
+            "location": "Pine Bluff, Jefferson, Arkansas"
+          },
+          "death": {
+            "date": "30 Dec 1944",
+            "location": "Amber, Oklahoma"
+          },
+          "notableDetails": [
+            "Second wife of Thomas Allen",
+            "Large family from Arkansas"
+          ],
+          "sources": []
+        },
+        {
+          "generation": 3,
+          "name": "William David Langston",
+          "personId": "292540870873",
+          "relationship": "Great-grandfather",
+          "birth": {
+            "date": "21 Sep 1853",
+            "location": "Cleveland County, Arkansas"
+          },
+          "death": {
+            "date": "22 Jun 1942",
+            "location": "Chickasha, Grady, Oklahoma"
+          },
+          "notableDetails": [
+            "Lived to age 88"
+          ],
+          "sources": [
+            "Veterans Administration records"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "John M Langston",
+          "personId": "292540966214",
+          "relationship": "Great-great-grandfather",
+          "birth": {
+            "date": "12 February 1826",
+            "location": "Tuscaloosa, Tuscaloosa County, Alabama, USA"
+          },
+          "death": {
+            "date": "6 July 1910",
+            "location": "Thackerville, Love County, Oklahoma, USA"
+          },
+          "notableDetails": [
+            "Born in Tuscaloosa, Alabama; died at age 84 in Thackerville, Oklahoma",
+            "Married Susan Carlon Adams (1834-1920)",
+            "Parents: James (Jesse) Copeland Langston (1803-1850) and Delila Webb Langston (1807-1850) — both parents died 1850",
+            "Brothers: James Copeland Langston (1831-1914), Madison Lafayette Langston (1845-1899)",
+            "10+ children including William David (1853-1942), Wiley S, Henry M, Mary E, John U, James E, Delila B, Leander, Maude Ann, Rosa Ella",
+            "Civil War service — residence listed as 'Relation to Head: Soldier' in Pennsylvania",
+            "1850 Census: Western Division, Chickasaw, Mississippi",
+            "1860 Census: Winnfield, Winnebago, Louisiana",
+            "1870 Census: Darysaw, Grant County, Arkansas",
+            "1875: Monticello, Johnson, Kansas",
+            "1880 Census: Washington, Grant County, Arkansas",
+            "1900 Census: Township 9, Chickasaw Nation, Indian Territory",
+            "1910 Census: Washington, Love County, Oklahoma"
+          ],
+          "sources": [
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "1870 United States Federal Census",
+            "1880 United States Federal Census",
+            "1900 United States Federal Census",
+            "1910 United States Federal Census",
+            "Geneanet Community Trees Index",
+            "Kansas, U.S., State Census Collection, 1855-1925",
+            "U.S., City Directories, 1822-1995",
+            "U.S., Civil War Pension Index: General Index to Pension Files, 1861-1934",
+            "U.S., Southern Claims Commission, Disallowed and Barred Claims, 1871-1880"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "Susan Carlon Adams",
+          "personId": null,
+          "relationship": "Great-great-grandmother (wife of John M Langston)",
+          "birth": {
+            "date": "1834",
+            "location": null
+          },
+          "death": {
+            "date": "1920",
+            "location": null
+          },
+          "notableDetails": [],
+          "sources": []
+        },
+        {
+          "generation": 5,
+          "name": "James (Jesse) Copeland Langston",
+          "personId": "292540994141",
+          "relationship": "3rd Great-grandfather",
+          "birth": {
+            "date": "1803",
+            "location": "Tuscaloosa, Tuscaloosa County, Alabama, USA"
+          },
+          "death": {
+            "date": "1850",
+            "location": "Yalobusha County, Mississippi, USA"
+          },
+          "notableDetails": [
+            "Mexican War service — compiled military service records",
+            "Married Delila Webb Langston (1807-1850) on 9 Mar 1826 in Tuscaloosa County, Alabama",
+            "Both husband and wife died in 1850 in Mississippi, orphaning their sons",
+            "Parents: Asa Langston (1774-1845) and Tabitha Davis Langston (1778-1830)",
+            "Brothers: Alexander (1804-1855), Reuben James (1815-1879), Asa Jr (1819-1899)",
+            "Sister: Mary Ann Williams (1810-1895)",
+            "Sons: John M (1826-1910), James Copeland (1831-1914), Madison Lafayette (1845-1899)"
+          ],
+          "sources": [
+            "Alabama, U.S., Surname Files Expanded, 1702-1981",
+            "U.S., Compiled Military Service Records for American Volunteer Soldiers, Mexican War, 1845-1848"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "Asa Langston",
+          "personId": "292541866027",
+          "relationship": "4th Great-grandfather",
+          "birth": {
+            "date": "1774",
+            "location": "Chatham County, North Carolina, USA"
+          },
+          "death": {
+            "date": "1845",
+            "location": "Choctaw County, Mississippi, USA"
+          },
+          "notableDetails": [
+            "Born in North Carolina; died in Mississippi — migration NC → SC → GA → AL → MS",
+            "Married Tabitha Davis Langston (1778-1830) in 1796 in Alabama",
+            "Remarried 10 Nov 1841 in Franklin, Georgia",
+            "12 children including John, Jean Jane, James, Levi, Solomon, William A, Jesse, Joannah, Asa (1774-1845), William D, Tabitha",
+            "1800 Census: Union District, South Carolina",
+            "1810: tax list, Franklin County, Georgia",
+            "1830 Census: Tuscaloosa, Alabama",
+            "1841: Chickasaw, Mississippi",
+            "Parents: Capt James Bennett Langston (1731-1818) and Joannah Jane Davis (1729-1824)"
+          ],
+          "sources": [
+            "1800 United States Federal Census",
+            "1830 United States Federal Census",
+            "Alabama, U.S., Homestead and Cash Entry Patents, Pre-1908",
+            "Alabama, U.S., Surname Files Expanded, 1702-1981",
+            "Ancestry Family Trees",
+            "Geneanet Community Trees Index",
+            "Georgia Marriages, 1699-1944",
+            "Georgia, U.S., Compiled Census and Census Substitutes Index, 1790-1890",
+            "Georgia, U.S., Property Tax Digests, 1793-1892",
+            "Mississippi, U.S., Compiled Census and Census Substitutes Index, 1805-1890",
+            "Mississippi, U.S., State and Territorial Census Collection, 1792-1866",
+            "U.S., General Land Office Records, 1776-2015"
+          ]
+        },
+        {
+          "generation": 7,
+          "name": "Capt James Bennett Langston",
+          "personId": "292541867499",
+          "relationship": "5th Great-grandfather",
+          "birth": {
+            "date": "1731",
+            "location": "Isle of Wight County, Virginia, USA"
+          },
+          "death": {
+            "date": "27 November 1818",
+            "location": "Pendleton District, South Carolina, USA"
+          },
+          "notableDetails": [
+            "Captain — Colonial Soldiers of the South (1732-1774) and South Carolina Patriots in the American Revolution",
+            "Born in Isle of Wight County, Virginia; died in Pendleton District, South Carolina",
+            "Married Joannah Jane Davis (1729-1824) c. 1750 in North Carolina",
+            "12 children born across North Carolina and South Carolina",
+            "1780 Residence: Granville County, North Carolina",
+            "1790 Census: Union, South Carolina",
+            "1810 Census: Pendleton, South Carolina",
+            "Baptized 6 Apr 1788 at Hanborough, Oxfordshire, England (possibly a different record)",
+            "Parents: John Jesse Langston (1710-1790) and Mary Agnes Mangrum (1712-1790)",
+            "Described in tree as '(John 1710's son)'"
+          ],
+          "sources": [
+            "1790 United States Federal Census",
+            "1810 United States Federal Census",
+            "Ancestry Family Trees",
+            "Colonial Soldiers of the South, 1732-1774",
+            "Geneanet Community Trees Index",
+            "Oxfordshire, England, Church of England Baptism, Marriages, and Burials, 1538-1812",
+            "Roster of South Carolina Patriots in the American Revolution",
+            "South Carolinians in the Revolution",
+            "U.S., Census Reconstructed Records, 1660-1820"
+          ]
+        },
+        {
+          "generation": 8,
+          "name": "John Jesse Langston",
+          "personId": "292581326700",
+          "relationship": "6th Great-grandfather",
+          "birth": {
+            "date": "2 March 1710",
+            "location": "Isle of Wight County, Virginia, USA"
+          },
+          "death": {
+            "date": "17 November 1790",
+            "location": "Greenville, Greenville County, South Carolina, USA"
+          },
+          "notableDetails": [
+            "Born Isle of Wight County, Virginia; died Greenville, South Carolina",
+            "Married Mary Agnes Mangrum (1712-1790) in North Carolina",
+            "Mary Agnes died 11 Nov 1790 — just 6 days before John Jesse died 17 Nov 1790",
+            "Sons: Capt James Bennett (1731-1818), Solomon (1732-1825), Joseph (-1829)",
+            "SAR membership applications on file — American Revolution service documented",
+            "War of 1812 service records (likely descendants' applications referencing him)",
+            "1755 Residence: Granville County, North Carolina",
+            "1783 Residence: Willis Parkers District, Nansemond, Virginia",
+            "1790 Census: Greenville, South Carolina",
+            "Burial: Hillsboro, Lawrence County, Alabama",
+            "Father: Colonel John Langston (1666-1747); Potential mother: Mary Ann Catherine Vann/Langston Cherokee"
+          ],
+          "sources": [
+            "1790 United States Federal Census",
+            "Alabama, U.S., Surname Files Expanded, 1702-1981",
+            "Geneanet Community Trees Index",
+            "North America, Family Histories, 1500-2000",
+            "North Carolina, U.S., Compiled Census and Census Substitutes Index, 1790-1890",
+            "North Carolina, U.S., Land Grant Files, 1693-1960",
+            "Roster of South Carolina Patriots in the American Revolution",
+            "U.S. and International Marriage Records, 1560-1900",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "U.S., Sons of the American Revolution Membership Applications, 1889-1970",
+            "U.S., War of 1812 Service Records, 1812-1815",
+            "Virginia, U.S., Compiled Census and Census Substitutes Index, 1800-1890"
+          ]
+        },
+        {
+          "generation": 9,
+          "name": "Colonel John LANGSTON",
+          "personId": "292592197075",
+          "relationship": "7th Great-grandfather",
+          "birth": {
+            "date": "15 April 1666",
+            "location": "Nansemond, Nansemond County, Virginia (British Colonial America)"
+          },
+          "death": {
+            "date": "11 November 1747",
+            "location": "New Kent, New Kent County, Virginia, USA"
+          },
+          "notableDetails": [
+            "Colonial military officer — Colonel",
+            "Born in Nansemond, Virginia Colony; died in New Kent, Virginia",
+            "One known son: John Jesse Langston (1710-1790)",
+            "Father: John Jesse Langston I (1620-1694); Potential mother: Katharine Mountford",
+            "Lived 81 years spanning the late colonial period"
+          ],
+          "sources": []
+        },
+        {
+          "generation": 10,
+          "name": "John Jesse Langston I",
+          "personId": "292592537807",
+          "relationship": "8th Great-grandfather — IMMIGRANT",
+          "birth": {
+            "date": "1620",
+            "location": "Brereton Cum Smethwick, Cheshire, England"
+          },
+          "death": {
+            "date": "25 April 1694",
+            "location": "New Kent, New Kent County, Virginia"
+          },
+          "notableDetails": [
+            "IMMIGRANT — born in Brereton Cum Smethwick, Cheshire, England; died in colonial Virginia",
+            "Parents: Henry Langston (1603-1680, Worcester, England) and Lady Elizabeth Worrall (1602-1678, Elmeley Castle, Worcestershire, England)",
+            "One known son: Colonel John Langston (1666-1747)",
+            "Burial: 19 Apr 1694, Rochdale, Lancashire, England (may indicate body returned or cenotaph)",
+            "Lived to approximately age 74",
+            "Early colonial settler in Virginia — among the first generation of English colonists in the Chesapeake region"
+          ],
+          "sources": [
+            "Geneanet Community Trees Index"
+          ]
+        }
+      ],
+      "englishAncestors_langston": [
+        {
+          "name": "Henry Langston",
+          "personId": null,
+          "relationship": "9th Great-grandfather (father of immigrant John Jesse Langston I)",
+          "birth": {
+            "date": "18 June 1603",
+            "location": "Derby, Oxfordshire, England"
+          },
+          "death": {
+            "date": "1680",
+            "location": "Worcester, Worcestershire, England"
+          },
+          "notableDetails": []
+        },
+        {
+          "name": "Lady Elizabeth Worrall",
+          "personId": null,
+          "relationship": "9th Great-grandmother (mother of immigrant John Jesse Langston I)",
+          "birth": {
+            "date": "1602",
+            "location": "Elmeley Castle, Worcestershire, England"
+          },
+          "death": {
+            "date": "February 1678",
+            "location": "Elmeley Castle, Worcestershire, England"
+          },
+          "notableDetails": [
+            "Title: 'Lady' — suggests gentry or noble status"
+          ]
+        }
+      ]
+    },
+    "line3_gilbert": {
+      "name": "GILBERT (Maternal Grandfather)",
+      "people": [
+        {
+          "generation": 1,
+          "name": "Clarence Lawrence Gilbert",
+          "personId": "292540790069",
+          "relationship": "Maternal Grandfather",
+          "birth": {
+            "date": "29 Dec 1903",
+            "location": "Nocona, Montague, Texas"
+          },
+          "death": {
+            "date": "7 Jan 1986",
+            "location": "Claremore, Rogers, Oklahoma"
+          },
+          "notableDetails": [
+            "WWII draft card on file",
+            "Lost mother at age 6",
+            "Lost father at age 18",
+            "7 children",
+            "Married Ada Alice Poynor 1922 (died 1943)",
+            "Second wife: Maude Ellen Odle Royal Gilbert"
+          ],
+          "sources": [
+            "WWII draft card"
+          ]
+        },
+        {
+          "generation": 2,
+          "name": "Lewis Calvin Gilbert",
+          "personId": "292540871934",
+          "relationship": "Grandfather",
+          "birth": {
+            "date": "16 Oct 1857",
+            "location": "Limestone County, Alabama"
+          },
+          "death": {
+            "date": "3 May 1922",
+            "location": "Sulphur, Murray, Oklahoma"
+          },
+          "notableDetails": [
+            "Migration: Alabama → Texas → Oklahoma"
+          ],
+          "sources": [
+            "1860 Slave Schedules",
+            "WWI draft"
+          ]
+        },
+        {
+          "generation": 3,
+          "name": "Thomas Henry \"Harry\" Gilbert",
+          "personId": "292540977143",
+          "relationship": "Great-grandfather",
+          "birth": {
+            "date": "24 Mar 1823",
+            "location": "Newberry, South Carolina"
+          },
+          "death": {
+            "date": "18 Apr 1893",
+            "location": "Kaufman, Texas"
+          },
+          "notableDetails": [
+            "Confirmed slaveholder - 1850 and 1860 Slave Schedules",
+            "Brother Hugh killed at Battle of Atlanta 1864",
+            "Brother David - Private 50th Alabama Infantry CSA",
+            "Migration: South Carolina → Giles County Tennessee → Limestone County Alabama → Kaufman Texas",
+            "1867 Alabama Voter Registration on file"
+          ],
+          "sources": [
+            "1850 Slave Schedules",
+            "1860 Slave Schedules",
+            "1867 Alabama Voter Registration"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "Cary Gilbert Sr",
+          "personId": "292540978504",
+          "relationship": "Great-great-grandfather",
+          "birth": {
+            "date": "10 Aug 1793",
+            "location": "Newberry, South Carolina"
+          },
+          "death": {
+            "date": "23 May 1865",
+            "location": "Giles County, Tennessee"
+          },
+          "notableDetails": [
+            "Sons of American Revolution membership applications on file",
+            "Confirmed slaveholder - 1850 and 1860 Slave Schedules",
+            "Died weeks after Civil War ended",
+            "Migration: Newberry South Carolina → Giles County Tennessee"
+          ],
+          "sources": [
+            "Sons of American Revolution membership applications",
+            "1850 Slave Schedules",
+            "1860 Slave Schedules",
+            "Probate records"
+          ]
+        },
+        {
+          "generation": 5,
+          "name": "Thomas Gilbert",
+          "personId": null,
+          "relationship": "Great-great-great-grandfather",
+          "birth": {
+            "date": "1773",
+            "location": null
+          },
+          "death": {
+            "date": "1835",
+            "location": null
+          },
+          "notableDetails": [],
+          "sources": []
+        },
+        {
+          "generation": 5,
+          "name": "Rebecca A Gauntt Coate",
+          "personId": null,
+          "relationship": "Great-great-great-grandmother (mother of Thomas Gilbert)",
+          "birth": {
+            "date": "1776",
+            "location": null
+          },
+          "death": {
+            "date": "1816",
+            "location": null
+          },
+          "notableDetails": [],
+          "sources": []
+        }
+      ]
+    },
+    "line4_poynor_fiscus": {
+      "name": "POYNOR/FISCUS (Maternal Grandmother)",
+      "poynor_side": [
+        {
+          "generation": 1,
+          "name": "Ada Alice Poynor",
+          "personId": "292540871717",
+          "relationship": "Maternal Grandmother",
+          "birth": {
+            "date": "15 Jan 1906",
+            "location": "Coffeyville, Montgomery, Kansas"
+          },
+          "death": {
+            "date": "16 Jul 1943",
+            "location": "Claremore, Rogers, Oklahoma"
+          },
+          "notableDetails": [
+            "Died at age 37",
+            "Died 3 days after last child born",
+            "Married Clarence Gilbert 1922 at age 16"
+          ],
+          "sources": []
+        },
+        {
+          "generation": 2,
+          "name": "Adolphus Eugene \"Dolph\" Poynor",
+          "personId": "292540977187",
+          "relationship": "Grandfather",
+          "birth": {
+            "date": "7 Mar 1877",
+            "location": "Poynor, Ripley, Missouri"
+          },
+          "death": {
+            "date": "12 Dec 1958",
+            "location": "Collinsville, Rogers, Oklahoma"
+          },
+          "notableDetails": [
+            "Town of Poynor, Missouri named for family",
+            "Two wives: Laura Baxter and Matilda \"Tildia\" Fiscus",
+            "Brother named Ulysses Grant Poynor"
+          ],
+          "sources": [
+            "WWI draft",
+            "WWII draft"
+          ]
+        },
+        {
+          "generation": 3,
+          "name": "Rev. David Leroy Poynor Sr",
+          "personId": "292540977239",
+          "relationship": "Great-grandfather",
+          "birth": {
+            "date": "3 Jul 1820",
+            "location": "Caswell County, North Carolina"
+          },
+          "death": {
+            "date": "12 Nov 1903",
+            "location": "Broken Arrow, Wagoner, Oklahoma"
+          },
+          "notableDetails": [
+            "Minister and farmer",
+            "3+ wives",
+            "Son Ulysses Grant Poynor born July 1865 (Union sympathies)",
+            "Migration: North Carolina → Tennessee → Illinois → Missouri → Oklahoma"
+          ],
+          "sources": [
+            "General Land Office Records"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "Jesse Poyner",
+          "personId": null,
+          "relationship": "Great-great-grandfather",
+          "birth": {
+            "date": "1792",
+            "location": "North Carolina"
+          },
+          "death": {
+            "date": "1835",
+            "location": "North Carolina"
+          },
+          "notableDetails": [],
+          "sources": []
+        },
+        {
+          "generation": 4,
+          "name": "Nancy Mitchel Paschall Poynor",
+          "personId": null,
+          "relationship": "Great-great-grandmother (mother of Jesse Poyner)",
+          "birth": {
+            "date": "1796",
+            "location": null
+          },
+          "death": {
+            "date": "1860",
+            "location": null
+          },
+          "notableDetails": [],
+          "sources": []
+        }
+      ],
+      "fiscus_side": [
+        {
+          "generation": 2,
+          "name": "Matilda \"Tildia\" Fiscus",
+          "personId": "292540977216",
+          "relationship": "Grandmother (Ada Alice Poynor's mother)",
+          "birth": {
+            "date": "1880",
+            "location": null
+          },
+          "death": {
+            "date": "1960",
+            "location": null
+          },
+          "notableDetails": [
+            "Second wife of Adolphus Eugene Poynor"
+          ],
+          "sources": []
+        }
+      ]
+    }
+  },
+  "line5_doty": {
+      "name": "DOTY (Paternal Great-Grandmother — Leona Melvina Doty, wife of James Ambrose Testerman)",
+      "people": [
+        {
+          "generation": 2,
+          "name": "Leona Melvina Doty",
+          "personId": "292540787907",
+          "relationship": "Great-grandmother (paternal grandfather Foy John Testerman's mother)",
+          "birth": {
+            "date": "25 December 1872",
+            "location": "Gordon, Palo Pinto, Texas"
+          },
+          "death": {
+            "date": "9 February 1957",
+            "location": "Bridge Creek, Grady Co., Oklahoma"
+          },
+          "notableDetails": [
+            "Mother died when Leona was 6 years old (1879)",
+            "Married James Ambrose Testerman 19 Aug 1888 at age 15",
+            "Foy John and Roy James were twins (born 3 June 1911)",
+            "Lost 2 children in infancy: Ada M (1898) and Albert T (1903-1908)",
+            "9 children total",
+            "Widowed 1937, lived as widow until 1957",
+            "Buried in Amber, Grady County, Oklahoma"
+          ],
+          "sources": [
+            "1880 United States Federal Census",
+            "1910 United States Federal Census",
+            "1920 United States Federal Census",
+            "1930 United States Federal Census",
+            "1940 United States Federal Census",
+            "1950 United States Federal Census",
+            "U.S., Social Security Applications and Claims Index, 1936-2007"
+          ]
+        },
+        {
+          "generation": 3,
+          "name": "Tisdale Gilbert Doty",
+          "personId": "292540870645",
+          "relationship": "Great-great-grandfather",
+          "birth": {
+            "date": "1 May 1830",
+            "location": "Lafayette, Onondaga, New York"
+          },
+          "death": {
+            "date": "16 September 1908",
+            "location": "Gordon, Palo Pinto, Texas"
+          },
+          "notableDetails": [
+            "Civil War veteran (Union, New York) — enlisted 7 Jan 1862, discharged 21 Jul 1865",
+            "Migrated from New York to Texas circa 1867",
+            "Two wives: Emaline Reasoner (1835-1879) and Irena Gibson (1851-1879)",
+            "Both wives died on same date: 11 February 1879 (possible data error or catastrophic event)",
+            "Listed in 'The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620'",
+            "1890 Veterans Schedules confirms Civil War service",
+            "Resided in Syracuse, New York before moving to Texas"
+          ],
+          "sources": [
+            "1850 United States Federal Census",
+            "1880 United States Federal Census",
+            "1890 Veterans Schedules",
+            "1900 United States Federal Census",
+            "New York, U.S., Civil War Muster Roll Abstracts, 1861-1900",
+            "New York, U.S., Registers of Officers and Enlisted Men Mustered into Federal Service, 1861-1865",
+            "Texas, U.S., Death Certificates, 1903-1982",
+            "The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620",
+            "U.S., Civil War Pension Index",
+            "U.S., Headstone Applications for Military Veterans, 1861-1985"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "Rensselaer Doty",
+          "personId": "292540965622",
+          "relationship": "Great-great-great-grandfather",
+          "birth": {
+            "date": "5 June 1805",
+            "location": "Rensselaer County, New York"
+          },
+          "death": {
+            "date": "11 November 1872",
+            "location": "Pompey, Onondaga, New York"
+          },
+          "notableDetails": [
+            "Married Lydia Ann Baker 14 Sep 1823 in Hoosick, New York",
+            "11 children, all born in Lafayette, Onondaga, New York",
+            "Lived in Lafayette, Onondaga County most of his life",
+            "Listed in Mayflower descendant book"
+          ],
+          "sources": [
+            "10,000 Vital Records of Eastern New York, 1777-1834",
+            "1840 United States Federal Census",
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "1870 United States Federal Census",
+            "The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620"
+          ]
+        },
+        {
+          "generation": 5,
+          "name": "Joseph W. Doty",
+          "personId": "292541014041",
+          "relationship": "Great-great-great-great-grandfather",
+          "birth": {
+            "date": "1775",
+            "location": "Bristol County, Massachusetts"
+          },
+          "death": {
+            "date": "22 February 1850",
+            "location": "Rensselaer, Rensselaer, New York"
+          },
+          "notableDetails": [
+            "Orphaned by age 15 — father died 1786, mother died 1790",
+            "Married Content Read 17 Jan 1793 in Freetown, Massachusetts",
+            "Migrated from Massachusetts to Rensselaer County, New York",
+            "Listed in Mayflower descendant book"
+          ],
+          "sources": [
+            "10,000 Vital Records of Eastern New York, 1777-1834",
+            "Massachusetts, U.S., Town and Vital Records, 1620-1988",
+            "The Doty-Doten family in America: descendants of Edward Doty, an emigrant by the Mayflower, 1620"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "John Doty Doten",
+          "personId": "292541122589",
+          "relationship": "Great-great-great-great-great-grandfather",
+          "birth": {
+            "date": "9 August 1750",
+            "location": "Plymouth, Massachusetts"
+          },
+          "death": {
+            "date": "1786",
+            "location": "Massachusetts"
+          },
+          "notableDetails": [
+            "Revolutionary War soldier — sourced from 'Massachusetts, U.S., Soldiers and Sailors in the Revolutionary War'",
+            "Married Zebia Zobiah Ward 7 May 1772 in Bridgewater, Plymouth, Massachusetts",
+            "Died young at age 36",
+            "Listed in Mayflower Births and Deaths and Mayflower Deeds and Probates",
+            "Siblings born in Nova Scotia — family had colonial connections to Canada"
+          ],
+          "sources": [
+            "1790 United States Federal Census",
+            "1800 United States Federal Census",
+            "Massachusetts, U.S., Soldiers and Sailors in the Revolutionary War",
+            "Massachusetts, U.S., Town and Vital Records, 1620-1988",
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "Mayflower Deeds and Probates, 1600-1850"
+          ]
+        },
+        {
+          "generation": 7,
+          "name": "Edward Doty",
+          "personId": "292541122606",
+          "relationship": "6th great-grandfather",
+          "birth": {
+            "date": "7 October 1716",
+            "location": "Plymouth, Plymouth, Massachusetts"
+          },
+          "death": {
+            "date": "1 July 1776",
+            "location": "Plymouth, Plymouth, Massachusetts"
+          },
+          "notableDetails": [
+            "Died 1 July 1776 — the eve of American Independence",
+            "Married Phebe Finney (multiple marriage records: 1735, 1738, 1742)",
+            "Children born in Nova Scotia, Canada (1761-1767) — family migrated there and back",
+            "24 December 1753: mother Hannah Harlow and two brothers (Samuel, Elisha Jr) all died same day — possible epidemic",
+            "14+ children",
+            "Listed in Mayflower Births and Deaths"
+          ],
+          "sources": [
+            "Massachusetts, U.S., Town and Vital Records, 1620-1988",
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "North America, Family Histories, 1500-2000"
+          ]
+        },
+        {
+          "generation": 8,
+          "name": "Elisha Doty",
+          "personId": "292541481422",
+          "relationship": "7th great-grandfather",
+          "birth": {
+            "date": "13 July 1686",
+            "location": "Plymouth, Plymouth, Massachusetts"
+          },
+          "death": {
+            "date": "17 July 1754",
+            "location": "Plymouth, Plymouth County, Massachusetts"
+          },
+          "notableDetails": [
+            "Mother Elizabeth Cooke died 21 Nov 1692 (during Salem Witch Trial period)",
+            "Cooke family is also a Mayflower family (Francis Cooke was a passenger)",
+            "Married Hannah Harlow (multiple marriage records: 1693, 1709)",
+            "Lost wife and two sons on same day: 24 December 1753",
+            "SAR membership applications on file"
+          ],
+          "sources": [
+            "Massachusetts, U.S., Town and Vital Records, 1620-1988",
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+          ]
+        },
+        {
+          "generation": 9,
+          "name": "John M Doty",
+          "personId": "292541205306",
+          "relationship": "8th great-grandfather",
+          "birth": {
+            "date": "14 May 1639",
+            "location": "Plymouth County, Massachusetts"
+          },
+          "death": {
+            "date": "8 May 1701",
+            "location": "Plymouth County, Massachusetts"
+          },
+          "notableDetails": [
+            "Born in Plymouth Colony — second generation in America",
+            "Father Edward Doty Sr and brother William both died 23 Aug 1655",
+            "Married Elizabeth Cooke 1667 in Plymouth",
+            "Elizabeth Cooke's family also of Mayflower descent (Francis Cooke)",
+            "Puritan-named siblings: Faith, Temperance, Desire",
+            "Listed in Colonial Families of the USA and Mayflower Births and Deaths",
+            "Society of Mayflower Descendants Applications on file"
+          ],
+          "sources": [
+            "Colonial Families of the USA, 1607-1775",
+            "Massachusetts, U.S., Town and Vital Records, 1620-1988",
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "Pennsylvania, U.S., Society of Mayflower Descendants Applications, 1911-1929"
+          ]
+        },
+        {
+          "generation": 10,
+          "name": "Edward Doty Sr",
+          "personId": "292541205408",
+          "relationship": "9th great-grandfather — MAYFLOWER PASSENGER",
+          "birth": {
+            "date": "14 May 1598",
+            "location": "St Mary Le Strand Parish, Thurburton Hill, Suffolk, England"
+          },
+          "death": {
+            "date": "23 August 1655",
+            "location": "Plymouth, Plymouth County, Massachusetts"
+          },
+          "notableDetails": [
+            "MAYFLOWER PASSENGER — arrived Plymouth 1620",
+            "Orphaned by age 10 — father John Doughty died 1608, mother Anne Holland died 1603",
+            "Known for fighting the first duel in the New World with Edward Leister shortly after landing",
+            "Married Faith Rose Clarke (1619-1675)",
+            "Also married Winifred Warner",
+            "Son William died same day as Edward: 23 August 1655",
+            "13+ children with Puritan names: Faith, Temperance, Desire",
+            "Born in England, died in Plymouth Colony — entire American Doty line descends from him"
+          ],
+          "sources": [
+            "American Marriages Before 1699",
+            "Colonial Families of the USA, 1607-1775",
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "Pennsylvania, U.S., Society of Mayflower Descendants Applications, 1911-1929",
+            "The New England Historical & Genealogical Register, 1847-2011",
+            "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+          ]
+        }
+      ],
+      "englishAncestors": [
+        {
+          "name": "John Doughty",
+          "personId": null,
+          "relationship": "10th great-grandfather (father of Mayflower passenger Edward Doty Sr)",
+          "birth": {
+            "date": "1570",
+            "location": "London, England"
+          },
+          "death": {
+            "date": "September 1608",
+            "location": "London, England"
+          },
+          "notableDetails": []
+        },
+        {
+          "name": "Anne Holland",
+          "personId": null,
+          "relationship": "10th great-grandmother (mother of Mayflower passenger Edward Doty Sr)",
+          "birth": {
+            "date": "1562",
+            "location": "London, England"
+          },
+          "death": {
+            "date": "1603",
+            "location": "London, England"
+          },
+          "notableDetails": []
+        }
+      ]
+    },
+    "line6_tipton": {
+      "name": "TIPTON (Paternal — Louisa Tipton, mother of James Ambrose Testerman)",
+      "people": [
+        {
+          "generation": 3,
+          "name": "Louisa Tipton",
+          "personId": "292540870614",
+          "relationship": "2nd Great-grandmother (mother of James Ambrose Testerman)",
+          "birth": {
+            "date": "6 September 1835",
+            "location": "Cades Cove, Blount County, Tennessee, USA"
+          },
+          "death": {
+            "date": "21 August 1876",
+            "location": "Neosho, Newton County, Missouri, USA"
+          },
+          "notableDetails": [
+            "Born in Cades Cove, Blount County, TN — a remote Appalachian valley in the Great Smoky Mountains",
+            "First married Wyatt Strickland (1830-1860) in 1854; two daughters: Almira (b. 1855) and Nancy Jane (b. 1861)",
+            "Wyatt Strickland died 1860 in Newton County, MO — family had migrated from TN to MO",
+            "1860 Census: Neosho, Newton County, MO",
+            "Married 2nd Ambrose Marion Testerman on 11 Oct 1865, Newton County, MO",
+            "Children with Ambrose Marion: James Ambrose (1866-1937), John Harvey (1869-1948), Lonalee Jane (1871-1872), William Morrow (1873-1874)",
+            "Lost two children in infancy: Lonalee Jane and William Morrow",
+            "1870 Census: Neosho, Newton County, MO",
+            "Also known as Louisa Strickland",
+            "Died at age 40 in Neosho, MO — likely during or shortly after the family's early years there",
+            "Siblings include Ann, Sarah, Jacob, Susan, Houston, William H, Martha, Elizabeth Betty (d. Tipton Ford, Newton, MO), Nathaniel Hampton, Mary Jane"
+          ],
+          "sources": [
+            "1860 United States Federal Census",
+            "1870 United States Federal Census",
+            "Ancestry Family Trees",
+            "Geneanet Community Trees Index"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "John Jacob \"Jackson\" Tipton",
+          "personId": "292540965513",
+          "relationship": "3rd Great-grandfather",
+          "birth": {
+            "date": "4 February 1816",
+            "location": "Cades Cove, Blount County, Tennessee, USA"
+          },
+          "death": {
+            "date": "15 August 1881",
+            "location": "Cades Cove, Blount County, Tennessee, USA"
+          },
+          "notableDetails": [
+            "Born and died in Cades Cove, Blount County, TN — lifelong resident of the Smoky Mountain valley",
+            "1835 Residence: Nashville, TN",
+            "Married 1st Charlotte M Hollinsworth (1816-1852) on 16 Nov 1834 in Blount County, TN",
+            "Married 2nd Naomi Lucinda Abbott (1829-1891) on 5 Aug 1854 in Cades Cove",
+            "11 children by Charlotte, 9+ by Naomi — over 20 children total",
+            "Civil War service — Confederate soldier (compiled service records, prisoner of war records)",
+            "1843 Residence: Morgan, Georgia",
+            "1850 Census: District 8, Monroe County, TN; mother Hannah Ann Watson died same year in Newton County, MO",
+            "1860 Census: District 8, Sweetwater, Monroe County, TN",
+            "1870 Census: District 16, Cades Cove, Blount County, TN",
+            "1880 Census: District 16, Blount County, TN",
+            "Probate Oct 1881, Blount County, TN",
+            "Buried in Cades Cove, Blount County, TN"
+          ],
+          "sources": [
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "1870 United States Federal Census",
+            "1880 United States Federal Census",
+            "Georgia, U.S., Central Register of Convicts, 1817-1976",
+            "North Carolina and Tennessee, U.S., Early Land Records, 1753-1931",
+            "Report of the Adjutant General of the State of Tennessee, 1861-1866",
+            "Tennessee, U.S., Death Records, 1908-1965",
+            "Tennessee, U.S., Early Tax List Records, 1783-1895",
+            "Tennessee, U.S., Marriage Records, 1780-2002",
+            "Tennessee, U.S., Wills and Probate Records, 1779-2008",
+            "U.S., Civil War Prisoner of War Records, 1861-1865",
+            "U.S., Civil War Soldier Records and Profiles, 1861-1865",
+            "U.S., Civil War Soldiers, 1861-1865",
+            "U.S., Confederate Soldiers Compiled Service Records, 1861-1865",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "U.S., IRS Tax Assessment Lists, 1862-1918"
+          ]
+        },
+        {
+          "generation": 5,
+          "name": "Jacob T Tipton",
+          "personId": "292540994589",
+          "relationship": "4th Great-grandfather",
+          "birth": {
+            "date": "1792",
+            "location": "Knoxville, Knox County, Tennessee, USA"
+          },
+          "death": {
+            "date": "1860",
+            "location": "Knox County, Tennessee, USA"
+          },
+          "notableDetails": [
+            "War of 1812 veteran — enlisted 31 Dec 1812",
+            "Married Hannah Ann Watson (1792-1850) on 6 Sep 1814, Knox County, TN",
+            "9 children including John Jacob 'Jackson' (1816-1881)",
+            "1820 Census: Knoxville, TN",
+            "1850 Census: Marion Township, Newton County, MO — had migrated west",
+            "Wife Hannah Ann Watson died 1850 in Marion Township, Newton County, MO",
+            "1860 Census: District 14, Knox County, TN — returned to Tennessee",
+            "Residence listed as 'Relation to Head of House: Soldier'",
+            "Father was Col. William R. 'Fighting Billy' Tipton, Revolutionary War hero"
+          ],
+          "sources": [
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "Ancestry Family Trees",
+            "Geneanet Community Trees Index",
+            "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current",
+            "Tennessee, U.S., Compiled Marriages, 1784-1825",
+            "Tennessee, U.S., Early Tax List Records, 1783-1895",
+            "Tennessee, U.S., Marriage Records, 1780-2002",
+            "U.S., Army, Register of Enlistments, 1798-1914",
+            "U.S., Civil War Pension Index: General Index to Pension Files, 1861-1934",
+            "U.S., War of 1812 Service Records, 1812-1815"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "Col. William R. \"Fighting Billy\" Tipton",
+          "personId": "292549064931",
+          "relationship": "5th Great-grandfather",
+          "birth": {
+            "date": "13 February 1761",
+            "location": "Cedar Creek, Shenandoah County, Virginia, USA"
+          },
+          "death": {
+            "date": "3 November 1849",
+            "location": "Blount County, Tennessee, USA"
+          },
+          "notableDetails": [
+            "Revolutionary War veteran — documented in SAR applications, pension rolls, and 'Some Tennessee Heroes of the Revolution'",
+            "Born in Shenandoah Valley, Virginia; migrated to Blount County, Tennessee",
+            "Married 1st Phoebe Moore (1761-1844) on 23 Dec 1789 in Shenandoah, VA",
+            "Also married Elizabeth McColey and Polly Tipton",
+            "Children include Reuben, Lt. Abraham Butler Tipton (1783-1831), William, Jacob T (1792-1860), Jonathan (1796-1840)",
+            "Baptized 19 Dec 1793 at Swan Hill, Shrewsbury, Shropshire, England (possible record confusion or pilgrimage)",
+            "1810 Census: Shenandoah, VA; 1820 Census: Isabella Furnace, Shenandoah, VA",
+            "1840 Census: Blount County, TN — age 79",
+            "Probate Oct 1848, Blount County, TN",
+            "Buried in Maryville, Blount County, TN",
+            "Mother Mary Butler died 8 Jun 1776 (day Jonathan, his brother, was born)",
+            "Brother Isaac (1763-1827), John (1767-1831 Nashville), Thomas Jefferson Tipton (1771-1845)"
+          ],
+          "sources": [
+            "1810 United States Federal Census",
+            "1820 United States Federal Census",
+            "1840 United States Federal Census",
+            "Abstract of Graves of Revolutionary Patriots",
+            "England & Wales, Non-Conformist and Non-Parochial Registers, 1567-1936",
+            "England, Select Births and Christenings, 1538-1975",
+            "North America, Family Histories, 1500-2000",
+            "North Carolina and Tennessee, U.S., Early Land Records, 1753-1931",
+            "Revolutionary War Pension Index",
+            "Revolutionary War Records: Virginia",
+            "Some Tennessee Heroes of the Revolution",
+            "Tennessee Genealogical Records",
+            "Tennessee, U.S., Early Tax List Records, 1783-1895",
+            "Tennessee, U.S., Wills and Probate Records, 1779-2008",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "U.S., Headstone Applications for Military Veterans, 1861-1985",
+            "U.S., Revolutionary War Pension and Bounty-Land Warrant Application Files, 1800-1900",
+            "U.S., Sons of the American Revolution Membership Applications, 1889-1970",
+            "U.S., The Pension Roll of 1835",
+            "Virginia, U.S., Compiled Marriages, 1740-1850"
+          ]
+        },
+        {
+          "generation": 7,
+          "name": "Col. John Edwards Tipton",
+          "personId": "292549069592",
+          "relationship": "6th Great-grandfather",
+          "birth": {
+            "date": "15 August 1730",
+            "location": "Saint Pauls, Baltimore County, Maryland, USA"
+          },
+          "death": {
+            "date": "9 August 1813",
+            "location": "Washington County, Tennessee, USA"
+          },
+          "notableDetails": [
+            "Colonial-era military officer",
+            "Born in Baltimore County, Maryland Colony; migrated to Shenandoah Valley, Virginia, then to Washington County, Tennessee",
+            "Married Mary Butler (1732-1776) — she died the day Jonathan (son) was born",
+            "Children include Col. William R. 'Fighting Billy' (1761-1849), Isaac (1763-1827), Jacob (1765-1791), John (1767-1831), Thomas Jefferson (1771-1845), Jonathan (1776-1858), Benjamin (1755-1807), Samuel (1752-1833)",
+            "Son of Col. Jonathan 'John' Tipton II and his third wife Martha Murray (or possibly second wife Mary Chilcoat Adams)",
+            "Part of the great Shenandoah Valley to Tennessee migration of the mid-18th century"
+          ],
+          "sources": [
+            "Ancestry Family Trees",
+            "Geneanet Community Trees Index",
+            "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        },
+        {
+          "generation": 8,
+          "name": "Col. Jonathan \"John\" Tipton II",
+          "personId": "292549069592",
+          "relationship": "7th Great-grandfather",
+          "birth": {
+            "date": "25 March 1699",
+            "location": "Saint James Parish, Anne Arundel County, Colony of Maryland"
+          },
+          "death": {
+            "date": "16 April 1779",
+            "location": "Shenandoah, Frederick County, Virginia, USA"
+          },
+          "notableDetails": [
+            "Colonial patriarch — large family across three wives",
+            "Born in Anne Arundel County, Maryland Colony; migrated to Shenandoah Valley, Virginia",
+            "Married 1st Elizabeth Edwards Tipton (1699-1734) in 1714, Baltimore, MD",
+            "Married 2nd Mary Chilcoat Adams (1708-1745)",
+            "Married 3rd Martha Murray (1726-1802) on 18 Feb 1747",
+            "Children include Col. John Edwards (1730-1813), Major Jonathan III (1750-1833), Mordecai (1724-1795), John (1726-1808), Edward (1728-1805), William (1736-1798), Joseph Thomas (1739-1842), Elizabeth Alice (1754-1822)",
+            "Son of Jonathan Tipton (Pilgrim) and Sarah Pearce"
+          ],
+          "sources": [
+            "Ancestry Family Trees",
+            "Geneanet Community Trees Index",
+            "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        },
+        {
+          "generation": 9,
+          "name": "Jonathan Tipton (Pilgrim)",
+          "personId": "292601516053",
+          "relationship": "8th Great-grandfather",
+          "birth": {
+            "date": "25 March 1659",
+            "location": "Shropshire, England (lived in Kingston, Jamaica)"
+          },
+          "death": {
+            "date": "21 January 1757",
+            "location": "St James Parish, Anne Arundel County, Maryland, USA"
+          },
+          "notableDetails": [
+            "Immigrant from England — lived to approximately age 97",
+            "Father Edward Tipton arrived in Maryland on the ship 'Friendship' in 1668",
+            "Parents: Edward Tipton (1617-1688) and Amy Phillips (1617-1688) — both died October 1688",
+            "Married Sarah Pearce (1665-1709) in 1692 at Herring Creek, Anne Arundel County, MD",
+            "One known son: Col. Jonathan 'John' Tipton II (1699-1779)",
+            "Wife Sarah Pearce died 15 Dec 1709 in Anne Arundel County, MD",
+            "Siblings: Thomas (1638-1682), Samuel (1640-1693), Edward (1650-1717) — all born in Shropshire, England",
+            "Residence: North Carolina recorded"
+          ],
+          "sources": [
+            "Geneanet Community Trees Index",
+            "U.S. and International Marriage Records, 1560-1900",
+            "U.S., Revolutionary War Pension and Bounty-Land Warrant Application Files, 1800-1900"
+          ]
+        },
+        {
+          "generation": 10,
+          "name": "Edward Tipton (IMMIGRANT - 1668 \"Friendship\" in MD)",
+          "personId": "292601516589",
+          "relationship": "9th Great-grandfather — IMMIGRANT",
+          "birth": {
+            "date": "25 January 1617",
+            "location": "Pontesbury, Shropshire, England"
+          },
+          "death": {
+            "date": "25 October 1688",
+            "location": "Northumberland County, Virginia, USA"
+          },
+          "notableDetails": [
+            "IMMIGRANT — arrived in Maryland aboard the ship 'Friendship' in 1668",
+            "Orphaned as an infant — father Richardus Tipton died 15 Dec 1617, mother Joyce Lyster died 6 Dec 1617 (both within months of Edward's birth)",
+            "Parents: Richardus Tipton (1572-1617) and Joyce Lyster (1575-1617), both of Pontesbury, Shropshire, England",
+            "Married 1st Amy Phillips (1617-1688) in January 1636 at Great Hanwood, Shropshire, England",
+            "Married 2nd Margaret Downing in 1683 in Virginia",
+            "10 children, many born in Shropshire before emigration: Robert (1637, died at 20 days), Thomas (1638-1682), Samuel (1640-1693), Martha (1641, died same year), Abigail (1642), Anne (1647), Edward (1650-1717), Joseph (1650-1652, Kingston Jamaica), Thimothy (1654-1655), Jonathan 'Pilgrim' (1659-1757)",
+            "Lost 4 children in infancy: Robert, Martha, Joseph, Thimothy",
+            "Emigrated from Shropshire at approximately age 51 with family",
+            "Some children's birth locations reference Kingston, Jamaica — possible Caribbean connection before Maryland",
+            "Burial recorded at Middletown, Montgomery County, Missouri (possible cenotaph or later reinterment)"
+          ],
+          "sources": [
+            "Geneanet Community Trees Index",
+            "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+          ]
+        }
+      ],
+      "englishAncestors": [
+        {
+          "name": "Richardus Tipton",
+          "personId": null,
+          "relationship": "10th Great-grandfather (father of immigrant Edward Tipton)",
+          "birth": {
+            "date": "1572",
+            "location": "Pontesbury, Shropshire, England"
+          },
+          "death": {
+            "date": "15 December 1617",
+            "location": "Pontesbury, Shropshire, England"
+          },
+          "notableDetails": [
+            "Died within months of son Edward's birth"
+          ]
+        },
+        {
+          "name": "Joyce Lyster",
+          "personId": null,
+          "relationship": "10th Great-grandmother (mother of immigrant Edward Tipton)",
+          "birth": {
+            "date": "1575",
+            "location": "Pontesbury, Shropshire, England"
+          },
+          "death": {
+            "date": "6 December 1617",
+            "location": "Pontesbury, Shropshire, England"
+          },
+          "notableDetails": [
+            "Died 9 days before her husband — both parents lost within weeks of Edward's birth"
+          ]
+        }
+      ]
+    },
+    "line7_ormand": {
+      "name": "ORMAND/ORMAN (Paternal — wife of William David Langston, line2 langston_side Gen 3)",
+      "people": [
+        {
+          "generation": 3,
+          "name": "Elizabeth Lee Orman",
+          "personId": "292540870912",
+          "relationship": "3rd Great-grandmother — CONNECTION POINT (wife of William David Langston, Gen 3 langston_side)",
+          "birth": {
+            "date": "24 July 1856",
+            "location": "Grapevine, Jefferson, Arkansas, USA"
+          },
+          "death": {
+            "date": "5 October 1931",
+            "location": "Amber, Grady, Oklahoma, USA"
+          },
+          "notableDetails": [
+            "Connection point: married William David Langston (292540870873) on 23 Oct 1873 in Sheridan, Grant, Arkansas",
+            "Also married record at Chickasha, Grady, Oklahoma (same date — dual recording)",
+            "Mother: Nancy Caroline Worthen (Full Cherokee) (1813-1870) — Cherokee heritage",
+            "Father: James Lorenza Orman (1816-1880)",
+            "Mother died 12 Sep 1870 when Elizabeth was 14",
+            "Father died 1880 when Elizabeth was 24",
+            "13 children with William David Langston including Louisa Victoria (1875-1944) who married Thomas Allen (line2 allen_side Gen 2)",
+            "Son Priestley A Langston (1877-1882) died age 5",
+            "1860 Census: Darysaw, Jefferson, Arkansas",
+            "1870 Census: Madison, Grant, Arkansas",
+            "1880 Census: Washington, Grant, Arkansas",
+            "1900 Census: Township 9, Chickasaw Nation, Indian Territory",
+            "1910 Census: Hickory, Love, Oklahoma",
+            "Also known as: Elizabeth Osmond, Elizabeth Langston",
+            "Burial: Amber, Grady County, Oklahoma"
+          ],
+          "sources": [
+            "1860 United States Federal Census",
+            "1870 United States Federal Census",
+            "1880 United States Federal Census",
+            "1900 United States Federal Census",
+            "1910 United States Federal Census",
+            "Ancestry Family Trees",
+            "Florida, U.S., Divorce Index, 1927-2001",
+            "Texas, U.S., Death Certificates, 1903-1982",
+            "U.S., City Directories, 1822-1995",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "U.S., Freedmen's Bureau Records, 1865-1878"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "James Lorenza Orman",
+          "personId": "292540966407",
+          "relationship": "4th Great-grandfather",
+          "birth": {
+            "date": "1816",
+            "location": "North Carolina"
+          },
+          "death": {
+            "date": "1880",
+            "location": "Grapevine, Grant, Arkansas, United States"
+          },
+          "notableDetails": [
+            "Born in North Carolina; died in Grant County, Arkansas",
+            "First wife: Nancy Caroline Worthen (Full Cherokee) (1813-1870) — married 16 Jan 1834 (or 16 Jan 1843) in Fayette, Tennessee",
+            "Second wife: Susanna Anderson — married 29 Oct 1834 in Posey, Indiana",
+            "Surname variants in records: Orman, Ormond, Osmond",
+            "Father: James Henry Ormon (1783-1870); Mother: Catherine Pinkney (1787-1860)",
+            "Siblings: John Osmond (b. 1828), Henry Osmond (b. 1830)",
+            "12+ children across two marriages",
+            "1840 Census: Fayette, Tennessee",
+            "1850 Census: Darysaw, Jefferson, Arkansas",
+            "1860 Census: Darysaw, Jefferson, Arkansas",
+            "1880 Census: Madison, Grant, Arkansas"
+          ],
+          "sources": [
+            "1840 United States Federal Census",
+            "1850 United States Federal Census",
+            "1880 United States Federal Census",
+            "Ancestry Family Trees",
+            "Arkansas, U.S., Compiled Census and Census Substitutes Index, 1819-1860",
+            "Tennessee, U.S., Marriage Records, 1780-2002",
+            "Web: Indiana, U.S., Marriage Index, 1806-1861"
+          ]
+        },
+        {
+          "generation": 5,
+          "name": "James Henry Ormon",
+          "personId": "292540994225",
+          "relationship": "5th Great-grandfather",
+          "birth": {
+            "date": "1783",
+            "location": "Mecklenburg, North Carolina, United States"
+          },
+          "death": {
+            "date": "24 November 1870",
+            "location": "Tippah, Mississippi, United States"
+          },
+          "notableDetails": [
+            "Born Mecklenburg County, NC; died Tippah County, Mississippi — age 87",
+            "Also known as: James Osmond, James Ormond",
+            "Wife: Catherine Pinkney (1787-1860, Tippah, Mississippi)",
+            "Father: John Orman (1749-1815); Mother: Rea Meeks (1768-1840)",
+            "Brother: Matthew Ormond (b. 1793)",
+            "Sons: James Lorenza Orman (1816-1880), John Osmond (b. 1828), Henry Osmond (b. 1830)",
+            "Daughter: Francis Parthenia Orman (1851-1880) — born when James Henry was 68",
+            "Migration: Mecklenburg NC → Tippah County MS",
+            "1830 Census: Mecklenburg, North Carolina",
+            "1850 Census: Division 3, Tippah, Mississippi"
+          ],
+          "sources": [
+            "1830 United States Federal Census",
+            "1850 United States Federal Census"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "John Orman",
+          "personId": "292542343098",
+          "relationship": "6th Great-grandfather",
+          "birth": {
+            "date": "1749",
+            "location": "North Carolina, USA"
+          },
+          "death": {
+            "date": "1815",
+            "location": "North Carolina, USA"
+          },
+          "notableDetails": [
+            "Also known as: Jno Ormond, John Ormand, John Osmond, John Ormond",
+            "Father: James Ormand Jr (1719-1771); Mother: Mary Adaline Leaney (b. 1720)",
+            "Wife: Rea Meeks (1768-1840)",
+            "Sons: James Henry Ormon (1783-1870), Matthew Ormond (b. 1793)",
+            "Siblings: Jacob Ormand (1743-1828), Benjamin Ormand (1745-1829), Adam Ormand (1751-1751), Sarah Ormond (1751-1811), Sara Ormand (1753-1753)",
+            "Father James Ormand Jr died 1771 when John was 22",
+            "Lived and died in North Carolina (Mecklenburg County area)"
+          ],
+          "sources": [
+            "Geneanet Community Trees Index",
+            "Geneanet Community Trees Index"
+          ]
+        },
+        {
+          "generation": 7,
+          "name": "James Ormand Jr",
+          "personId": "292549198614",
+          "relationship": "7th Great-grandfather",
+          "birth": {
+            "date": "1719",
+            "location": "Brookebrough, Fermanagh, Ulster, Ireland"
+          },
+          "death": {
+            "date": "3 December 1771",
+            "location": "Charlotte, Mecklenburg, North Carolina"
+          },
+          "notableDetails": [
+            "Born in Brookebrough, Fermanagh, Ulster, Ireland — Scots-Irish immigrant",
+            "Died in Charlotte, Mecklenburg County, North Carolina",
+            "Wife: Mary Adaline Leaney (b. 1720)",
+            "Father: James Ormand Sr (1669-1766); Mother: Margaret (Peggy) Alice Martin (1663-1718)",
+            "7 children: Jacob (1743-1828), Benjamin (1745-1829), John (1749-1815), Adam (1751-1751), Sarah (1751-1811), Sara (1753-1753)",
+            "Mother Margaret died 1718 — one year before James Jr was born (possible error or different wife)",
+            "Residence: Mecklenburg, North Carolina",
+            "Burial: Charlotte, Mecklenburg County, North Carolina",
+            "North Carolina land grant records on file"
+          ],
+          "sources": [
+            "Geneanet Community Trees Index",
+            "North Carolina, U.S., Index to Marriage Bonds, 1741-1868",
+            "North Carolina, U.S., Land Grant Files, 1693-1960",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        },
+        {
+          "generation": 8,
+          "name": "James Ormand Sr",
+          "personId": "292549199333",
+          "relationship": "8th Great-grandfather",
+          "birth": {
+            "date": "1669",
+            "location": "Giles, Dorset, England"
+          },
+          "death": {
+            "date": "20 February 1766",
+            "location": "Mecklenburg, NC, North Carolina, USA"
+          },
+          "notableDetails": [
+            "Born Giles, Dorset, England; died Mecklenburg County, North Carolina at age 97",
+            "Wife: Margaret (Peggy) Alice Martin (1663-1718)",
+            "Father: Richard Ormand (b. 1640, England); Mother: Jane (b. 1640)",
+            "One known son: James Ormand Jr (1719-1771)",
+            "Burial: Charlotte, Mecklenburg County, North Carolina",
+            "IMMIGRANT — emigrated from Dorset, England to colonial North Carolina",
+            "Son born in Ireland (Fermanagh, Ulster) — suggests residence in Ireland before or during emigration"
+          ],
+          "sources": [
+            "Geneanet Community Trees Index",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        }
+      ],
+      "englishAncestors_ormand": [
+        {
+          "name": "Richard Ormand",
+          "personId": "292549213531",
+          "relationship": "9th Great-grandfather (father of immigrant James Ormand Sr)",
+          "birth": {
+            "date": "1640",
+            "location": "England"
+          },
+          "death": {
+            "date": null,
+            "location": null
+          },
+          "notableDetails": [
+            "Wife: Jane (b. 1640)",
+            "One known son: James Ormand Sr (1669-1766)",
+            "Minimal records — no death date or further ancestry recorded"
+          ]
+        },
+        {
+          "name": "Jane",
+          "personId": null,
+          "relationship": "9th Great-grandmother (mother of immigrant James Ormand Sr)",
+          "birth": {
+            "date": "1640",
+            "location": null
+          },
+          "death": {
+            "date": null,
+            "location": null
+          },
+          "notableDetails": [
+            "Wife of Richard Ormand",
+            "First name only — no surname recorded"
+          ]
+        }
+      ]
+    },
+    "line8_harrison": {
+      "name": "HARRISON (Maternal — wife of Lewis Calvin Gilbert, line3 Gen 2)",
+      "people": [
+        {
+          "generation": 2,
+          "name": "Mollie (Mary) Elizabeth Harrison",
+          "personId": "292541012533",
+          "relationship": "Great-grandmother — CONNECTION POINT (wife of Lewis Calvin Gilbert, Gen 2 line3_gilbert)",
+          "birth": {
+            "date": "13 December 1864",
+            "location": "Noxubee County, Mississippi, USA"
+          },
+          "death": {
+            "date": "25 January 1910",
+            "location": "Murray County, Oklahoma, USA"
+          },
+          "notableDetails": [
+            "Connection point: married Lewis Calvin Gilbert (292540871934) in 1888 in Texas",
+            "Mother of Clarence Lawrence Gilbert (1903-1986, line3 Gen 1 — Darrell's maternal grandfather)",
+            "Also known as: Mary 'Molly' Elizabeth Harrison, Mary Emma Harrison, Mollie Eliza Harrison",
+            "Father: Jonathan 'John' H Harrison (1816-1872); Mother: Caroline E Ann Ragsdale (1818-1880)",
+            "Father died 1872 when Mollie was 7 — in Kaufman County, Texas",
+            "Mother died 1880 when Mollie was 15",
+            "8 children with Lewis Calvin Gilbert: Carrie Lena (1889), Knox (1891), Rex (1892), Carey Marcus 'Bud' (1894), George (1897), Rena Mae (1901), Clarence Lawrence (1903), Zula V (1905)",
+            "Sister: Lucinda Caroline Harrison (1857-1935, also went to Kaufman TX)",
+            "1880 Census: Precinct 1, Kaufman, Texas — single, listed as daughter",
+            "1900 Census: Nocona, Montague, Texas — married",
+            "Died age 45 in Murray County, Oklahoma",
+            "Burial: Drake, Murray County, Oklahoma"
+          ],
+          "sources": [
+            "1880 United States Federal Census",
+            "1900 United States Federal Census",
+            "Ancestry Family Trees",
+            "Geneanet Community Trees Index",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        },
+        {
+          "generation": 3,
+          "name": "Jonathan \"John\" H Harrison",
+          "personId": "292541012553",
+          "relationship": "2nd Great-grandfather",
+          "birth": {
+            "date": "14 February 1816",
+            "location": "Alabama, USA"
+          },
+          "death": {
+            "date": "24 September 1872",
+            "location": "Kaufman County, Texas"
+          },
+          "notableDetails": [
+            "Born in Alabama; died in Kaufman County, Texas",
+            "Married Caroline E Ann Ragsdale (1818-1880) on 23 Jun 1842 in Noxubee, Mississippi",
+            "Father: Mordecai Harrison (1789-1853); Mother: Susannah Allston Austin (1791-1858)",
+            "Brother: Thomas Glenn Harrison (1828-1892, Macon MS → Meridian MS)",
+            "Brother: Burr J Harrison (1809-1860)",
+            "9 children: Elizabeth (1844), Benjamin C (1849), Susan F (1850), Joseph (1855), Lucinda Caroline (1857), Jennie (1860), Mollie Telitha (1864), Mollie (Mary) Elizabeth (1864), James Roscoe Sr (1884)",
+            "Father Mordecai died 1853 in Mississippi",
+            "1845 Census: Noxubee, Mississippi",
+            "1850 Census: Noxubee, Mississippi",
+            "1860 Census: District No. 5, Noxubee, Mississippi",
+            "Migration: Alabama → Noxubee County MS → Kaufman County TX",
+            "Burial: Kaufman, Kaufman County, Texas"
+          ],
+          "sources": [
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "Alabama, U.S., County Marriage Records, 1805-1967",
+            "Ancestry Family Trees",
+            "Geneanet Community Trees Index",
+            "Mississippi, U.S., Compiled Census and Census Substitutes Index, 1805-1890",
+            "Mississippi, U.S., Compiled Marriage Index, 1776-1935",
+            "Mississippi, U.S., Compiled Marriages, 1826-1900",
+            "Mississippi, U.S., State and Territorial Census Collection, 1792-1866",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        },
+        {
+          "generation": 4,
+          "name": "Mordecai Harrison",
+          "personId": "292541012580",
+          "relationship": "3rd Great-grandfather",
+          "birth": {
+            "date": "abt 1789",
+            "location": "Chester County, South Carolina"
+          },
+          "death": {
+            "date": "1853",
+            "location": "Mississippi, USA"
+          },
+          "notableDetails": [
+            "Born Chester County, South Carolina; died in Mississippi",
+            "Wife: Susannah Allston Austin (1791-1858)",
+            "Father: Capt Burr Harrison (1738-1822); Mother: Elizabeth Dargan (1738-1825)",
+            "Brother: Benjamin Thomas Harrison (1763-1837)",
+            "Brother: Jonathan Harrison (1774-1851)",
+            "Sisters include: Mary (1758), Catherine (1770), Rebecca Dargan (1770), Narcissa (1770), Susannah Gibson (1771), Sophia (1776), Frances Narcissa (1784), Ann 'Nancy' (1784)",
+            "Sons: Burr J (1809), Jonathan 'John' H (1816), Thomas Glenn (1828)",
+            "Daughter: Elizabeth Harrison (1811-1878)",
+            "1810 Census: Chester, Chester County, South Carolina",
+            "1845 Census: Noxubee, Mississippi",
+            "1850 Census: Noxubee, Mississippi",
+            "Migration: Chester County SC → Noxubee County MS"
+          ],
+          "sources": [
+            "1810 United States Federal Census",
+            "1850 United States Federal Census",
+            "Geneanet Community Trees Index",
+            "Mississippi, U.S., Compiled Census and Census Substitutes Index, 1805-1890",
+            "Mississippi, U.S., State and Territorial Census Collection, 1792-1866"
+          ]
+        },
+        {
+          "generation": 5,
+          "name": "Capt Burr Harrison",
+          "personId": "292541013375",
+          "relationship": "4th Great-grandfather",
+          "birth": {
+            "date": "20 September 1738",
+            "location": "Quantico, Prince William County, Virginia, USA"
+          },
+          "death": {
+            "date": "18 August 1822",
+            "location": "Chester, South Carolina"
+          },
+          "notableDetails": [
+            "Captain — SAR (Sons of the American Revolution) membership applications on file",
+            "Born Quantico, Prince William County, Virginia; died Chester, South Carolina at age 83",
+            "Married Elizabeth Dargan (1738-1825) in 1766 at Sumter, Chester Co., South Carolina",
+            "Remarried same wife 5 Jul 1821 in Lewis, Kentucky (renewal or legal correction at age 82)",
+            "Father: Thomas Harrison IV (1704-1774); Mother: Ann 'Betty' Grayson Quarles (1700-1774)",
+            "Additional parent relationship: Mary Ann Grayson (1710-1750)",
+            "Mother Ann died same year as father — both 1774",
+            "Mother Mary Ann Grayson died 1750 when Burr was 12",
+            "16 children spanning 32 years (1758-1790)",
+            "1760: Rental Rolls, Prince William, Virginia",
+            "1790 Census: Fairfield, South Carolina",
+            "1820 Census: Fairfield, South Carolina",
+            "Migration: Prince William County VA → Chester/Fairfield County SC"
+          ],
+          "sources": [
+            "1790 United States Federal Census",
+            "1820 United States Federal Census",
+            "Alabama, U.S., Surname Files Expanded, 1702-1981",
+            "American Genealogical-Biographical Index (AGBI)",
+            "Geneanet Community Trees Index",
+            "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current",
+            "Kentucky, U.S., Compiled Marriages, 1802-1850",
+            "New York, U.S., Death Newspaper Extracts, 1801-1890 (Barber Collection)",
+            "North America, Family Histories, 1500-2000",
+            "U.S. and International Marriage Records, 1560-1900",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "U.S., Newspaper Extractions from the Northeast, 1704-1930",
+            "U.S., Sons of the American Revolution Membership Applications, 1889-1970",
+            "Virginia, U.S., Compiled Census and Census Substitutes Index, 1800-1890",
+            "Virginia, U.S., Select Marriages, 1785-1940"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "Thomas Harrison IV",
+          "personId": "292541013598",
+          "relationship": "5th Great-grandfather",
+          "birth": {
+            "date": "1704",
+            "location": "Chappawamsie, Stafford County, Virginia"
+          },
+          "death": {
+            "date": "25 January 1774",
+            "location": "Stafford County, Virginia, United States of America"
+          },
+          "notableDetails": [
+            "SAR membership applications on file — American Revolution-era patriot",
+            "Born Chappawamsie (Chopawamsic), Stafford County, Virginia",
+            "Two wives: Mary Ann Grayson (1710-1750) and Ann 'Betty' Grayson Quarles (1700-1774)",
+            "Father: Thomas Harrison (1665-1746); Mother: Sophia C. Short (1674-1749)",
+            "Brother: Cuthbert Harrison (1712-1771, Prince William County VA)",
+            "Son: Capt Burr Harrison (1738-1822)",
+            "Daughter: Elizabeth Reynoldson",
+            "Burial: Prince William County, Virginia"
+          ],
+          "sources": [
+            "England & Wales, Christening Index, 1530-1980",
+            "Geneanet Community Trees Index",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "U.S., Sons of the American Revolution Membership Applications, 1889-1970"
+          ]
+        },
+        {
+          "generation": 7,
+          "name": "Thomas Harrison",
+          "personId": "292541247543",
+          "relationship": "6th Great-grandfather",
+          "birth": {
+            "date": "7 September 1665",
+            "location": "Stafford County, Virginia, United States of America"
+          },
+          "death": {
+            "date": "13 August 1746",
+            "location": "Stafford County, Virginia, United States of America"
+          },
+          "notableDetails": [
+            "Born and died in Stafford County, Virginia — lifelong colonial Virginian",
+            "Married Sophia C. Short (1674-1749) in 1683 at Stony Point, Stafford County, Virginia",
+            "Father: Colonel Burr Harrison (1637-1706); Mother: Sarah Frances Burdette (1642-1698)",
+            "Sons: Thomas Harrison IV (1704-1774), Cuthbert Harrison (1712-1771)",
+            "Lived to age 80",
+            "Colonial Families of the USA, 1607-1775 records on file",
+            "Burial: Prince William County, Virginia"
+          ],
+          "sources": [
+            "Colonial Families of the USA, 1607-1775",
+            "Geneanet Community Trees Index",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        },
+        {
+          "generation": 8,
+          "name": "Colonel Burr Harrison",
+          "personId": "292541795984",
+          "relationship": "7th Great-grandfather — IMMIGRANT",
+          "birth": {
+            "date": "28 December 1637",
+            "location": "Westminster, London, England"
+          },
+          "death": {
+            "date": "8 December 1706",
+            "location": "Stafford, Stafford, Virginia, United States"
+          },
+          "notableDetails": [
+            "Colonel — Colonial military officer in Virginia",
+            "IMMIGRANT — born Westminster, London, England; died Stafford County, Virginia",
+            "Colonial Families of the USA, 1607-1775 records on file",
+            "Married Sarah Frances Burdette (1642-1698) in 1664",
+            "Father: Cuthbert Harrison (1618-1699, Acaster Selby, North Yorkshire, England); Mother: Susannah Burr (1614-1668, London, England)",
+            "Brother: Thomas (William) Harrison (MARRIED INDIANS) (1647-1716) — noted for marrying into Native American communities",
+            "One known son: Thomas Harrison (1665-1746)",
+            "Wife Sarah died 1698 when Burr was 61",
+            "Father Cuthbert survived to 1699 in Prince William County, Virginia — died at 81",
+            "Burial: Prince William County, Virginia"
+          ],
+          "sources": [
+            "Colonial Families of the USA, 1607-1775",
+            "Geneanet Community Trees Index",
+            "U.S. and International Marriage Records, 1560-1900",
+            "U.S., Find a Grave Index, 1600s-Current"
+          ]
+        }
+      ],
+      "englishAncestors_harrison": [
+        {
+          "name": "Cuthbert Harrison",
+          "personId": "292563560371",
+          "relationship": "8th Great-grandfather (father of Colonel Burr Harrison)",
+          "birth": {
+            "date": "1618",
+            "location": "Acaster Selby, North Yorkshire, England"
+          },
+          "death": {
+            "date": "1699",
+            "location": "Prince William, Virginia, USA"
+          },
+          "notableDetails": [
+            "Born Acaster Selby, North Yorkshire, England; emigrated to Virginia",
+            "Parents: John Harrison (1575-1625, Yorkshire) and Isabell Fryer (1577-1630, Yorkshire)",
+            "Orphaned young — father died 1625 when Cuthbert was 7, mother died 1630 when he was 12",
+            "Wife: Susannah Burr (1614-1668, London)",
+            "Sons: Colonel Burr Harrison (1637-1706), Thomas (William) Harrison (1647-1716)",
+            "Brother: Thomas Harrison (1631-1639) — died as a child",
+            "Died in Virginia at age 81 — emigrated to colonial Virginia"
+          ]
+        },
+        {
+          "name": "Susannah Burr",
+          "personId": null,
+          "relationship": "8th Great-grandmother (mother of Colonel Burr Harrison)",
+          "birth": {
+            "date": "1614",
+            "location": null
+          },
+          "death": {
+            "date": "1668",
+            "location": "London, England"
+          },
+          "notableDetails": [
+            "Died in London — may not have emigrated with husband Cuthbert to Virginia",
+            "Son Colonel Burr Harrison likely named 'Burr' after her maiden name"
+          ]
+        }
+      ]
+    },
+    "line9_fiscus": {
+      "name": "FISCUS (Maternal Grandmother's Mother — Matilda 'Tildia' Fiscus, wife of Adolphus Eugene Poynor, line4)",
+      "people": [
+        {
+          "generation": 2,
+          "name": "Matilda \"Tildia\" Fiscus",
+          "personId": "292540977216",
+          "relationship": "Great-grandmother (mother of Ada Alice Poynor, line4 connection point)",
+          "birth": {
+            "date": "1880",
+            "location": null
+          },
+          "death": {
+            "date": "1960",
+            "location": null
+          },
+          "notableDetails": [
+            "Second wife of Adolphus Eugene 'Dolph' Poynor (line4 poynor_side Gen 1)",
+            "Mother of Ada Alice Poynor (line4 Gen 0 connection)",
+            "Parents: Solomon Adam Fiscus and Sarah Catherine Shroyer Fiscus"
+          ],
+          "sources": []
+        },
+        {
+          "generation": 3,
+          "name": "Solomon Adam Fiscus",
+          "personId": "292540977437",
+          "relationship": "2nd Great-grandfather",
+          "birth": {
+            "date": "19 July 1827",
+            "location": "Jefferson, Owen, Indiana, USA"
+          },
+          "death": {
+            "date": "1901",
+            "location": null
+          },
+          "notableDetails": [
+            "Son of Henry Fiscus and Elizabeth Conder",
+            "Married Sarah Catherine Shroyer Fiscus (1853-1908)",
+            "Born in Owen County, Indiana where Fiscus family settled after migrating from North Carolina",
+            "Civil War draft era — massive Fiscus family presence in Owen County",
+            "Migration: Owen County IN → Iowa → Kansas → Arkansas"
+          ],
+          "sources": []
+        },
+        {
+          "generation": 4,
+          "name": "Henry Fiscus",
+          "personId": "292553748982",
+          "relationship": "3rd Great-grandfather",
+          "birth": {
+            "date": "9 June 1803",
+            "location": "Stokes County, North Carolina, USA"
+          },
+          "death": {
+            "date": "2 December 1891",
+            "location": "Owen County, Indiana, USA"
+          },
+          "notableDetails": [
+            "Married Elizabeth Conder (1804-1887) on 11 October 1827, Owen, Indiana",
+            "Burial: Freedom, Owen County, Indiana (with wife Elizabeth)",
+            "Enormous family — 16+ children born 1820-1848 in Owen County, Indiana",
+            "Farmer — listed on 1850 and 1860 census in Jefferson, Owen, Indiana",
+            "Lived to age 88",
+            "Parents: John Adam Fiscus Sr (1775-1864) and Anna Catherine Arney (1779-1865)",
+            "Siblings include Jacob Fiscus, John Fiscus, Abraham Fiscus, Daniel Fiscus, John Adam 'Horsemill Adam' Fiscus Jr",
+            "Resided Jefferson Township, Owen County IN from at least 1840 through death in 1891",
+            "Multiple census records: 1840, 1850, 1860, 1870, 1880 — all in Jefferson, Owen, Indiana"
+          ],
+          "sources": [
+            "1840 United States Federal Census",
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "1870 United States Federal Census",
+            "1880 United States Federal Census",
+            "Indiana, U.S., Compiled Marriages, 1802-1850",
+            "Indiana, U.S., Death Certificates, 1899-2017",
+            "U.S., Find a Grave Index",
+            "U.S., General Land Office Records, 1776-2015"
+          ]
+        },
+        {
+          "generation": 5,
+          "name": "John Adam Fiscus Sr",
+          "personId": "292554207853",
+          "relationship": "4th Great-grandfather",
+          "birth": {
+            "date": "15 November 1775",
+            "location": "Surry County, North Carolina, United States of America"
+          },
+          "death": {
+            "date": "8 November 1864",
+            "location": "Owen County, Indiana, United States of America"
+          },
+          "notableDetails": [
+            "Married Anna Catherine Arney (1779-1865) in 1801, Stokes, North Carolina",
+            "Burial: Freedom, Owen County, Indiana",
+            "Occupation: Farmer (1850, 1860 census)",
+            "Probated in Owen, Indiana",
+            "Parents: Jacob Frederick Fiscus (1748-1830) and Maria Magdalena Schmidt (1746-1809)",
+            "Son John Adam 'Horsemill Adam' Fiscus Jr (1816-1904) — notable nickname",
+            "Migration: Surry County, NC → Stokes County, NC → Owen County, Indiana (by 1820s)",
+            "Residence: Raleigh NC 1813, Stokes NC 1820, Owen IN 1830-1864",
+            "Lived to age 88"
+          ],
+          "sources": [
+            "1820 United States Federal Census",
+            "1830 United States Federal Census",
+            "1840 United States Federal Census",
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "Indiana, U.S., Death Certificates, 1899-2017",
+            "Indiana, U.S., Marriages, 1810-2001",
+            "Indiana, U.S., Wills and Probate Records, 1798-1999",
+            "U.S., Find a Grave Index",
+            "U.S., General Land Office Records, 1776-2015"
+          ]
+        },
+        {
+          "generation": 6,
+          "name": "Jacob Frederick Fiscus",
+          "personId": "292554208068",
+          "relationship": "5th Great-grandfather",
+          "birth": {
+            "date": "04 September 1748",
+            "location": "Conestoga, Conestoga Township, Lancaster, Pennsylvania, USA"
+          },
+          "death": {
+            "date": "02 April 1830",
+            "location": "Washington County, Indiana, USA"
+          },
+          "notableDetails": [
+            "AKA 'Jacob Frederick Fiscus (2nd husband)' — indicates second marriage context in tree",
+            "Married Maria Magdalena Schmidt (1746-1809) — she was his wife #2",
+            "Born in colonial Lancaster County, Pennsylvania — German Palatine community",
+            "Parents: Johann Friedrich Fiscus (IMMIGRANT ANCESTOR) and Eva Maria Hamen",
+            "Half-siblings include Elisabeth Fiscus Walk, Johann Adam Fiscus, Eva Maria Fiscus Hilsabeck",
+            "Father died 1772 in Bethania, Forsyth County, NC when Jacob was 23",
+            "Mother Eva Maria Hamen died 1786 in Bethania, Surry, NC",
+            "Migration: Lancaster County, PA → Surry/Stokes County, NC → Washington County, Indiana"
+          ],
+          "sources": [
+            "North Carolina, U.S., Wills and Probate Records, 1665-1998",
+            "Geneanet Community Trees Index"
+          ]
+        },
+        {
+          "generation": 7,
+          "name": "Johann Friedrich Fiscus (IMMIGRANT ANCESTOR)",
+          "personId": "292619399387",
+          "relationship": "6th Great-grandfather — IMMIGRANT",
+          "birth": {
+            "date": "14 January 1707",
+            "location": "Wolfsheim, Mainz-Bingen, Rheinland-Pfalz, Germany (AKA Woeffshoem / Ober Saulheim, Pfalz)"
+          },
+          "death": {
+            "date": "19 January 1772",
+            "location": "Bethania, Forsyth County (present day), North Carolina"
+          },
+          "notableDetails": [
+            "IMMIGRANT ANCESTOR — emigrated from Rhineland-Palatinate, Germany to colonial Pennsylvania",
+            "Burial: Shore Cemetery, Forsyth County, Province of North Carolina",
+            "Probate: 1772, Surry, North Carolina",
+            "Residence: Surry County, North Carolina",
+            "Two marriages: (1) Anna Elisabetha Schwind (1710-1761), married 1729 in Ober, Germany; (2) Eva Maria Hamen (1710-1786)",
+            "Jacob Frederick Fiscus (our ancestor) was son of second wife Eva Maria Hamen",
+            "Father Johan Gerhardt Fiscus died when Johann Friedrich was only 10 years old (1717)",
+            "Mother Selma Ottmer died 1743 in Waldmohr, Kusel, Rheinland-Pfalz, Germany",
+            "Children from wife #1 (Schwind): Anna Kunigunda (1734), Sophia Maria (1742), Eleanor Margaretha (1746), Elisabeth (1750), Johann Adam (1759)",
+            "Children from wife #2 (Hamen): Jacob Frederick (1748), Eva Maria (1762)",
+            "German Palatine immigrant — part of the massive Palatine migration to colonial Pennsylvania",
+            "Migration: Wolfsheim, Rhineland-Palatinate Germany → Conestoga, Lancaster County, PA → Rowan County, NC → Bethania, Surry/Forsyth County, NC"
+          ],
+          "sources": [
+            "Alabama, U.S., Surname Files Expanded, 1702-1981",
+            "North Carolina, U.S., Wills and Probate Records, 1665-1998",
+            "U.S., Find a Grave Index",
+            "Geneanet Community Trees Index",
+            "Web: Netherlands, GenealogieOnline Trees Index, 1000-2015"
+          ]
+        },
+        {
+          "generation": 8,
+          "name": "Johan Gerhardt Fiscus",
+          "personId": "292626036219",
+          "relationship": "7th Great-grandfather — TARGET ANCESTOR",
+          "birth": {
+            "date": "1683",
+            "location": "Alsace Ober, Germany"
+          },
+          "death": {
+            "date": "15 July 1717",
+            "location": "Greensburg, Westmoreland, Pennsylvania, United States"
+          },
+          "notableDetails": [
+            "TARGET ANCESTOR — earliest known Fiscus in this line",
+            "Born in Alsace/Upper Rhine region of Germany",
+            "Died young at approximately age 34 in Pennsylvania",
+            "Wife: Selma Ottmer (1675-1743, died Waldmohr, Kusel, Rheinland-Pfalz, Germany)",
+            "Potential father: Gerhart Fiscus (no dates, no linked profile — listed as 'potential father')",
+            "Mother: Mary Magdalena Fisch (1659-1743)",
+            "Only known child: Johann Friedrich Fiscus (1707-1772, IMMIGRANT ANCESTOR)",
+            "Early German settler in Pennsylvania — died before son Johann Friedrich was 11",
+            "Surname origin: German/Alsatian — Fiscus/Fisch lineage"
+          ],
+          "sources": [
+            "Geneanet Community Trees Index"
+          ]
+        }
+      ],
+      "germanAncestors_fiscus": [
+        {
+          "name": "Gerhart Fiscus",
+          "personId": null,
+          "relationship": "8th Great-grandfather (potential father of Johan Gerhardt Fiscus)",
+          "birth": {
+            "date": null,
+            "location": null
+          },
+          "death": {
+            "date": null,
+            "location": null
+          },
+          "notableDetails": [
+            "Listed as 'potential father' of Johan Gerhardt Fiscus — relationship not fully confirmed",
+            "No dates or locations available in the tree",
+            "No linked Ancestry profile"
+          ]
+        },
+        {
+          "name": "Mary Magdalena Fisch",
+          "personId": "292626036269",
+          "relationship": "8th Great-grandmother (mother of Johan Gerhardt Fiscus)",
+          "birth": {
+            "date": "1659",
+            "location": null
+          },
+          "death": {
+            "date": "1743",
+            "location": null
+          },
+          "notableDetails": [
+            "Surname 'Fisch' — likely root of the Fiscus surname",
+            "Lived to approximately age 84"
+          ]
+        },
+        {
+          "name": "Selma Ottmer",
+          "personId": "292626036241",
+          "relationship": "7th Great-grandmother (wife of Johan Gerhardt Fiscus)",
+          "birth": {
+            "date": "1675",
+            "location": null
+          },
+          "death": {
+            "date": "1743",
+            "location": "Waldmohr, Kusel, Rheinland-Pfalz, Germany"
+          },
+          "notableDetails": [
+            "Wife of Johan Gerhardt Fiscus",
+            "Died in Waldmohr, Germany — may not have emigrated to Pennsylvania with husband",
+            "Both she and mother-in-law Mary Magdalena Fisch died in 1743"
+          ]
+        }
+      ]
+    },
+    "line10_thomas": {
+      "lineDescription": "Thomas line (maternal ancestry of Sarah Catherine Shroyer Fiscus, wife of Solomon Adam Fiscus in line9) — traces through the Sharp-Antrim-Shroyer chain back to German Palatinate immigrant John Johannes Thoma Thomas (1685-1720). Connection: Sarah Catherine Shroyer → Martha Keziah Antrim → Mary 'Dolly' Sharp → Rebecca Stokesberry → Susannah Thomas → Evan Thomas → Lewis Thomas → John Johannes Thoma Thomas",
+      "connectionPoint": "Sarah Catherine Shroyer Fiscus (292540977459) is documented in line9_fiscus as the second wife of Solomon Adam Fiscus (Gen 3). Her mother Martha Keziah Antrim connects to the Thomas line through the Sharp-Stokesberry-Thomas chain. This is also the Sharp-Antrim-Fiscus chain referenced for John Howland Mayflower descent.",
+      "generations": [
+        {
+          "gen": 1,
+          "label": "Connection — wife of Solomon Adam Fiscus (line9 Gen 3)",
+          "name": "Sarah Catherine Shroyer Fiscus",
+          "personId": "292540977459",
+          "relationship": "3rd Great-grandmother (also in line9 as Solomon's wife)",
+          "birth": {
+            "date": "14 June 1853",
+            "location": "Iowa City, Wright, Iowa, USA"
+          },
+          "death": {
+            "date": "22 Jan 1908",
+            "location": "Coffeyville, Montgomery County, Kansas, USA"
+          },
+          "burial": {
+            "date": "23 Jan 1908",
+            "location": "Robbins Cemetery, Coffeyville, Montgomery, Kansas, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "Adam Isaac Shroyer",
+              "personId": "292541016335",
+              "birth": "1817",
+              "death": "18 April 1895, Lamar, Ottawa County, Kansas, USA"
+            },
+            "mother": {
+              "name": "Martha Keziah Antrim",
+              "personId": "292541016378",
+              "birth": "26 Jul 1826, Richland, Clinton, Ohio, USA",
+              "death": "9 Dec 1904, Lamar, Ottawa County, Kansas, USA"
+            }
+          },
+          "marriage": {
+            "date": "2 Jul 1876",
+            "location": "Greene County, Iowa, USA",
+            "spouse": "Solomon Adam Fiscus (292540977437)",
+            "note": "Also shown married 1870; formal marriage 1876"
+          },
+          "residences": [
+            "1856 — Washington, Greene, Iowa, USA",
+            "1860 — Washington, Greene, Iowa, USA (Post Office: Rippey)",
+            "1870 — Washington, Greene, Iowa, USA (Post Office: Rippey and Jefferson)",
+            "1880 — Douglas, Audubon, Iowa, USA",
+            "abt 1883",
+            "1885 — Sherman, Ottawa, Kansas, USA",
+            "1900 — Crooked Creek, Boone, Arkansas, USA",
+            "1904 — Coffeyville, Kansas, USA"
+          ],
+          "notableDetails": [
+            "Mother of Matilda 'Tildia' Fiscus (1880-1960) — the connection person in line9",
+            "Named son Aden Antrim Fiscus (1887-1926) after her grandfather Rev Aden James Antrim",
+            "Married Solomon Adam Fiscus who was 36 years her senior",
+            "Migrated from Iowa to Kansas to Arkansas and back to Kansas"
+          ]
+        },
+        {
+          "gen": 2,
+          "label": "Mother of Sarah Catherine Shroyer",
+          "name": "Martha Keziah Antrim",
+          "personId": "292541016378",
+          "relationship": "4th Great-grandmother",
+          "birth": {
+            "date": "26 Jul 1826",
+            "location": "Richland, Clinton, Ohio, USA"
+          },
+          "death": {
+            "date": "9 Dec 1904",
+            "location": "Lamar, Ottawa County, Kansas, USA"
+          },
+          "burial": {
+            "location": "Lamar, Ottawa County, Kansas, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "Rev Aden James Antrim",
+              "personId": "292541016436",
+              "birth": "1785",
+              "death": "7 March 1833, Sabina, Clinton County, Ohio"
+            },
+            "mother": {
+              "name": "Mary 'Dolly' Sharp",
+              "personId": "292541016455",
+              "birth": "20 February 1794, Mason, Kentucky",
+              "death": "27 July 1835, Clinton County, Ohio"
+            }
+          },
+          "marriage": {
+            "date": "24 Mar 1844",
+            "location": "Clinton, Ohio, USA",
+            "spouse": "Adam Isaac Shroyer (292541016335, 1817-1895)"
+          },
+          "residences": [
+            "1850 — Richland, Jay, Indiana, USA",
+            "1860 — Washington, Greene, Iowa, USA (Post Office: Rippey)",
+            "1870 — Washington, Greene, Iowa, USA (Post Office: Rippey)",
+            "1880 — Washington, Greene, Iowa, USA",
+            "1895 — Sherman, Ottawa, Kansas, USA"
+          ],
+          "notableDetails": [
+            "Orphaned by age 9 — father died 1833, mother died 1835",
+            "KEY BRIDGE: Daughter of Rev Aden James Antrim and Mary 'Dolly' Sharp — connecting the Antrim family to the Shroyer/Fiscus line",
+            "Migration: Clinton County Ohio → Jay County Indiana → Greene County Iowa → Ottawa County Kansas",
+            "Lived to age 78"
+          ]
+        },
+        {
+          "gen": 3,
+          "label": "Mother of Martha Keziah Antrim",
+          "name": "Mary 'Dolly' Sharp",
+          "personId": "292541016455",
+          "relationship": "5th Great-grandmother",
+          "birth": {
+            "date": "20 February 1794",
+            "location": "Mason, Kentucky, United States"
+          },
+          "death": {
+            "date": "27 July 1835",
+            "location": "Clinton County, Ohio, United States of America"
+          },
+          "burial": {
+            "location": "Wayne Township, Clinton County, Ohio, United States of America"
+          },
+          "parents": {
+            "father": {
+              "name": "Soloman Sharp",
+              "personId": "292549429534",
+              "birth": "1765",
+              "death": "20 March 1845, Lees Creek, Clinton, Ohio"
+            },
+            "mother": {
+              "name": "Rebecca Stokesberry",
+              "personId": "292549429959",
+              "birth": "16 January 1776",
+              "death": "3 November 1856, Clinton County, Ohio"
+            }
+          },
+          "marriage": {
+            "date": "4 November 1810",
+            "location": "Clinton, Ohio, USA",
+            "spouse": "Rev Aden James Antrim (292541016436, 1785-1833)"
+          },
+          "children": [
+            "Sarah Antrim (1812-1877)",
+            "Thomas Antrim (1813-1875)",
+            "William Antrim (1815-1882)",
+            "Rachel Grove (1816-1895)",
+            "Rhoda Gibbens (1819-1877)",
+            "Josiah Pvt Antrim Civil War veteran (1820-1898)",
+            "Delilah Antrim (1820-1875)",
+            "Jesse Antrim (1823-1835)",
+            "Martha Keziah Antrim (1826-1904) ← OUR LINE",
+            "Mary Shiner (1828-1912)",
+            "Aden Antrim (1830-1917)",
+            "Hanah Jane Moore (1832-1907)"
+          ],
+          "notableDetails": [
+            "Died young at age 41, same day as son Jesse (age 11)",
+            "Married Rev Aden James Antrim — a minister",
+            "12 children in 22 years of marriage",
+            "Father Soloman Sharp was from Mason County, Kentucky"
+          ]
+        },
+        {
+          "gen": 4,
+          "label": "Mother of Mary 'Dolly' Sharp",
+          "name": "Rebecca Stokesberry",
+          "personId": "292549429959",
+          "relationship": "6th Great-grandmother",
+          "birth": {
+            "date": "16 January 1776",
+            "location": "United States of America"
+          },
+          "death": {
+            "date": "3 November 1856",
+            "location": "Clinton County, Ohio, United States of America"
+          },
+          "burial": {
+            "location": "Lees Creek, Clinton County, Ohio, United States of America"
+          },
+          "parents": {
+            "father": {
+              "name": "William Stokesberry",
+              "personId": "292563880765",
+              "birth": "1752",
+              "death": "1797, Baltimore, Maryland"
+            },
+            "mother": {
+              "name": "Susannah Thomas",
+              "personId": "292549444959",
+              "birth": "16 Sep 1751, Bucks County, Pennsylvania",
+              "death": "22 Oct 1810, Lisbon-Center, Columbiana, Ohio"
+            }
+          },
+          "marriage": {
+            "spouse": "Soloman Sharp (292549429534, 1765-1845)",
+            "note": "No marriage date recorded; first child William Sharp born 1790 in Bourbon County, Kentucky"
+          },
+          "children": [
+            "William Sharp (1790-1860)",
+            "Mary 'Dolly' Sharp (1794-1835) ← OUR LINE",
+            "Keziah Sharp (1796-1876)",
+            "John Sharp (1803-1852)",
+            "Elizabeth S. Sharp (1814-1814)",
+            "George W. Sharp (1815-1825)",
+            "Silas Wesley Sharp (1818-1883)"
+          ],
+          "notableDetails": [
+            "Born during American Revolution (January 1776)",
+            "Lived to age 80",
+            "Family migrated from Pennsylvania/Kentucky to Clinton County, Ohio — Quaker country",
+            "Husband Soloman Sharp died 1845 at Lees Creek, Clinton County — a Quaker settlement area"
+          ]
+        },
+        {
+          "gen": 5,
+          "label": "Mother of Rebecca Stokesberry",
+          "name": "Susannah Thomas",
+          "personId": "292549444959",
+          "relationship": "7th Great-grandmother",
+          "birth": {
+            "date": "16 Sep 1751",
+            "location": "Bucks County, Pennsylvania, United States of America"
+          },
+          "death": {
+            "date": "22 Oct 1810",
+            "location": "Lisbon-Center, Columbiana, Ohio, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "Evan Thomas",
+              "personId": "292563879727",
+              "birth": "1733, PA",
+              "death": "1783, Pennsylvania"
+            },
+            "mother": {
+              "name": "Mary Ann Warrenton Thomas",
+              "personId": "292569715888",
+              "birth": "1730",
+              "death": "19 March 1795"
+            }
+          },
+          "marriage": {
+            "date": "13 May 1773",
+            "location": "Pennsylvania, Somerset, Pennsylvania, USA",
+            "spouse": "William Stokesberry (292563880765, 1752-1797)"
+          },
+          "children": [
+            "John James Stokesberry (1772-1839)",
+            "John Stookesberry (1773-1860)",
+            "Susannah Stookesberry (1773-1844)",
+            "Rachel Stokesberry (1774-1831)",
+            "Rebecca Stokesberry (1776-1856) ← OUR LINE",
+            "Elizabeth Stoksbury (1778-)",
+            "William Stokesberry (1778-1841)",
+            "Mary Stoksberry (1781-1851)",
+            "Jacob Stokesberry (-1810)"
+          ],
+          "notableDetails": [
+            "Born in Bucks County, Pennsylvania — Quaker heartland",
+            "Married in Somerset, Pennsylvania",
+            "Husband William Stokesberry died 1797 in Baltimore, Maryland",
+            "Died 1810 in Columbiana, Ohio — early Ohio frontier settlement",
+            "At least 9 children documented"
+          ]
+        },
+        {
+          "gen": 6,
+          "label": "Father of Susannah Thomas",
+          "name": "Evan Thomas",
+          "personId": "292563879727",
+          "relationship": "8th Great-grandfather",
+          "birth": {
+            "date": "1733",
+            "location": "PA"
+          },
+          "death": {
+            "date": "1783",
+            "location": "Pennsylvania, USA"
+          },
+          "probate": {
+            "date": "1784",
+            "location": "Philadelphia, Pennsylvania, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "Lewis Thomas",
+              "personId": "292563879839",
+              "birth": "1713, Virginia",
+              "death": "1763, PA"
+            },
+            "mother": "Not recorded in tree"
+          },
+          "marriage": {
+            "spouse": "Mary Ann Warrenton Thomas (292569715888, 1730-1795)",
+            "note": "No marriage date recorded"
+          },
+          "residences": [
+            "31 Oct 1754 — Philadelphia, Pennsylvania"
+          ],
+          "sources": [
+            "U.S., Quaker Meeting Records, 1681-1935",
+            "Pennsylvania, U.S., Wills and Probate Records, 1683-1993"
+          ],
+          "notableDetails": [
+            "Quaker — documented in U.S. Quaker Meeting Records",
+            "Probate in Philadelphia 1784",
+            "Residence in Philadelphia 1754",
+            "Pennsylvania Quaker family — connects to the White/Quaker Pennsylvania line noted in project context"
+          ]
+        },
+        {
+          "gen": 7,
+          "label": "Father of Evan Thomas",
+          "name": "Lewis Thomas",
+          "personId": "292563879839",
+          "relationship": "9th Great-grandfather",
+          "birth": {
+            "date": "1713",
+            "location": "Virginia, British Colonial America, Virginia, USA"
+          },
+          "death": {
+            "date": "1763",
+            "location": "PA"
+          },
+          "parents": {
+            "father": {
+              "name": "John Johannes Thoma Thomas",
+              "personId": "292563879903",
+              "birth": "20 December 1685, Neuenbürg, Karlsruhe, Duchy of Württemberg",
+              "death": "1720, Virginia"
+            },
+            "mother": {
+              "name": "Anna Marie Blankenbuhler",
+              "personId": "292566729827",
+              "birth": "1687",
+              "death": "28 December 1762, Culpeper, Virginia"
+            }
+          },
+          "notableDetails": [
+            "Born in Virginia — his father died when Lewis was ~7 years old",
+            "Moved from Virginia to Pennsylvania",
+            "Only one child documented: Evan Thomas (1733-1783)",
+            "Minimal source documentation — only Geneanet Community Trees"
+          ]
+        },
+        {
+          "gen": 8,
+          "label": "TARGET — Father of Lewis Thomas — IMMIGRANT ANCESTOR",
+          "name": "John Johannes Thoma Thomas",
+          "personId": "292563879903",
+          "relationship": "10th Great-grandfather",
+          "birth": {
+            "date": "20 December 1685",
+            "location": "Neuenbürg, Karlsruhe, Duchy of Württemberg, Holy Roman Empire, Baden Württemberg, Germany"
+          },
+          "death": {
+            "date": "1720",
+            "location": "Virginia, United States"
+          },
+          "parents": {
+            "father": {
+              "name": "Albrecht (Schlundt) Thomas Thome",
+              "personId": "292564280461",
+              "birth": "1658",
+              "death": "1731"
+            },
+            "mother": {
+              "name": "Anna Barbara Albrecht",
+              "personId": "292564280503",
+              "birth": "1664",
+              "death": "28 Apr 1718, Neuenbürg, Karlsruhe, Duchy of Württemberg"
+            }
+          },
+          "marriage": {
+            "date": "18 November 1711",
+            "location": "Neuenbürg, Karlsruhe, Duchy of Württemberg, Holy Roman Empire",
+            "spouse": "Anna Marie Blankenbuhler (292566729827, 1687-1762)"
+          },
+          "children": [
+            "Hans Wendel Thoma (1712-) — born Neuenbürg, Germany",
+            "Lewis Thomas (1713-1763) ← OUR LINE — born Virginia",
+            "Ursula Thoma (1714-1714) — born and died Neuenbürg, Germany",
+            "Anna Magdalena Thomas (1715-1786) — born Neuenbürg, Germany",
+            "Anna 'Margaret' Thomas (1718-1800) — born Essex/Spotsylvania County, Virginia",
+            "Michael Thomas (1720-1799) — born Virginia"
+          ],
+          "notableDetails": [
+            "GERMAN PALATINATE IMMIGRANT — emigrated from Neuenbürg, Duchy of Württemberg to Virginia",
+            "Married in Germany 1711, first child Hans Wendel born Germany 1712",
+            "Lewis (our ancestor) born Virginia 1713 — family emigrated between April 1712 and 1713",
+            "Part of the massive German Palatinate emigration wave to British colonies (1709-1714)",
+            "Died young (~35) in Virginia, 1720 — leaving wife Anna Marie with 5 surviving children",
+            "Anna Margaret born 1718 in Essex/Spotsylvania County, Virginia — places the family in the Northern Neck/Piedmont region",
+            "Surname evolution: Thoma/Thome → Thomas (Anglicized in Virginia)",
+            "Father Albrecht survived him, dying 1731"
+          ]
+        }
+      ],
+      "germanAncestors_thomas": [
+        {
+          "name": "Albrecht (Schlundt) Thomas Thome",
+          "personId": "292564280461",
+          "relationship": "11th Great-grandfather (father of John Johannes Thoma Thomas)",
+          "birth": {
+            "date": "1658",
+            "location": null
+          },
+          "death": {
+            "date": "1731",
+            "location": null
+          },
+          "notableDetails": [
+            "Father of immigrant John Johannes Thoma Thomas",
+            "Surname Schlundt/Thome — original German family name before Anglicization to Thomas",
+            "Born during the aftermath of the Thirty Years War (1618-1648)",
+            "Survived his son John Johannes by 11 years"
+          ]
+        },
+        {
+          "name": "Anna Barbara Albrecht",
+          "personId": "292564280503",
+          "relationship": "11th Great-grandmother (mother of John Johannes Thoma Thomas)",
+          "birth": {
+            "date": "1664",
+            "location": null
+          },
+          "death": {
+            "date": "28 Apr 1718",
+            "location": "Neuenbürg, Karlsruhe, Duchy of Württemberg, Holy Roman Empire"
+          },
+          "notableDetails": [
+            "Mother of immigrant John Johannes Thoma Thomas",
+            "Died in Neuenbürg, Germany — did not emigrate to Virginia with her son",
+            "Died 1718, two years before her son John Johannes died in Virginia (1720)"
+          ]
+        },
+        {
+          "name": "Anna Marie Blankenbuhler",
+          "personId": "292566729827",
+          "relationship": "10th Great-grandmother (wife of John Johannes Thoma Thomas)",
+          "birth": {
+            "date": "1687",
+            "location": null
+          },
+          "death": {
+            "date": "28 December 1762",
+            "location": "Culpeper, Virginia, USA"
+          },
+          "notableDetails": [
+            "Wife of immigrant John Johannes Thoma Thomas",
+            "Married 18 November 1711 in Neuenbürg, Germany",
+            "Emigrated with husband to Virginia ~1712-1713",
+            "Widowed 1720 at ~age 33 with 5 surviving children",
+            "Lived until age 75 — died in Culpeper, Virginia",
+            "Raised the family alone in colonial Virginia after husband's early death"
+          ]
+        }
+      ]
+    },
+    "line11_howland": {
+      "lineDescription": "Howland line — SECOND CONFIRMED MAYFLOWER DESCENT — traces through the Sharp-Allen-Howland chain from Mary 'Dolly' Sharp (line10 Gen 3) upward through Soloman Sharp's paternal ancestry to Mayflower passenger John Howland (1592-1672/73). Connection runs: Soloman Sharp → John Sharp → (mother) Rebecca Adams Allen → (father) Judah Allen → (mother) Elizabeth Howland → (father) John Howland Jr → (father) John Howland MAYFLOWER PASSENGER",
+      "connectionPoint": "Mary 'Dolly' Sharp (292541016455) is documented in line10_thomas as Gen 3. Her father Soloman Sharp (292549429534) is the starting point for this Howland ascent. The descent runs through the paternal Sharp line's maternal Allen-Howland ancestry in colonial New Jersey.",
+      "generations": [
+        {
+          "gen": 1,
+          "label": "Connection — father of Mary 'Dolly' Sharp (line10 Gen 3)",
+          "name": "Soloman Sharp",
+          "personId": "292549429534",
+          "relationship": "5th Great-grandfather (also in line10 as Mary Dolly Sharp's father)",
+          "birth": {
+            "date": "10 October 1765",
+            "location": "New Jersey, USA"
+          },
+          "death": {
+            "date": "20 March 1845",
+            "location": "Lees Creek, Clinton, Ohio, USA"
+          },
+          "burial": {
+            "location": "Lees Creek, Clinton County, Ohio, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "John Sharp",
+              "personId": "292549587207",
+              "birth": "25 Dec 1727, New Jersey",
+              "death": "1774, Woodbridge, Middlesex, New Jersey"
+            },
+            "mother": {
+              "name": "Zeruiah Paine",
+              "personId": "292549445136",
+              "birth": "1728, Woodbridge, Middlesex, New Jersey",
+              "death": "1766, Woodbridge, Middlesex, New Jersey"
+            }
+          },
+          "marriages": [
+            {
+              "spouse": "Rachel Masters (1765-1812)",
+              "note": "First wife; died Clinton, Ohio 1812"
+            },
+            {
+              "spouse": "Rebecca Stokesberry (292549429959, 1776-1856)",
+              "note": "Second wife — documented in line10_thomas Gen 4"
+            }
+          ],
+          "residences": [
+            "1800 — Mercer, Kentucky"
+          ],
+          "notableDetails": [
+            "Born in New Jersey, orphaned young — father died 1774, mother died 1766",
+            "Migrated from New Jersey to Kentucky (Bourbon/Mason/Mercer counties) to Clinton County, Ohio",
+            "Settled in Lees Creek, Clinton County — a Quaker settlement area",
+            "Father of Mary 'Dolly' Sharp (line10 Gen 3) — the bridge to the Antrim-Shroyer-Fiscus chain",
+            "Lived to age 79"
+          ]
+        },
+        {
+          "gen": 2,
+          "label": "Father of Soloman Sharp",
+          "name": "John Sharp",
+          "personId": "292549587207",
+          "relationship": "6th Great-grandfather",
+          "birth": {
+            "date": "25 Dec 1727",
+            "location": "New Jersey, USA"
+          },
+          "death": {
+            "date": "1774",
+            "location": "Woodbridge, Middlesex, New Jersey, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "William Sharp",
+              "personId": "292551190144",
+              "birth": "1696, Burlington, New Jersey",
+              "death": "April 1749, Woodbridge, Middlesex, New Jersey"
+            },
+            "mother": {
+              "name": "Rebecca Adams Allen",
+              "personId": "292551189863",
+              "birth": "19 Nov 1705, Chester (Moorestown), Burlington, New Jersey",
+              "death": "17 October 1781, Burlington, New Jersey"
+            }
+          },
+          "marriage": {
+            "spouse": "Zeruiah Paine (292549445136, 1728-1766)",
+            "note": "Both from Woodbridge, Middlesex, New Jersey"
+          },
+          "notableDetails": [
+            "Born Christmas Day 1727 in New Jersey",
+            "Woodbridge, Middlesex County — colonial New Jersey Quaker/dissenter community",
+            "Father William Sharp died when John was 21",
+            "Wife Zeruiah Paine died when their son Soloman was only 1 year old",
+            "Siblings include Allen Sharp (named after mother's maiden name)"
+          ]
+        },
+        {
+          "gen": 3,
+          "label": "Mother of John Sharp — KEY HOWLAND DESCENT LINK",
+          "name": "Rebecca Adams Allen",
+          "personId": "292551189863",
+          "relationship": "7th Great-grandmother",
+          "birth": {
+            "date": "19 Nov 1705",
+            "location": "Chester (Moorestown), Burlington, New Jersey, USA"
+          },
+          "death": {
+            "date": "17 October 1781",
+            "location": "Burlington, New Jersey, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "Judah Allen",
+              "personId": "292551190142",
+              "birth": "17 October 1675, Sandwich, Barnstable, Massachusetts",
+              "death": "20 July 1731, Eversham, Burlington, New Jersey"
+            },
+            "mother": {
+              "name": "Deborah Adams",
+              "personId": "292551190143",
+              "birth": "7 March 1678, Flushing, Queens, New York",
+              "death": "22 May 1752, Shrewsbury, Monmouth, New Jersey"
+            }
+          },
+          "marriage": {
+            "date": "12 May 1722",
+            "location": "Shrewsbury, Monmouth, New Jersey, USA",
+            "spouse": "William Sharp (292551190144, 1696-1749)",
+            "note": "Also shown married 4 Jan 1726"
+          },
+          "notableDetails": [
+            "Born in Chester (now Moorestown), Burlington County, New Jersey",
+            "Carries the 'Adams' name from her mother Deborah Adams — connecting to Plymouth Colony Adams family",
+            "Married William Sharp in Shrewsbury, NJ — the same town where her grandmother Elizabeth Howland died",
+            "Lived to age 75",
+            "Her name 'Rebecca Adams Allen' preserves both the Adams and Allen family names"
+          ]
+        },
+        {
+          "gen": 4,
+          "label": "Father of Rebecca Adams Allen",
+          "name": "Judah Allen",
+          "personId": "292551190142",
+          "relationship": "8th Great-grandfather",
+          "birth": {
+            "date": "17 October 1675",
+            "location": "Sandwich, Barnstable, Massachusetts, USA"
+          },
+          "death": {
+            "date": "20 July 1731",
+            "location": "Eversham, Burlington, New Jersey, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "Jedediah Allen",
+              "personId": "292548457869",
+              "birth": "1646",
+              "death": "21 January 1711, Shrewsbury, Monmouth, New Jersey"
+            },
+            "mother": {
+              "name": "Elizabeth Howland",
+              "personId": "292548457870",
+              "birth": "17 May 1647, Duxbury, Plymouth Colony, Massachusetts",
+              "death": "15 September 1711, Shrewsbury, Monmouth, New Jersey"
+            }
+          },
+          "notableDetails": [
+            "Born in Sandwich, Barnstable County, Massachusetts — Cape Cod",
+            "Migrated from Massachusetts to Burlington County, New Jersey",
+            "Son of Elizabeth Howland — granddaughter of Mayflower passenger John Howland",
+            "Died in Eversham (now Evesham), Burlington County, NJ"
+          ]
+        },
+        {
+          "gen": 5,
+          "label": "Mother of Judah Allen — HOWLAND GRANDDAUGHTER",
+          "name": "Elizabeth Howland",
+          "personId": "292548457870",
+          "relationship": "9th Great-grandmother",
+          "birth": {
+            "date": "17 May 1647",
+            "location": "Duxbury, Plymouth Colony, Massachusetts, USA"
+          },
+          "death": {
+            "date": "15 September 1711",
+            "location": "Shrewsbury, Monmouth, New Jersey, USA"
+          },
+          "burial": {
+            "location": "Shrewsbury, Monmouth County, New Jersey, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "John Howland Jr",
+              "personId": "292747813455",
+              "birth": "24 April 1627, Plymouth, Massachusetts",
+              "death": "1 January 1704, Barnstable, Massachusetts"
+            },
+            "mother": {
+              "name": "Mary Lee Howland",
+              "personId": "292747813456",
+              "birth": "1630",
+              "death": "6 May 1693, Barnstable, Massachusetts"
+            }
+          },
+          "marriage": {
+            "date": "1669",
+            "spouse": "Jedediah Allen (292548457869, 1646-1711)"
+          },
+          "children": [
+            "Judah Allen (1675-1731) ← OUR LINE",
+            "Henry Benjamin Allen (1678-1748)",
+            "Ralph Allen (1678-1718)",
+            "Mary Allen Smith (1681-1723)",
+            "Jonathan Allen (1689-1748)"
+          ],
+          "sources": [
+            "Colonial Families of the USA, 1607-1775",
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "Mayflower Deeds and Probates, 1600-1850"
+          ],
+          "notableDetails": [
+            "GRANDDAUGHTER of Mayflower passenger John Howland",
+            "Born in Duxbury, Plymouth Colony — near the original Plymouth settlement",
+            "Eldest documented child of John Howland Jr",
+            "Migrated from Plymouth Colony (Massachusetts) to Shrewsbury (New Jersey) with husband Jedediah Allen",
+            "Both she and husband Jedediah died in Shrewsbury, NJ in 1711 — she survived him by 8 months",
+            "Her granddaughter Rebecca Adams Allen married into the Sharp family in the same town of Shrewsbury"
+          ]
+        },
+        {
+          "gen": 6,
+          "label": "Father of Elizabeth Howland — SON of Mayflower passenger",
+          "name": "John Howland Jr",
+          "personId": "292747813455",
+          "relationship": "10th Great-grandfather",
+          "birth": {
+            "date": "24 April 1627",
+            "location": "Plymouth, Plymouth County, Massachusetts, USA"
+          },
+          "death": {
+            "date": "1 January 1704",
+            "location": "Barnstable, Barnstable County, Massachusetts, USA"
+          },
+          "burial": {
+            "location": "Plymouth, Plymouth County, Massachusetts, USA"
+          },
+          "parents": {
+            "father": {
+              "name": "John Howland",
+              "personId": "292747973253",
+              "birth": "1592, Fenstanton, Huntingdonshire, Cambridgeshire, England",
+              "death": "Abt 23 Feb 1672/1673, Rocky Nook, Kingston, Massachusetts"
+            },
+            "mother": {
+              "name": "Elizabeth Tilley",
+              "personId": "292747973254",
+              "birth": "1607",
+              "death": "21 December 1686, Swansea, Bristol County, Massachusetts"
+            }
+          },
+          "marriage": {
+            "date": "26 Oct 1651",
+            "spouse": "Mary Lee Howland (292747813456, 1630-1693)"
+          },
+          "children": [
+            "Elizabeth Howland (1647-1711) ← OUR LINE",
+            "Mary Howland (1652-1711)",
+            "Isaac Howland (1659-1724)",
+            "Hannah Howland (1661-1711)",
+            "Mercy Howland (1663-1706)",
+            "Lydia Howland (1665-1717)",
+            "Experience Howland (1668-)",
+            "Anne Howland (1670-1741)",
+            "Shobal Howland (1672-1737)",
+            "John Howland III (1674-1738)"
+          ],
+          "sources": [
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "Mayflower Deeds and Probates, 1600-1850",
+            "Alabama, U.S., Surname Files Expanded, 1702-1981"
+          ],
+          "notableDetails": [
+            "FIRST GENERATION born in Plymouth Colony to Mayflower passenger John Howland",
+            "Born just 7 years after the Mayflower landing (1620)",
+            "Eldest son of John Howland and Elizabeth Tilley",
+            "Lived in Barnstable, Cape Cod — buried in Plymouth",
+            "10 documented children, including Elizabeth who migrated to New Jersey",
+            "Lived to age 76"
+          ]
+        },
+        {
+          "gen": 7,
+          "label": "TARGET — MAYFLOWER PASSENGER — Father of John Howland Jr",
+          "name": "John Howland",
+          "personId": "292747973253",
+          "relationship": "11th Great-grandfather",
+          "birth": {
+            "date": "1592",
+            "location": "Fenstanton, Huntingdonshire District, Cambridgeshire, England"
+          },
+          "death": {
+            "date": "Abt 23 Feb 1672/1673",
+            "location": "Rocky Nook, Kingston, Massachusetts, USA"
+          },
+          "burial": {
+            "location": "Plymouth, Plymouth County, Massachusetts, USA"
+          },
+          "parents": {
+            "mother": {
+              "name": "Margaret Howland",
+              "note": "Listed as 'Potential mother' in tree — no personId or dates"
+            }
+          },
+          "marriage": {
+            "date": "1623",
+            "spouse": "Elizabeth Tilley (292747973254, 1607-1686)"
+          },
+          "children": [
+            "John Howland Jr (1627-1704) ← OUR LINE",
+            "Desire Howland Gorham (1627-1683)",
+            "Hope Howland Chipman (1629-1683)",
+            "Elizabeth Dickinson (1631-1692)",
+            "Lydia Brown (1633-1711)",
+            "Hannah Bosworth (1637-1705)",
+            "Joseph Howland (1640-1704)",
+            "Jabez Howland (1644-1712)",
+            "Ruth Cushman (1646-1679)",
+            "Isaac Howland (1649-1723)"
+          ],
+          "residence": "Plymouth, Plymouth Colony, Massachusetts, USA",
+          "sources": [
+            "Colonial Families of the USA, 1607-1775",
+            "Mayflower Births and Deaths, Vol. 1 and 2",
+            "Mayflower Deeds and Probates, 1600-1850",
+            "Pennsylvania, U.S., Society of Mayflower Descendants Applications, 1911-1929",
+            "Rhode Island, U.S., Vital Extracts, 1636-1899"
+          ],
+          "notableDetails": [
+            "MAYFLOWER PASSENGER — arrived Plymouth Colony 1620",
+            "SECOND CONFIRMED MAYFLOWER LINE for Darrell Testerman (first is Edward Doty Sr in line5_doty)",
+            "Famous incident: fell overboard during the Mayflower crossing and was rescued by grabbing a halyard",
+            "Married Elizabeth Tilley, also a Mayflower passenger (daughter of John Tilley)",
+            "10 documented children — became one of the most prolific Mayflower families",
+            "Lived to approximately age 80 — one of the longest-lived Mayflower passengers",
+            "Prominent Plymouth Colony citizen — served as Assistant to the Governor",
+            "Wife Elizabeth Tilley was orphaned on the Mayflower voyage (both parents died first winter)",
+            "Buried in Plymouth — the colony he helped found",
+            "Descent confirmed through: Howland → Howland Jr → Elizabeth Howland (m. Allen, NJ) → Judah Allen → Rebecca Adams Allen (m. Sharp) → John Sharp → Soloman Sharp → Mary 'Dolly' Sharp → Martha Keziah Antrim → Sarah Catherine Shroyer → Matilda Fiscus → Darrell's line"
+          ]
+        }
+      ],
+      "additionalAncestors_howland": [
+        {
+          "name": "Elizabeth Tilley",
+          "personId": "292747973254",
+          "relationship": "11th Great-grandmother (wife of John Howland, ALSO a Mayflower passenger)",
+          "birth": {
+            "date": "1607",
+            "location": null
+          },
+          "death": {
+            "date": "21 December 1686",
+            "location": "Swansea, Bristol County, Massachusetts, USA"
+          },
+          "notableDetails": [
+            "ALSO A MAYFLOWER PASSENGER — makes both spouses Mayflower arrivals",
+            "Daughter of John Tilley, also a Mayflower passenger",
+            "Orphaned during the first winter at Plymouth — both parents died",
+            "Married John Howland ~1623",
+            "Lived to approximately age 79",
+            "Died in Swansea, Bristol County, Massachusetts"
+          ]
+        },
+        {
+          "name": "Mary Lee Howland",
+          "personId": "292747813456",
+          "relationship": "10th Great-grandmother (wife of John Howland Jr)",
+          "birth": {
+            "date": "1630",
+            "location": null
+          },
+          "death": {
+            "date": "6 May 1693",
+            "location": "Barnstable, Barnstable County, Massachusetts, USA"
+          },
+          "notableDetails": [
+            "Wife of John Howland Jr",
+            "Also known as 'Mary Lee Howland'",
+            "Married 26 Oct 1651",
+            "Mother of Elizabeth Howland who migrated to New Jersey"
+          ]
+        },
+        {
+          "name": "Jedediah Allen",
+          "personId": "292548457869",
+          "relationship": "9th Great-grandfather (husband of Elizabeth Howland)",
+          "birth": {
+            "date": "1646",
+            "location": null
+          },
+          "death": {
+            "date": "21 January 1711",
+            "location": "Shrewsbury, Monmouth, New Jersey, USA"
+          },
+          "notableDetails": [
+            "Married Elizabeth Howland 1669",
+            "Migrated from Massachusetts to Shrewsbury, New Jersey",
+            "Died in Shrewsbury, NJ — establishing the Allen family in colonial New Jersey",
+            "Father of Judah Allen who continued the New Jersey line"
+          ]
+        },
+        {
+          "name": "Deborah Adams",
+          "personId": "292551190143",
+          "relationship": "8th Great-grandmother (wife of Judah Allen, mother of Rebecca Adams Allen)",
+          "birth": {
+            "date": "7 March 1678",
+            "location": "Flushing, Queens, New York, USA"
+          },
+          "death": {
+            "date": "22 May 1752",
+            "location": "Shrewsbury, Monmouth, New Jersey, USA"
+          },
+          "parents": {
+            "father": "John Adams (292564243547, 1627-1703, Plymouth Colony — son of Eleanor Winslow)",
+            "mother": "Elizabeth Russell (292564069534, 1643-1712, Plymouth Colony)"
+          },
+          "notableDetails": [
+            "Father John Adams born Plymouth Colony 1627 — contemporary of John Howland Jr",
+            "Mother Eleanor Winslow (1598-1681) married Kenelm Winslow, brother of Mayflower passenger Edward Winslow",
+            "ADDITIONAL MAYFLOWER CONNECTION through the Winslow family",
+            "Father's half-brother Joseph Adams (1667-1750) died in Marshfield, Plymouth County — Plymouth Colony heartland",
+            "Father John Adams buried in Marshfield despite dying in New Jersey — maintained Plymouth Colony ties"
+          ]
+        },
+        {
+          "name": "William Sharp",
+          "personId": "292551190144",
+          "relationship": "7th Great-grandfather (husband of Rebecca Adams Allen)",
+          "birth": {
+            "date": "1696",
+            "location": "Burlington, New Jersey, USA"
+          },
+          "death": {
+            "date": "April 1749",
+            "location": "Woodbridge, Middlesex, New Jersey, USA"
+          },
+          "baptism": {
+            "date": "29 Jun 1701",
+            "location": "Glasgow, Sussex, England"
+          },
+          "parents": {
+            "father": "William Sharp (292566729291, 1675-)",
+            "mother": "Elizabeth Paine Sharp (292566729292, 1675-)"
+          },
+          "notableDetails": [
+            "Born Burlington, NJ — married Rebecca Adams Allen in Shrewsbury, NJ",
+            "Baptized in Sussex, England — family had transatlantic connections",
+            "Father also named William Sharp; mother's maiden name was Paine"
+          ]
+        },
+        {
+          "name": "Zeruiah Paine",
+          "personId": "292549445136",
+          "relationship": "6th Great-grandmother (wife of John Sharp)",
+          "birth": {
+            "date": "1728",
+            "location": "Woodbridge, Middlesex, New Jersey"
+          },
+          "death": {
+            "date": "1766",
+            "location": "Woodbridge, Middlesex, New Jersey"
+          },
+          "parents": {
+            "father": "Peter Paine (292549586339, 1685-1756, Woodbridge NJ)",
+            "mother": "Mary Perrine Edbert (292550211774, 1704-1756)"
+          },
+          "notableDetails": [
+            "Died when son Soloman Sharp was only 1 year old",
+            "Paine surname — possible connection to other colonial Paine families"
+          ]
+        }
+      ]
+    },
+    "line12_mcadoo": {
+      "lineName": "McAdoo Line",
+      "lineDescription": "Traces the McAdoo family from Nancy Kendall McAdoo Poynor (wife of Rev. David Leroy Poynor Sr, line4) back to Scots-Irish immigrant William James McAdoo (Abt. 1680, Ulster, Armagh, Ireland). The McAdoo family migrated from Ulster Ireland to colonial North Carolina (Guilford County) and later spread to Virginia, Tennessee, and Illinois. Connection point: Nancy married Rev. David Leroy Poynor Sr — their son Adolphus Eugene 'Dolph' Poynor married Matilda 'Tildia' Fiscus (line9).",
+      "connectionToTree": {
+        "connectsToLine": "line4 (Poynor/Fiscus maternal grandmother's lines)",
+        "connectionPerson": "Rev. David Leroy Poynor Sr",
+        "connectionPersonId": "292615014816",
+        "relationship": "Nancy Kendall McAdoo married Rev. David Leroy Poynor Sr — she is the mother of Adolphus Eugene 'Dolph' Poynor (line4 fiscus_side Gen 1)"
+      },
+      "generations": [
+        {
+          "generation": 1,
+          "personId": "292615014810",
+          "name": "Nancy Kendall McAdoo Poynor",
+          "relationship": "4th Great-grandmother (connection to Poynor line4)",
+          "birth": {
+            "date": "1832",
+            "location": "McNairy, Henry, Tennessee"
+          },
+          "death": {
+            "date": "February 1880",
+            "location": "Carbondale, Jackson, Illinois"
+          },
+          "parents": {
+            "father": "Joseph Samuel McAdoo (292621966798, 1805-1865)",
+            "mother": "Mary Celia Palmer (292615951022, 1810-1885)"
+          },
+          "spouse": {
+            "name": "Rev. David Leroy Poynor Sr",
+            "personId": "292615014816",
+            "birth": "1820",
+            "death": "1903"
+          },
+          "notableDetails": [
+            "Married Rev. David Leroy Poynor Sr — Free Will Baptist minister",
+            "New York Irish Immigrant Arrival Records list arrival 15 Aug 1849, New York",
+            "Mother of Adolphus Eugene 'Dolph' Poynor (1877-1958)",
+            "Died in Carbondale, Illinois — family had migrated from Tennessee"
+          ],
+          "sources": [
+            "New York Irish Immigrant Arrival Records"
+          ]
+        },
+        {
+          "generation": 2,
+          "personId": "292621966798",
+          "name": "Joseph Samuel McAdoo",
+          "relationship": "5th Great-grandfather",
+          "birth": {
+            "date": "30 April 1805",
+            "location": "Guilford, North Carolina"
+          },
+          "death": {
+            "date": "26 July 1865",
+            "location": "Franklin, Illinois"
+          },
+          "burial": {
+            "location": "Madison County, Tennessee"
+          },
+          "parents": {
+            "father": "William McAdoo (292621999941, 1767-1838)",
+            "mother": "Elizabeth Evans (292621999949, 1768-1804)"
+          },
+          "spouse": {
+            "name": "Mary Celia Palmer",
+            "personId": "292615951022",
+            "birth": "1810, Weakley County, Tennessee",
+            "death": "1885, Franklin County, Illinois"
+          },
+          "spouse2": {
+            "name": "Elizabeth Donnell McAdoo",
+            "birth": "1813",
+            "death": "1889"
+          },
+          "notableDetails": [
+            "Farmer — resided Henry County TN (1836, 1840), District 16 Madison TN (1850), District 13 Dukedom Weakley TN (1860)",
+            "Civil War soldier per Tennessee military records",
+            "Three children died in 1862 during the Civil War",
+            "Mother Elizabeth Evans died 1804 when Joseph was an infant — raised without mother",
+            "Buried in Madison County TN though died in Franklin IL — body may have been returned to family land"
+          ],
+          "sources": [
+            "1850 United States Federal Census",
+            "1860 United States Federal Census",
+            "Tennessee Civil War records"
+          ]
+        },
+        {
+          "generation": 3,
+          "personId": "292621999941",
+          "name": "William McAdoo",
+          "relationship": "6th Great-grandfather",
+          "birth": {
+            "date": "1767",
+            "location": "Guilford County, North Carolina, USA"
+          },
+          "death": {
+            "date": "January 1838",
+            "location": "Washington, Rappahannock County, Virginia"
+          },
+          "burial": {
+            "location": "Washington, Rappahannock County, Virginia"
+          },
+          "parents": {
+            "father": "John McAdoo (292622000667, 1732-1781)",
+            "mother": "Mary Ellen Nelson (292622000676, 1736-1774)"
+          },
+          "spouse": {
+            "name": "Elizabeth Evans",
+            "personId": "292621999949",
+            "birth": "1768, Frederick County, Virginia",
+            "death": "1804, Washington, Rappahannock, Virginia",
+            "marriage": "1 Jun 1790, Washington County, Virginia"
+          },
+          "notableDetails": [
+            "Born in Guilford County NC — Scots-Irish settlement area in the Carolina Piedmont backcountry",
+            "Mother died when he was 7, father died when he was 14 — orphaned by age 14",
+            "Father John McAdoo died 15 Oct 1781 — during the Revolutionary War (Battle of Guilford Court House was March 1781 in same county)",
+            "Married Elizabeth Evans 1 Jun 1790 in Washington County, Virginia",
+            "1790 Federal Census: Iredell, North Carolina",
+            "Died and buried in Washington/Rappahannock County, Virginia — returned to Virginia from North Carolina",
+            "Children include Evans McADOO (1787), William McADOO (1790), Samuel McADOO (1805), Joseph Samuel McAdoo (1805), Ann McADOO (1807), Alfred James McADOO (1810), James B McADOO (1812)"
+          ],
+          "sources": [
+            "1790 United States Federal Census",
+            "North Carolina and Tennessee, U.S., Early Land Records, 1753-1931",
+            "Tennessee, U.S., Early Tax List Records, 1783-1895",
+            "U.S. and International Marriage Records, 1560-1900",
+            "U.S., Find a Grave Index, 1600s-Current",
+            "Virginia, U.S., Compiled Marriages, 1660-1800",
+            "Virginia, U.S., Select Marriages, 1785-1940"
+          ]
+        },
+        {
+          "generation": 4,
+          "personId": "292622000667",
+          "name": "John McAdoo",
+          "relationship": "7th Great-grandfather",
+          "birth": {
+            "date": "1732",
+            "location": "Ulster, Armagh, Northern Ireland"
+          },
+          "death": {
+            "date": "15 October 1781",
+            "location": "Guilford, North Carolina, United States"
+          },
+          "parents": {
+            "father": "William James McAdoo (292659912563, Abt. 1680-1771)",
+            "mother": "Nancy C Hogshead (292659912593, 1693-1756)"
+          },
+          "spouse": {
+            "name": "Mary Ellen Nelson",
+            "personId": "292622000676",
+            "birth": "1736, Guilford, North Carolina",
+            "death": "12 September 1774, Guilford County, North Carolina"
+          },
+          "notableDetails": [
+            "Born in Ulster, Armagh, Northern Ireland — IMMIGRANT (Scots-Irish)",
+            "Died 15 Oct 1781 in Guilford, NC — seven months after the Battle of Guilford Court House (15 March 1781) in the same county",
+            "Part of the massive Scots-Irish migration from Ulster to the Carolina Piedmont backcountry in the 1740s-1760s",
+            "Wife Mary Ellen Nelson died 1774, leaving son William an orphan at age 7",
+            "Only known child: William McAdoo (1767-1838)",
+            "Direct son of William James McAdoo — the immigrant patriarch who came from Ulster to America"
+          ]
+        },
+        {
+          "generation": 5,
+          "personId": "292659912563",
+          "name": "William James McAdoo",
+          "relationship": "8th Great-grandfather — TARGET ANCESTOR — IMMIGRANT",
+          "birth": {
+            "date": "Abt. 1680",
+            "location": "Ulster, Armagh, Ireland"
+          },
+          "death": {
+            "date": "1771",
+            "location": "Gibson, Gibson, Tennessee, USA"
+          },
+          "parents": {
+            "father": "James McADOO (292717505686, 1655-1711, Ulster, Ireland → Manorhamilton, Leitrim, Ireland)",
+            "mother": "Ellen Nelson (Potential mother)"
+          },
+          "spouse": {
+            "name": "Nancy C Hogshead",
+            "personId": "292659912593",
+            "birth": "1693, Ireland",
+            "death": "1756, Gibson, Tennessee"
+          },
+          "notableDetails": [
+            "IMMIGRANT ANCESTOR — Born in Ulster Province, Armagh, Ireland",
+            "Scots-Irish (Ulster Scots) origin — part of the Scottish Presbyterian communities settled in northern Ireland during the Plantation of Ulster",
+            "Emigrated from Ireland to colonial America — part of the great Scots-Irish migration of the early-to-mid 18th century",
+            "Died 1771 in Gibson, Tennessee at approximately age 91 — remarkably long life for the era",
+            "Father James McADOO (1655-1711) from Ulster, died in Manorhamilton, County Leitrim, Connacht Province — indicating the family had roots in both Ulster and Connacht",
+            "Sons include James McADOO (1708-1802, Northern Ireland → Guilford NC) and John McAdoo (1732-1781, Ulster → Guilford NC)",
+            "The McAdoo surname derives from Irish Mac Conduibh — 'son of the black hound'",
+            "William James McAdoo's descendants include President Woodrow Wilson's son-in-law William Gibbs McAdoo, U.S. Secretary of the Treasury (1913-1918)"
+          ]
+        }
+      ],
+      "additionalAncestors_mcadoo": [
+        {
+          "personId": "292717505686",
+          "name": "James McADOO",
+          "relationship": "9th Great-grandfather (father of William James McAdoo)",
+          "birth": {
+            "date": "1655",
+            "location": "Ulster, Ulster, Ireland"
+          },
+          "death": {
+            "date": "1711",
+            "location": "Manorhamilton, Leitrim, Connaught, Ireland"
+          },
+          "notableDetails": [
+            "Earliest known McAdoo ancestor in the tree",
+            "Born in Ulster Province, died in Manorhamilton, County Leitrim — different Irish province (Connacht vs Ulster)",
+            "Manorhamilton was a Plantation town founded by Sir Frederick Hamilton in 1638 — Scottish settler connections",
+            "His death in Leitrim suggests the family moved between Ulster and Connacht, possibly related to the Williamite War (1689-1691) disruptions in Ireland"
+          ]
+        },
+        {
+          "personId": "292659912593",
+          "name": "Nancy C Hogshead",
+          "relationship": "8th Great-grandmother (wife of William James McAdoo)",
+          "birth": {
+            "date": "1693",
+            "location": "Ireland"
+          },
+          "death": {
+            "date": "1756",
+            "location": "Gibson, Gibson, Tennessee, USA"
+          },
+          "notableDetails": [
+            "Irish origin — married William James McAdoo",
+            "Hogshead surname — English/Scots origin, unusual in Irish context, suggests English/Scots settler family in Ireland",
+            "Died in Gibson, Tennessee — same location as husband William James"
+          ]
+        },
+        {
+          "personId": "292622000676",
+          "name": "Mary Ellen Nelson",
+          "relationship": "7th Great-grandmother (wife of John McAdoo)",
+          "birth": {
+            "date": "1736",
+            "location": "Guilford, North Carolina, USA"
+          },
+          "death": {
+            "date": "12 September 1774",
+            "location": "Guilford County, North Carolina, USA"
+          },
+          "notableDetails": [
+            "Born in Guilford, NC — likely second-generation American from Scots-Irish family",
+            "Died 1774, seven years before husband John McAdoo",
+            "Her son William McAdoo was only 7 when she died"
+          ]
+        },
+        {
+          "personId": "292621999949",
+          "name": "Elizabeth Evans",
+          "relationship": "6th Great-grandmother (wife of William McAdoo 1767)",
+          "birth": {
+            "date": "1768",
+            "location": "Frederick County, Virginia, USA"
+          },
+          "death": {
+            "date": "1804",
+            "location": "Washington, Rappahannock, Virginia, USA"
+          },
+          "notableDetails": [
+            "Born in Frederick County, Virginia — Shenandoah Valley Scots-Irish settlement area",
+            "Married William McAdoo 1 Jun 1790 in Washington County, Virginia",
+            "Died 1804, leaving son Joseph Samuel as an infant (born April 1805 — she may have died in or near childbirth)"
+          ]
+        },
+        {
+          "personId": "292615951022",
+          "name": "Mary Celia Palmer",
+          "relationship": "5th Great-grandmother (wife of Joseph Samuel McAdoo)",
+          "birth": {
+            "date": "1810",
+            "location": "Weakley County, Tennessee, United States of America"
+          },
+          "death": {
+            "date": "1885",
+            "location": "Franklin County, Illinois, USA"
+          },
+          "notableDetails": [
+            "Born in Weakley County, Tennessee — frontier Tennessee",
+            "Mother of Nancy Kendall McAdoo Poynor (connection to Poynor line)",
+            "Survived husband Joseph Samuel by 20 years — he died 1865 during Civil War era",
+            "Died in Franklin County, Illinois — family had migrated from Tennessee to Illinois"
+          ]
+        },
+        {
+          "personId": "292717506962",
+          "name": "James McADOO",
+          "relationship": "7th Great-uncle (brother of John McAdoo, son of William James McAdoo)",
+          "birth": {
+            "date": "1708",
+            "location": "Northern Ireland, Northern Ireland, United Kingdom"
+          },
+          "death": {
+            "date": "December 1802",
+            "location": "Guilford, North Carolina, USA"
+          },
+          "notableDetails": [
+            "Elder son of William James McAdoo",
+            "Born in Northern Ireland, died in Guilford NC — same settlement as brother John",
+            "Lived to approximately age 94 — remarkably long life, like his father",
+            "Brother of John McAdoo (1732-1781), who is the direct ancestor"
+          ]
+        }
+      ]
+    },
+    "metadata": {
+    "extractionNotes": "Twelve lines extracted from Ancestry.com Tree ID 193776865. Data organized by generation with notable details including military service, migrations, and historical records sources. Doty line added 2026-03-31 tracing back to Mayflower passenger Edward Doty Sr (1598-1655). Tipton line added 2026-03-31 tracing back to immigrant Edward Tipton (1617-1688, ship 'Friendship' 1668). Ormand line added 2026-03-31 tracing back to James Ormand Sr (1669-1766, Dorset England immigrant). Harrison line added 2026-03-31 tracing back to Colonel Burr Harrison (1637-1706, Westminster London immigrant). Fiscus line added 2026-03-31 tracing back to Johan Gerhardt Fiscus (1683-1717, Alsace Germany) via Matilda Fiscus connection to Poynor line (line4). Thomas line added 2026-04-01 tracing back to German Palatinate immigrant John Johannes Thoma Thomas (1685-1720, Neuenbürg, Württemberg) via the Sharp-Antrim-Shroyer chain connecting to Sarah Catherine Shroyer Fiscus (line9). Howland line added 2026-04-01 — SECOND CONFIRMED MAYFLOWER DESCENT — tracing back to Mayflower passenger John Howland (1592-1672/73, Fenstanton England) via the Sharp-Allen-Howland chain. Key link: Elizabeth Howland (granddaughter of Mayflower passenger) married Jedediah Allen and migrated from Plymouth Colony to Shrewsbury NJ, establishing the Allen family that married into the Sharp line. McAdoo line added 2026-04-01 tracing back to Scots-Irish immigrant William James McAdoo (Abt. 1680, Ulster, Armagh, Ireland → 1771 Gibson, Tennessee) via the Poynor-McAdoo chain. Nancy Kendall McAdoo married Rev. David Leroy Poynor Sr (line4). Chain: Nancy → Joseph Samuel McAdoo → William McAdoo → John McAdoo (1732, Ulster immigrant) → William James McAdoo (1680, Ulster patriarch). Father James McADOO (1655-1711) extends to earliest known McAdoo ancestor.",
+    "linesSummary": {
+      "line1": "Testerman paternal line - traces to Johann Thomas Stephen Testerman Sr (b. 1753 Wittenberg, Germany, d. 1820 Ashe County, NC) - suspected Hessian soldier",
+      "line2": "Allen/Langston paternal grandmother's lines - Allen side traces to Robert Allen (1675 Virginia). Langston side now traces to immigrant John Jesse Langston I (1620 Cheshire, England → 1694 New Kent, VA). Colonial Soldiers (Capt James Bennett), SAR-documented Revolution service (John Jesse 1710), Mexican War (James Jesse Copeland), Civil War (John M). Migration: Cheshire England → Virginia → NC → SC → GA → AL → MS → AR → Indian Territory → Oklahoma",
+      "line3": "Gilbert maternal grandfather's line - Civil War era with documented slaveholder records (Cary Gilbert Sr and Thomas Henry Gilbert), migration from South Carolina to Texas to Oklahoma",
+      "line4": "Poynor/Fiscus maternal grandmother's lines - Rev. David Leroy Poynor Sr (minister/farmer) with westward migration from North Carolina to Oklahoma, town of Poynor, Missouri named for family",
+      "line5": "Doty line (paternal great-grandmother Leona Melvina Doty) - MAYFLOWER DESCENT confirmed through Edward Doty Sr (1598-1655), Civil War service (Tisdale Gilbert Doty, Union/NY), Revolutionary War service (John Doty Doten), migration England → Plymouth → Massachusetts → New York → Texas → Oklahoma",
+      "line6": "Tipton line (paternal 2nd great-grandmother Louisa Tipton, mother of James Ambrose Testerman) - traces to immigrant Edward Tipton (1617-1688) who arrived Maryland on ship 'Friendship' 1668. Revolutionary War service (Col. William R. 'Fighting Billy' Tipton), War of 1812 (Jacob T Tipton), Civil War Confederate (John Jacob 'Jackson' Tipton). Migration: Shropshire England → Anne Arundel MD → Shenandoah Valley VA → Blount Co TN (Cades Cove) → Newton Co MO",
+      "line7": "Ormand/Orman line (wife of William David Langston, line2 langston_side Gen 3) - Elizabeth Lee Orman (1856-1931) connects through marriage to Langston line. Traces to James Ormand Sr (1669-1766, Giles, Dorset, England immigrant). Cherokee heritage through Nancy Caroline Worthen (Full Cherokee). Surname variants: Ormand, Orman, Ormond, Osmond. James Ormand Jr born in Ulster Ireland (Scots-Irish). Migration: Dorset England → Ulster Ireland → Mecklenburg NC → Tippah MS → Jefferson/Grant AR → Indian Territory → Oklahoma",
+      "line8": "Harrison line (wife of Lewis Calvin Gilbert, line3 Gen 2) - Mollie (Mary) Elizabeth Harrison (1864-1910) connects through marriage to Gilbert line. Traces to Colonel Burr Harrison (1637-1706, Westminster London immigrant). Colonial Families of the USA documented. SAR-documented service (Thomas Harrison IV, Capt Burr Harrison). Harrison family prominent in colonial Virginia (Stafford/Prince William Counties). Brother Thomas (William) Harrison married into Native American communities. Migration: North Yorkshire England → Westminster London → Stafford County VA → Chester/Fairfield SC → Noxubee County MS → Kaufman County TX → Murray County OK",
+      "line9": "Fiscus line (wife of Adolphus Eugene Poynor, line4 fiscus_side) - Matilda 'Tildia' Fiscus (1880-1960) connects through marriage to Poynor line. Traces to Johan Gerhardt Fiscus (1683-1717, Alsace Ober Germany). German Palatine immigrant family — Johann Friedrich Fiscus (IMMIGRANT ANCESTOR) emigrated from Wolfsheim, Rhineland-Palatinate to colonial Pennsylvania. Migration: Alsace/Rhineland-Pfalz Germany → Conestoga Lancaster PA → Rowan/Surry County NC → Stokes County NC → Owen County IN → Iowa/Kansas/Arkansas",
+      "line10": "Thomas line (maternal ancestry of Sarah Catherine Shroyer Fiscus, line9 Gen 3's wife) - traces through the Sharp-Antrim-Shroyer chain to German Palatinate immigrant John Johannes Thoma Thomas (1685-1720, Neuenbürg, Duchy of Württemberg). Quaker connections (Evan Thomas in U.S. Quaker Meeting Records). KEY BRIDGE: Martha Keziah Antrim (daughter of Mary 'Dolly' Sharp and Rev Aden James Antrim) married Adam Isaac Shroyer — their daughter Sarah Catherine married Solomon Adam Fiscus. Migration: Neuenbürg Württemberg Germany → Virginia → Pennsylvania (Bucks/Philadelphia, Quaker) → Somerset PA → Kentucky (Mason/Bourbon) → Clinton County Ohio → Jay County IN → Greene County Iowa → Ottawa County Kansas",
+      "line11": "Howland line — SECOND CONFIRMED MAYFLOWER DESCENT — traces through Soloman Sharp's paternal ancestry (Sharp-Allen-Howland chain) to Mayflower passenger John Howland (1592-1672/73). Elizabeth Howland (granddaughter of Mayflower passenger, daughter of John Howland Jr) married Jedediah Allen ~1669 and migrated from Plymouth Colony to Shrewsbury NJ. Their son Judah Allen married Deborah Adams (whose father John Adams was born Plymouth Colony 1627, mother Eleanor Winslow was sister-in-law of Mayflower passenger Edward Winslow). Rebecca Adams Allen (daughter of Judah) married William Sharp in Shrewsbury NJ — connecting Mayflower descent to the Sharp family. Also confirms Elizabeth Tilley (wife of John Howland, ALSO a Mayflower passenger) as an ancestor. Migration: Fenstanton England → Plymouth Colony → Duxbury/Barnstable MA → Shrewsbury NJ → Woodbridge NJ → Kentucky → Clinton County Ohio",
+      "line12": "McAdoo line (mother of Adolphus Eugene 'Dolph' Poynor's wife's line, connects to line4 via Nancy Kendall McAdoo Poynor who married Rev. David Leroy Poynor Sr) — traces to Scots-Irish immigrant William James McAdoo (Abt. 1680, Ulster, Armagh, Ireland → 1771 Gibson, Tennessee). SCOTS-IRISH IMMIGRANT LINE. Father James McADOO (1655-1711, Ulster → Manorhamilton, Leitrim) is earliest known McAdoo. John McAdoo (1732) born in Ulster, emigrated to Guilford County NC — part of the massive Scots-Irish Piedmont migration. William McAdoo (1767) orphaned by age 14 — father died same year as Battle of Guilford Court House. Joseph Samuel McAdoo (1805) was a Civil War soldier, lost three children in 1862. Migration: Ulster Ireland → Guilford County NC → Washington/Rappahannock County VA → Henry/Madison/Weakley County TN → Franklin County IL → Carbondale IL"
+    }
+  }
+}

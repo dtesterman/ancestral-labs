@@ -1,0 +1,505 @@
+{
+  "focus": "Hessian Bargain wave narrative - Testerman immigrant line 1770s, probable Hessian soldier defector to Continental Army",
+  "generated_at": "2026-04-02T02:34:27.634360+00:00",
+  "stats": {
+    "total_persons_in_tree": 188,
+    "total_relationships_in_tree": 131,
+    "persons_in_payload": 7,
+    "relationships_in_payload": 6
+  },
+  "persons": [
+    {
+      "id": "e02aa318-553b-449d-b47e-f14e3bb9b037",
+      "name": "Ambrose Marion Testerman",
+      "given": "Ambrose Marion",
+      "surname": "Testerman",
+      "ancestry_person_id": "292540870605",
+      "birth": {
+        "date": "1845-09-12",
+        "date_raw": "12 Sep 1845",
+        "location": "Marion, Newton, Missouri, USA"
+      },
+      "death": {
+        "date": "1902-10-11",
+        "date_raw": "11 Oct 1902",
+        "location": "Avoca, Jones, Texas, United States"
+      },
+      "lineages": [
+        "line1_testerman"
+      ],
+      "generation": 4,
+      "notable_details": [
+        {
+          "text": "Union soldier: 6th Kansas Cavalry Regiment, Company G (enlisted April 5, 1862, age 16)"
+        },
+        {
+          "text": "Battles: First Newtonia (MO), Old Fort Wayne (AR), Prairie Grove (AR), Honey Springs (OK), Poison Spring (AR), Massard Prairie (AR)"
+        },
+        {
+          "text": "Mustered out May 19, 1865 at DeValls Bluff, Arkansas"
+        },
+        {
+          "text": "Father Harvey Samuel died when Ambrose was 8 years old"
+        },
+        {
+          "text": "Baptist minister in later years (Erath County and Jones County, TX)"
+        },
+        {
+          "text": "First wife Louisa Tipton (1835-1876); second wife Malinda Parker (1855-1891)"
+        },
+        {
+          "text": "Lost two children (Ida Lonalee and Albert) in 1900"
+        },
+        {
+          "text": "Buried at Swans Chapel Cemetery, Anson, Jones County, TX"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kansas Civil War Soldiers"
+        },
+        {
+          "title": "U.S., Civil War Soldier Records and Profiles, 1861-1865"
+        },
+        {
+          "title": "1890 Veterans Schedules"
+        },
+        {
+          "title": "U.S., Civil War Pension Index: General Index to Pension Files, 1861-1934"
+        }
+      ]
+    },
+    {
+      "id": "6bca4d9a-99fb-40bf-b7f1-25c1bb3c4329",
+      "name": "Foy John Testerman",
+      "given": "Foy John",
+      "surname": "Testerman",
+      "ancestry_person_id": "292540785840",
+      "birth": {
+        "date": "1911-06-03",
+        "date_raw": "3 June 1911",
+        "location": "Marietta, Love County, Oklahoma, USA"
+      },
+      "death": {
+        "date": "1993-03-28",
+        "date_raw": "28 March 1993",
+        "location": "Owasso, Tulsa County, Oklahoma, USA"
+      },
+      "lineages": [
+        "line1_testerman"
+      ],
+      "generation": 2,
+      "notable_details": [
+        {
+          "text": "Twin with Roy James Testerman (1911-1972), born in Marietta, OK"
+        },
+        {
+          "text": "Parents: James Ambrose Testerman (1866-1937) and Leona Melvina Doty (1872-1957)"
+        },
+        {
+          "text": "Siblings: Ralph Wilson (1907-1956), Virgil Lawrence (1914-1996), Vergie C (b. abt 1915), Wilbur Ambers (1892-1977), Linnie Cordelia (1901-1989)"
+        },
+        {
+          "text": "1920 Census: age 9, Hickory, Love County, OK — listed as son, single"
+        },
+        {
+          "text": "1930 Census: age 19, Pocasset, Grady County, OK — listed as son, single"
+        },
+        {
+          "text": "Married Odela Mae Allen (1913-2003) on 13 Jan 1934, Chickasaw, Murray County, OK"
+        },
+        {
+          "text": "Children: Jimmy 'Jim' Donald (1936-2020), Linnie Nell (b. 1940), Jesse Robert (1944-2017), Angela Jean (b. 1964)"
+        },
+        {
+          "text": "1940 Census: Vincent, Grady County, OK — head of household, married"
+        },
+        {
+          "text": "Registered for WWII draft 16 Oct 1940 at Lindsey, OK"
+        },
+        {
+          "text": "Aircraft worker during WWII — worked at Douglas Aircraft Factory in Long Beach, CA (c. 1942), likely building C-47 Skytrain transport planes"
+        },
+        {
+          "text": "Douglas stopped C-47 manufacturing at Long Beach on 29 Aug 1944"
+        },
+        {
+          "text": "1950 Census: Tulare, Tulare County, California — head of household, married"
+        },
+        {
+          "text": "Worked at Douglas Aircraft Company in Tulsa, OK (B-47 Stratojet production at Air Force Plant No. 3, 1951-1957)"
+        },
+        {
+          "text": "1953: Blanchard, Grady County, OK — worked at Tinker Air Force Base maintaining aircraft, possibly Douglas B-47"
+        },
+        {
+          "text": "Ordained as Deacon on 28 Aug 1953 at Vera, Washington County, OK"
+        },
+        {
+          "text": "Resided in Owasso, Tulsa County, OK (final residence); also lived in Chickasha, OK and Rush Springs, OK"
+        },
+        {
+          "text": "Burial: 31 Mar 1993, Owasso, Tulsa County, OK"
+        },
+        {
+          "text": "Family taught card game '21' — grandchildren learned at Friday night gatherings at Foy & Odela's house"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1920 United States Federal Census"
+        },
+        {
+          "title": "1930 United States Federal Census"
+        },
+        {
+          "title": "1940 United States Federal Census"
+        },
+        {
+          "title": "1950 United States Federal Census"
+        },
+        {
+          "title": "Oklahoma, U.S., County Marriage Records, 1890-1995"
+        },
+        {
+          "title": "U.S., World War II Draft Cards Young Men, 1940-1947"
+        },
+        {
+          "title": "U.S., Social Security Applications and Claims Index, 1936-2007"
+        },
+        {
+          "title": "U.S., Social Security Death Index, 1935-2014"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "U.S., Newspapers.com Obituary Index, 1800s-current"
+        },
+        {
+          "title": "U.S., Newspapers.com Marriage Index, 1800s-current"
+        },
+        {
+          "title": "U.S., Public Records Index, 1950-1993, Volume 2"
+        },
+        {
+          "title": "U.S., City Directories, 1822-1995"
+        },
+        {
+          "title": "Ancestry Family Trees"
+        }
+      ]
+    },
+    {
+      "id": "1c6a7700-9a6d-428b-ab1f-39eaaa4ccf59",
+      "name": "Harvey Samuel Testerman",
+      "given": "Harvey Samuel",
+      "surname": "Testerman",
+      "ancestry_person_id": "292540965380",
+      "birth": {
+        "date": "1818",
+        "location": "Ashe County, North Carolina, USA"
+      },
+      "death": {
+        "date": "1853",
+        "location": "Newton County, Missouri, USA"
+      },
+      "lineages": [
+        "line1_testerman"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Migrated from Ashe County NC to Newton County MO (near Neosho, founded 1829)"
+        },
+        {
+          "text": "Married Nancy Faye Eads (1822-1888) on 20 Nov 1841 in Osage, Missouri"
+        },
+        {
+          "text": "Mother Agnes Stanifer (1795-1843) died 2 years after Harvey's marriage"
+        },
+        {
+          "text": "Father Thomas Testerman Jr died in 1840 — Harvey orphaned at ~22"
+        },
+        {
+          "text": "Died young at approximately age 35 in Newton County MO, leaving 8 children"
+        },
+        {
+          "text": "Children: James Monoa (1842), Lewis Ambers (1844), Ambrose Marion (1845), Jacob Monroe (1847), Emily Jane (1849), William Alison (1851), Sarah Fay E (1853), Lucinda Catherine (1860)"
+        },
+        {
+          "text": "Siblings: Monoah/Noah (1819), George Thomas Hamilton (1822-1844), Alfred Gaither (1823), Evelyn (1825), Shadrack Staniford (1828), Martha Jane (1828)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "Missouri, U.S., Compiled Marriages, 1754-1850"
+        }
+      ]
+    },
+    {
+      "id": "5f8d05be-7d18-4f98-8b57-36e332ebce0b",
+      "name": "James Ambrose Testerman",
+      "given": "James Ambrose",
+      "surname": "Testerman",
+      "ancestry_person_id": "292540787881",
+      "birth": {
+        "date": "1866-11-10",
+        "date_raw": "10 November 1866",
+        "location": "Neosho, Newton County, Missouri, USA"
+      },
+      "death": {
+        "date": "1937-07-28",
+        "date_raw": "28 July 1937",
+        "location": "Amber, Grady, Oklahoma, USA"
+      },
+      "lineages": [
+        "line1_testerman"
+      ],
+      "generation": 3,
+      "notable_details": [
+        {
+          "text": "Married Leona Melvina Doty (1872-1957) on 19 Aug 1888 in Palo Pinto County, Texas"
+        },
+        {
+          "text": "Mother Louisa Tipton died when James was 9 (1876)"
+        },
+        {
+          "text": "Father Ambrose Marion died when James was 35 (1902)"
+        },
+        {
+          "text": "Farmer; lived in Texas (McLennan, Erath, Jones counties) and Oklahoma (Love, Grady counties)"
+        },
+        {
+          "text": "Twin sons: Foy John and Roy James Testerman, born 3 June 1911 in Marietta, OK"
+        },
+        {
+          "text": "Lost daughter Ada M (1898) and son Albert T (1903-1908) in childhood"
+        },
+        {
+          "text": "Resided in Wyandotte, Oklahoma at some point"
+        },
+        {
+          "text": "Buried in Amber, Grady County, Oklahoma"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1870 United States Federal Census"
+        },
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "1900 United States Federal Census"
+        },
+        {
+          "title": "1910 United States Federal Census"
+        },
+        {
+          "title": "1920 United States Federal Census"
+        },
+        {
+          "title": "1930 United States Federal Census"
+        },
+        {
+          "title": "U.S., Social Security Applications and Claims Index, 1936-2007"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "f0fdf876-cf02-4e95-b9e3-c7c62a0f2a69",
+      "name": "James D Testerman",
+      "given": "James D",
+      "surname": "Testerman",
+      "birth": {
+        "date": "1967"
+      },
+      "death": {
+        "date_raw": "Living"
+      },
+      "is_living": true,
+      "lineages": [
+        "line1_testerman"
+      ],
+      "generation": 0
+    },
+    {
+      "id": "74f1069e-8b9e-4735-8c2b-e3b08c783a00",
+      "name": "Johann Thomas Stephen Testerman Sr",
+      "given": "Johann Thomas Stephen",
+      "surname": "Testerman",
+      "suffix": "Sr",
+      "ancestry_person_id": "292540967677",
+      "birth": {
+        "date": "1753-08-28",
+        "date_raw": "28 Aug 1753",
+        "location": "Wittenberg, Saxony-Anhalt, Germany"
+      },
+      "death": {
+        "date": "1820",
+        "location": "Big Helton Creek, Ashe, North Carolina, United States"
+      },
+      "lineages": [
+        "line1_testerman"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Born in Wittenberg, Saxony-Anhalt, Germany — suspected Hessian soldier who switched sides or deserted"
+        },
+        {
+          "text": "Parents: Johann Martin Testermann (1721-1817) and Maria Juliana Tackmann (1723-1803) — tree extends further into Germany"
+        },
+        {
+          "text": "Revolutionary War: Served in Grayson's Additional Continental Regiment, Battle of Monmouth Court House (Jun 1778)"
+        },
+        {
+          "text": "Montgomery County VA militia: Capt. Osborn's Company musters (Feb 1783, Apr 1783, Apr 1785)"
+        },
+        {
+          "text": "Delinquent from private muster Feb 3, 1783 — suggests incomplete compliance with militia duty"
+        },
+        {
+          "text": "Married Mary Jane Anderson abt 1777 in Grayson County, Virginia"
+        },
+        {
+          "text": "Wife Mary Jane Anderson (1770-1803) died when Johann was ~50"
+        },
+        {
+          "text": "Had at least 14 children including Thomas Jr, William Penn, Jesse A, Jacob, John, Elisha, Elizabeth, James Stephen, Susannah, Peter, Nancy (x2), Mary (x2)"
+        },
+        {
+          "text": "Resided in Ashe County, NC from at least 1800 until death in 1820"
+        },
+        {
+          "text": "Buried in Ashe County, North Carolina"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1800 United States Federal Census"
+        },
+        {
+          "title": "1810 United States Federal Census"
+        },
+        {
+          "title": "1820 United States Federal Census"
+        },
+        {
+          "title": "North Carolina, U.S., Compiled Census and Census Substitutes Index, 1790-1890"
+        },
+        {
+          "title": "North Carolina, U.S., Land Grant Files, 1693-1960"
+        },
+        {
+          "title": "U.S. and International Marriage Records, 1560-1900"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+        }
+      ]
+    },
+    {
+      "id": "bcbcb117-d271-47c7-be49-71ff932f82b4",
+      "name": "Thomas Testerman Jr",
+      "given": "Thomas",
+      "surname": "Testerman",
+      "suffix": "Jr",
+      "ancestry_person_id": "292540967471",
+      "birth": {
+        "date": "1795",
+        "location": "Grayson County, Virginia, USA"
+      },
+      "death": {
+        "date": "1840",
+        "location": "Ashe County, North Carolina, USA"
+      },
+      "lineages": [
+        "line1_testerman"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Born in Grayson County VA, lived in Ashe County NC (Big Helton Creek area)"
+        },
+        {
+          "text": "Married Agnes Stanifer (1795-1843) in 1818 in Ashe County, NC"
+        },
+        {
+          "text": "Mother Mary Jane Anderson (1770-1803) died when Thomas was ~8"
+        },
+        {
+          "text": "Father Johann Thomas Stephen died 1820 — Thomas was ~25"
+        },
+        {
+          "text": "Son Abraham W Testerman (1811-1862) born when Thomas was only 16 — before marriage to Agnes"
+        },
+        {
+          "text": "Had at least 9 children with Agnes: Harvey Samuel, Monoah/Noah, George Thomas, Alfred Gaither, Evelyn, Shadrack, Martha Jane, and others"
+        },
+        {
+          "text": "Died 1840 in Ashe County NC at age ~45"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1800 United States Federal Census"
+        },
+        {
+          "title": "1810 United States Federal Census"
+        },
+        {
+          "title": "North Carolina, U.S., Compiled Census and Census Substitutes Index, 1790-1890"
+        },
+        {
+          "title": "U.S. and International Marriage Records, 1560-1900"
+        },
+        {
+          "title": "Global, Find a Grave Index for Burials at Sea and other Select Burial Locations, 1300s-Current"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "type": "parent_child",
+      "person1_id": "6bca4d9a-99fb-40bf-b7f1-25c1bb3c4329",
+      "person2_id": "f0fdf876-cf02-4e95-b9e3-c7c62a0f2a69"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "5f8d05be-7d18-4f98-8b57-36e332ebce0b",
+      "person2_id": "6bca4d9a-99fb-40bf-b7f1-25c1bb3c4329"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "e02aa318-553b-449d-b47e-f14e3bb9b037",
+      "person2_id": "5f8d05be-7d18-4f98-8b57-36e332ebce0b"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "1c6a7700-9a6d-428b-ab1f-39eaaa4ccf59",
+      "person2_id": "e02aa318-553b-449d-b47e-f14e3bb9b037"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "bcbcb117-d271-47c7-be49-71ff932f82b4",
+      "person2_id": "1c6a7700-9a6d-428b-ab1f-39eaaa4ccf59"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "74f1069e-8b9e-4735-8c2b-e3b08c783a00",
+      "person2_id": "bcbcb117-d271-47c7-be49-71ff932f82b4"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ancestral-graph"
+version = "0.1.0"
+description = "Ancestral Graph — genealogy data tier (GEDCOM ingest, SQLite store, graph traversal)"
+requires-python = ">=3.12"
+dependencies = [
+    "networkx>=3.2",
+    "python-gedcom>=1.0.0",
+]
+
+[project.scripts]
+ancestral-graph = "ancestral_graph.__main__:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

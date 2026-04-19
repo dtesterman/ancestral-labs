@@ -1,0 +1,294 @@
+{
+  "schema_version": "1",
+  "project": "ancestral-graph",
+  "features": [
+    {
+      "id": "F001",
+      "category": "core",
+      "priority": 1,
+      "description": "Domain dataclasses — frozen value objects and mutable entities (models.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — models.py defines data structures only, no I/O or logic",
+          "Step 2: Public API approved — exports PersonName, VitalEvent, NotableDetail, Source, Person, Relationship, MigrationReport",
+          "Step 3: Dependency imports approved — dataclasses, datetime, uuid (stdlib only)",
+          "Step 4: All pytest tests green for models.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "25 tests passing. Added Confidence enum (certain/probable/possible/uncertain)."
+    },
+    {
+      "id": "F002",
+      "category": "core",
+      "priority": 1,
+      "description": "Exception hierarchy for store and validation errors (exceptions.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — exceptions.py defines exception classes only",
+          "Step 2: Public API approved — exports TreeStoreError, DuplicatePersonError, DuplicateRelationshipError, PersonNotFoundError, ValidationError",
+          "Step 3: Dependency imports approved — none (stdlib builtins only)",
+          "Step 4: All pytest tests green for exceptions.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "11 tests passing. Each exception carries contextual attributes (person_id, field, etc.)."
+    },
+    {
+      "id": "F003",
+      "category": "core",
+      "priority": 2,
+      "description": "Date normalization from all observed genealogy formats (date_parser.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — date_parser.py normalizes date strings only",
+          "Step 2: Public API approved — exports parse_date(raw) -> (normalized, raw)",
+          "Step 3: Dependency imports approved — re, datetime (stdlib only)",
+          "Step 4: All pytest tests green for date_parser.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "31 tests passing. Handles full dates, year-only, approximate (abt/bef/aft), month-year, Living, Unknown, None."
+    },
+    {
+      "id": "F004",
+      "category": "core",
+      "priority": 2,
+      "description": "Location string parsing into structured components (location_parser.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — location_parser.py parses location strings only",
+          "Step 2: Public API approved — exports parse_location(raw) -> {city, county, state, country}",
+          "Step 3: Dependency imports approved — re (stdlib only)",
+          "Step 4: All pytest tests green for location_parser.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "19 tests passing. Handles 4-part, 3-part (county/city), 2-part, state-only, country-only, United States normalization."
+    },
+    {
+      "id": "F005",
+      "category": "core",
+      "priority": 3,
+      "description": "SQLite persistence layer with CRUD, merge, and query (tree_store.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — tree_store.py owns all database I/O",
+          "Step 2: Public API approved — exports TreeStore class with add/get/update/merge person, find_persons, add/get relationships, get_parents/children/spouses, get_stats, transaction support",
+          "Step 3: Dependency imports approved — sqlite3, json, uuid, datetime (stdlib); models, exceptions (internal)",
+          "Step 4: All pytest tests green for tree_store.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "40 tests passing. CRUD, merge (last-write-wins + append), find queries, relationship traversal, transactions, round-trip fidelity."
+    },
+    {
+      "id": "F006",
+      "category": "core",
+      "priority": 4,
+      "description": "JSON migration with 5 shape handlers, dedup, and relationship inference (migrate_json.py)",
+      "verification": {
+        "method": "integration-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — migrate_json.py reads source JSON and populates TreeStore",
+          "Step 2: Public API approved — exports migrate(source_path, db_path) -> MigrationReport, plus CLI entry point",
+          "Step 3: Dependency imports approved — json, re, logging, pathlib (stdlib); models, exceptions, tree_store, date_parser, location_parser (internal)",
+          "Step 4: All pytest tests green for migrate_json.py including integration test against real JSON"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "33 tests passing (20 unit + 8 parse + 5 integration). 139 unique persons, 40 merges, 124 relationships, 17 null-ID warnings. All 5 shapes handled including edge-case parent strings."
+    },
+    {
+      "id": "F007",
+      "category": "core",
+      "priority": 5,
+      "description": "Graph engine — networkx-based relationship computation and cousinship (graph_engine.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — graph_engine.py computes relationships and traversals over the tree graph",
+          "Step 2: Public API approved — exports GraphEngine class with find_relationship, compute_cousinship, find_common_ancestors, get_ancestors, get_descendants, find_by_name",
+          "Step 3: Dependency imports approved — networkx (external); models, tree_store (internal)",
+          "Step 4: All pytest tests green for graph_engine.py including integration test against migrated data"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "27 tests passing (ancestors, descendants, common ancestors, cousinship, find_relationship, find_by_name, integration). Siblings, first cousins, uncle/aunt, direct ancestors all handled."
+    },
+    {
+      "id": "F008",
+      "category": "core",
+      "priority": 6,
+      "description": "Session builder — token-optimized context payloads for Cowork LLM sessions (session_builder.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — session_builder.py generates filtered, token-optimized JSON context payloads",
+          "Step 2: Public API approved — exports build_context(focus_description, lineages=, generation_range=, since=, open_questions=) -> dict, write_context(context, output_dir) -> Path",
+          "Step 3: Dependency imports approved — json, pathlib, datetime (stdlib); models, tree_store, graph_engine (internal)",
+          "Step 4: All pytest tests green for session_builder.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "17 tests passing. Lineage/generation filtering, no dangling edges, delta computation, null-field omission, write_context file output, integration against migrated data."
+    },
+    {
+      "id": "F009",
+      "category": "core",
+      "priority": 7,
+      "description": "Ingest processor — extraction inbox processing with validation and file lifecycle (ingest_processor.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — ingest_processor.py validates and merges extraction batch JSON files into the store",
+          "Step 2: Public API approved — exports process_inbox(inbox_dir, db_path) -> IngestReport, process_file(path, store) -> IngestReport",
+          "Step 3: Dependency imports approved — json, pathlib, shutil, logging, datetime (stdlib); models, exceptions, tree_store, date_parser, location_parser (internal)",
+          "Step 4: All pytest tests green for ingest_processor.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-01",
+      "notes": "14 tests passing. Person create/merge, relationship with missing-ref warning, document attachment, invalid batch rejection, file lifecycle (processed/failed), inbox batch processing."
+    },
+    {
+      "id": "F010",
+      "category": "core",
+      "priority": 8,
+      "description": "GEDCOM 5.5.1 importer — parse GEDCOM files into TreeStore with dedup and generation computation (gedcom_importer.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — gedcom_importer.py parses GEDCOM 5.5.1 and persists to TreeStore",
+          "Step 2: Public API approved — exports import_gedcom(source_path, db_path, self_xref=None) -> GedcomImportReport, CLI entry point",
+          "Step 3: Dependency imports approved — python-gedcom (external); logging, collections (stdlib); models, exceptions, tree_store, date_parser, location_parser (internal)",
+          "Step 4: All pytest tests green for gedcom_importer.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-02",
+      "notes": "17 tests passing. GEDCOM 5.5.1 INDI/FAM/SOUR import, name parsing with NSFX subfield overlay, (name, birth_year) dedup, BFS generation computation, marriage/divorce dates, occupation capture, try/finally on store. Codex review: 0 critical, 8 moderate (4 fixed, 4 deferred design-level). Date parser extended with 7 new GEDCOM date form tests."
+    },
+    {
+      "id": "F011",
+      "category": "core",
+      "priority": 9,
+      "description": "Paternal and maternal line traversal — gender-filtered linear ancestor walks (graph_engine.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — graph_engine.py adds gender-filtered linear ancestor walks",
+          "Step 2: Public API approved — exports get_paternal_line(person_id, max_gen) -> list[Person], get_maternal_line(person_id, max_gen) -> list[Person]",
+          "Step 3: Dependency imports approved — no new imports; uses existing networkx graph, Person.gender, self._get_person()",
+          "Step 4: All pytest tests green for graph_engine.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-03",
+      "notes": "8 tests passing. get_paternal_line, get_maternal_line, _walk_line with visited guard for cycle safety. Added gender to family_store fixture."
+    },
+    {
+      "id": "F012",
+      "category": "core",
+      "priority": 10,
+      "description": "TreeStore convenience queries and context manager (tree_store.py, models.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — convenience query wrappers + context manager protocol",
+          "Step 2: Public API approved — __enter__/__exit__, get_father, get_mother, has_parents, get_family_group + FamilyGroup dataclass",
+          "Step 3: Dependency imports approved — no new imports; models (internal), sqlite3 (existing)",
+          "Step 4: All pytest tests green for tree_store.py and models.py (existing + new)"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-03",
+      "notes": "24 new tests (3 FamilyGroup + 21 TreeStore convenience). get_father/get_mother use parent_type precedence (biological>adoptive>step). has_parents uses efficient EXISTS query. Codex review: 1 moderate (fixed: parent_type precedence), 1 minor (fixed: docstring wording), 3 coverage gaps (fixed: multi-parent, unknown gender, has_parents with null gender)."
+    },
+    {
+      "id": "F013",
+      "category": "core",
+      "priority": 11,
+      "description": "Person display formatting — pure functions for human-readable output (person_display.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — presentation-layer formatting only, no I/O or logic",
+          "Step 2: Public API approved — format_person_summary, format_lineage_table, format_vital_date, format_vital_location",
+          "Step 3: Dependency imports approved — models (internal only)",
+          "Step 4: All pytest tests green for person_display.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-03",
+      "notes": "29 tests passing. date_raw fallback, structured location fallback, generation prefix, xref, lineage table with 45-char name column. Codex review: 2 moderate (fixed: date_raw fallback, structured location fallback), 1 minor (fixed: ordering contract docstring), 4 coverage gaps (fixed)."
+    },
+    {
+      "id": "F014",
+      "category": "core",
+      "priority": 12,
+      "description": "Generation-grouped descendant traversal (graph_engine.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — extends graph_engine with generation-grouped traversal",
+          "Step 2: Public API approved — get_descendants_by_generation(person_id, max_gen) -> dict[int, list[Person]]",
+          "Step 3: Dependency imports approved — no new imports",
+          "Step 4: All pytest tests green for graph_engine.py (existing + new)"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-03",
+      "notes": "8 new tests (43 total for graph_engine). BFS groups descendants by minimum depth, visited guard for cycles and shared descendants. Codex review: 2 minor (ordering contract documented, pop(0) consistent with existing BFS), 4 coverage gaps (fixed: max_gen=0, shared descendant, cycle termination)."
+    },
+    {
+      "id": "F015",
+      "category": "core",
+      "priority": 13,
+      "description": "CLI ingest subcommand — wire process_inbox into main CLI dispatcher (__main__.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — CLI dispatch only, delegates to existing process_inbox()",
+          "Step 2: Public API approved — ingest --inbox <dir> [--db data/tree.db] [--verbose]",
+          "Step 3: Dependency imports approved — no new deps, lazy import inside handler",
+          "Step 4: All pytest tests green including CLI integration tests"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-03",
+      "notes": "3 new tests (345 total). Subcommand registered as peer to gedcom. Report format mirrors ingest_processor.main(). Codex review skipped — pure CLI dispatch with no business logic."
+    },
+    {
+      "id": "F016",
+      "category": "integration",
+      "priority": 14,
+      "description": "MCP server — expose genealogy middleware as tools for Claude Code and Cowork via FastMCP stdio (mcp_server.py)",
+      "verification": {
+        "method": "unit-test",
+        "steps": [
+          "Step 1: Responsibility confirmed — MCP tool registration and request dispatch only, delegates to existing TreeStore, GraphEngine, SessionBuilder, PersonDisplay",
+          "Step 2: Public API approved — 15 MCP tools (12 read + 3 write), main() entry point, lifespan manager",
+          "Step 3: Dependency imports approved — mcp[cli] (external); tree_store, graph_engine, session_builder, person_display, models (internal)",
+          "Step 4: All pytest tests green for mcp_server.py"
+        ]
+      },
+      "passes": true,
+      "passed_date": "2026-04-04",
+      "notes": "43 new tests (388 total). FastMCP server with 15 tools (12 read + 3 write) over stdio. Lifespan manages TreeStore+GraphEngine. Codex review: 6 findings addressed — confidence validation, lifespan try/finally, build_context annotation, relationship cross-field validation, surname description accuracy."
+    }
+  ]
+}

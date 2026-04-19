@@ -1,0 +1,321 @@
+# Genealogy Middleware — Session Progress Log
+# CCAF Version: 1.0 (Python)
+
+---
+
+## Session 1 — 2026-04-01 — INITIALIZER
+
+### Role: Initializer Agent
+
+### Deliverables:
+- [x] CCAF adapted from C# to Python (CLAUDE.md, init.ps1, feature_list.json, settings.json, rules/)
+- [x] GitHub repo created (dtesterman/genealogy-middleware, private)
+- [x] Source files copied from OneDrive (family-tree-extraction-phase1.json, genealogy-middleware-schemas.md)
+- [x] Python 3.12.10 installed via winget
+- [x] Project scaffold: .gitignore, pyproject.toml, requirements.txt, directory tree, stubs
+- [x] Virtual environment created, deps installed (networkx, pytest, pytest-cov)
+- [x] init.ps1 baseline: GREEN (0 tests, smoke test passes)
+- [x] feature_list.json populated: F001-F006, all passes:false
+
+### Notes:
+- Python not on PATH due to Windows Store stub; venv .venv/Scripts/python.exe works directly
+- PowerShell $ErrorActionPreference="Stop" catches pip stderr notices; fixed with Continue/Stop toggle
+- pytest exit code 5 (no tests) accepted during scaffold phase
+
+### Next: Coding Agent session — begin F001 (models.py)
+
+---
+
+## Session 2 — 2026-04-01 — CODING AGENT (Phase 1 Complete)
+
+### Role: Coding Agent
+
+### Features Implemented:
+- [x] F001: Domain dataclasses (models.py) — 25 tests
+- [x] F002: Exception hierarchy (exceptions.py) — 11 tests
+- [x] F003: Date normalization (date_parser.py) — 31 tests
+- [x] F004: Location string parsing (location_parser.py) — 19 tests
+- [x] F005: SQLite persistence layer (tree_store.py) — 40 tests
+- [x] F006: JSON migration with dedup (migrate_json.py) — 33 tests
+
+### Total: 159 tests, all passing
+
+### Migration Results:
+- 139 unique persons created
+- 40 duplicates merged (Matilda Fiscus, Soloman Sharp, others)
+- 124 relationships created (parent-child + spouse)
+- 17 null-personId persons logged with warnings
+- All 5 JSON shape variants handled
+- 3 edge-case Shape 4 parent strings required regex expansion
+
+### Notes:
+- Added Confidence enum (certain/probable/possible/uncertain)
+- TreeStore uses _auto_commit() to support explicit transactions
+- Shape 4 parent string regex expanded to handle Abt. prefix, trailing location, name-only fallback
+- Python installed via winget, not on PATH — .venv/Scripts/python.exe works directly
+- Codex CLI installed and authenticated, review gate enabled
+
+### Next: Phase 2 — graph_engine.py (relationship computation, cousinship)
+
+---
+
+## Session 3 — 2026-04-01 — CODING AGENT (Phase 2 Complete)
+
+### Role: Coding Agent
+
+### Features Implemented:
+- [x] F007: Graph engine (graph_engine.py) — 27 tests
+
+### Total: 186 tests, all passing
+
+### Details:
+- networkx DiGraph for parent->child, Graph for spouse edges
+- BFS ancestor/descendant traversal with depth limits
+- Common ancestor detection via ancestor depth map intersection
+- Cousinship: degree = min(d1, d2) - 1, removal = |d1 - d2|
+- Special cases: siblings, uncle/aunt, direct ancestors
+- Human-readable relationship descriptions
+- Integration tests against migrated data (139 persons, 124 relationships)
+
+### Next: Phase 3 — session_builder.py (token-optimized context payloads)
+
+---
+
+## Session 4 — 2026-04-01 — CODING AGENT (Phase 3 Complete)
+
+### Role: Coding Agent
+
+### Features Implemented:
+- [x] F008: Session builder (session_builder.py) — 17 tests
+
+### Total: 203 tests, all passing
+
+### Details:
+- Lineage and generation range filtering
+- No dangling relationship edges in payload
+- Delta computation (persons modified since timestamp)
+- Token optimization: null/empty field omission
+- write_context produces context_YYYY-MM-DD_<focus>.json
+- CLI with --db, --focus, --lineage, --gen-min, --gen-max, --since, --output-dir
+
+### Next: Phase 4 — ingest_processor.py (extraction inbox processing)
+
+---
+
+## Session 5 — 2026-04-01 — CODING AGENT (Phase 4 Complete)
+
+### Role: Coding Agent
+
+### Features Implemented:
+- [x] F009: Ingest processor (ingest_processor.py) — 14 tests
+
+### Total: 217 tests, all passing
+
+### Details:
+- Person create/merge from batch records
+- Relationship creation with missing-person-reference warnings (no crash)
+- Document record attachment (source_document, census_record, vital_record, military_record, immigration_record)
+- Invalid JSON / missing structure -> moved to failed/
+- Unknown record types -> warning
+- File lifecycle: inbox -> processed (success) or failed (error)
+- process_inbox scans *.json, ignores non-JSON files
+- CLI with --inbox, --db
+
+### All Phases 1-4 Complete
+- F001-F006: Core Store & Migration (Phase 1)
+- F007: Graph Engine (Phase 2)
+- F008: Session Builder (Phase 3)
+- F009: Ingest Processor (Phase 4)
+
+### Next: Phase 5+ (deferred) — doc_processor, api_client, JSON Schema validation
+
+=====================================
+SESSION: 2026-04-02
+ROLE: CODING AGENT (framework maintenance)
+BASELINE: GREEN (after ruff remediation)
+=====================================
+COMPLETED: CCAF v1.1 upgrade — backported 4 improvements from peer framework analysis
+  - Explicit RED observation gate in module-workflow.md (8-step implementation sequence)
+  - RED mandate added to testing.md workflow
+  - ruff lint/format step added to init.ps1 (step 3/5)
+  - lessons-learned.json read added to ORIENT phase (step 5)
+  - ruff added to dev dependencies in pyproject.toml
+  - 31 lint violations fixed (27 auto-fix, 4 manual: unused vars)
+  - 19 files reformatted by ruff format
+  - Version bumped 1.0 → 1.1
+IN-PROGRESS: none
+NOTES: CCAF session protocol has no path for "framework maintenance" — protocol
+  assumes feature work. Lesson captured. Also created CCAF Python template branch
+  on dtesterman/CCAF-C-Sharp-Project-Template and C# v1.1 upgrade plan at /d/.
+=====================================
+
+=====================================
+SESSION: 2026-04-02 (session 7)
+ROLE: CODING AGENT
+BASELINE: GREEN (252 tests, ruff clean)
+=====================================
+COMPLETED: F010 — GEDCOM 5.5.1 importer (gedcom_importer.py)
+  - New module: gedcom_importer.py (import_gedcom, GedcomImportReport)
+  - Parses INDI (persons), FAM (families/relationships), SOUR (sources)
+  - Name parsing: GEDCOM /surname/ convention + NSFX subfield overlay
+  - Dedup: (normalized_name, birth_year) matching against existing store
+  - Two-phase: persons first, relationships second (FK integrity)
+  - BFS generation computation via --self-id XREF
+  - Marriage/divorce dates, occupation, XREF traceability in notes
+  - try/finally on store.close(), dangling pointer warnings in FAM
+  - CLI: `python -m genealogy_middleware gedcom <file> [--db] [--self-id]`
+  - Date parser extended: BET...AND, FROM...TO, EST, CAL (7 new tests)
+  - 17 new tests (252 total), ruff clean, /codex:review clean (4 fixed)
+  - python-gedcom v1.1.0 added as dependency (GPLv2)
+IN-PROGRESS: none
+NOTES: Codex review caught get_all_names() returning list[str] not list[tuple],
+  NSFX subfield not being read, dangling FAM pointers silently discarded, and
+  store.close() not in try/finally. All four fixed before passes:true.
+  Deferred: dedup aggressiveness and stale generation_from_self (design-level).
+=====================================
+
+=====================================
+SESSION: 2026-04-02 (session 8)
+ROLE: CODING AGENT
+BASELINE: GREEN (263 tests, ruff clean)
+=====================================
+COMPLETED: Deferred Codex review fixes from F010
+  1. Dedup: XREF→ancestry_person_id as primary key (replaces name+year)
+  2. Stale generations: clear_all_generations() before BFS recompute
+  3. Date validation: datetime.date() check rejects invalid days (32, Feb 30)
+  4. EST/CAL: preserved as distinct prefixes (no longer collapsed to abt)
+  - Codex review round 2: found wrapped invalid dates still accepted → fixed
+  - 263 tests (11 new), ruff clean, /codex:review clean
+IN-PROGRESS: none
+NOTES: XREF-as-ancestry_person_id is valid because user confirmed single-tree
+  DB usage — no Ancestry+GEDCOM mix. Full re-import is the backfill path.
+=====================================
+
+=====================================
+SESSION: 2026-04-03 (session 9)
+ROLE: CODING AGENT
+BASELINE: GREEN (271 tests, ruff clean)
+=====================================
+COMPLETED: F011 — Paternal and maternal line traversal (graph_engine.py)
+  - get_paternal_line(person_id, max_gen) — linear walk following fathers
+  - get_maternal_line(person_id, max_gen) — linear walk following mothers
+  - _walk_line() private helper with visited guard for cycle safety
+  - Added gender="male" to ggf/gf/father in test fixture
+  - 8 new tests including cycle termination test
+  - Codex review caught missing cycle guard → fixed before passes:true
+IN-PROGRESS: none
+NOTES: Codex review value continues — caught a real infinite loop risk in
+  _walk_line that the happy-path tests would never have exposed.
+=====================================
+
+=====================================
+SESSION: 2026-04-03 (session 10)
+ROLE: CODING AGENT
+BASELINE: GREEN (281 tests, ruff clean)
+=====================================
+COMPLETED: Multi-root generation computation with per-root storage
+  - New person_generations table (person_id, root_id, generation)
+  - _compute_generations() accepts list[str] — independent BFS per root
+  - generation_from_self holds minimum across all roots
+  - get_shared_ancestors() detects shared ancestors with per-root distances
+  - --self-id replaced with repeatable --root-id on CLI
+  - clear_generations_for_root() recomputes generation_from_self from remaining
+  - import_gedcom() clears stale data when all roots invalid
+  - Codex review: 3 findings fixed (stale min, empty roots, docstring)
+  - 281 tests (12 new), ruff clean, /codex:review clean
+  - LLM_USAGE_GUIDE.md updated with --root-id, shared ancestor recipes
+IN-PROGRESS: none
+NOTES: Per-root storage enables shared ancestor detection — any person with
+  entries for multiple roots is a shared ancestor. User-driven design decision
+  over single-value min approach.
+=====================================
+
+=====================================
+SESSION: 2026-04-03 (session 11)
+ROLE: CODING AGENT
+BASELINE: GREEN (281 tests, ruff clean)
+=====================================
+COMPLETED: F012, F013, F014 — Convenience API from ad-hoc query patterns
+  Analyzed 7 tmp_*.py scripts to extract common usage patterns, then
+  implemented 3 features to eliminate the boilerplate.
+
+  F012: TreeStore convenience queries and context manager
+  - FamilyGroup frozen dataclass (models.py)
+  - TreeStore: __enter__/__exit__, get_father, get_mother, has_parents,
+    get_family_group
+  - get_father/get_mother use parent_type precedence (biological>adoptive>step)
+  - has_parents uses efficient EXISTS query (no Person materialization)
+  - Codex: fixed parent_type ambiguity, FamilyGroup docstring, 5 coverage gaps
+  - 24 new tests
+
+  F013: Person display formatting (person_display.py) — NEW MODULE
+  - format_person_summary, format_lineage_table, format_vital_date,
+    format_vital_location
+  - Pure functions, no I/O — imports only from models
+  - date_raw fallback, structured location fallback (city/state/country)
+  - Codex: fixed 2 confirmed bugs (date_raw, structured location), 4 gaps
+  - 29 new tests
+
+  F014: Generation-grouped descendant traversal (graph_engine.py)
+  - get_descendants_by_generation(person_id, max_gen) -> dict[int, list[Person]]
+  - BFS groups by minimum depth, visited guard for cycles/shared descendants
+  - Codex: documented ordering contract, added 3 coverage tests
+  - 8 new tests
+
+  Total: 342 tests (61 new), ruff clean, all 3 /codex:review rounds addressed
+IN-PROGRESS: none
+NOTES: Pattern analysis approach was effective — reading the tmp scripts
+  before designing the API ensured the convenience methods match real usage.
+  Codex continues to find real bugs: date_raw/location fallbacks were both
+  confirmed bugs that would have hidden data in production display output.
+=====================================
+
+=====================================
+SESSION: 2026-04-04 (session 12)
+ROLE: CODING AGENT
+BASELINE: GREEN (345 tests, ruff clean) → GREEN (388 tests, ruff clean)
+=====================================
+COMPLETED: F016 — MCP server for Cowork/Claude Code integration (mcp_server.py)
+  - New module: mcp_server.py using FastMCP (Python SDK) over stdio transport
+  - 12 read tools: get_stats, find_persons, get_person, get_family_group,
+    get_ancestors, get_descendants, get_paternal_line, get_maternal_line,
+    find_relationship, compute_cousinship, find_common_ancestors, build_context
+  - 3 write tools: add_person, update_person, add_relationship
+  - Lifespan manager: TreeStore + GraphEngine initialized once, closed on shutdown
+  - Write tools rebuild GraphEngine after mutations
+  - DB path from GENEALOGY_DB env var or default data/tree.db
+  - Entry point: python -m genealogy_middleware.mcp_server
+  - .mcp.json created for Claude Code auto-start
+  - pyproject.toml: mcp[cli] dep + genealogy-mcp script entry
+  - Codex review: 6 findings addressed
+    1. Confidence enum validation — _parse_confidence() with try/except before try block
+    2. Lifespan cleanup — try/finally around GraphEngine init
+    3. build_context annotation — readOnlyHint changed to False (can write files)
+    4. Surname description — removed "case-insensitive" claim
+    5. Relationship validation — rel_type, parent_type, self-relationship checks
+    6. Coverage gaps — 6 new validation tests added
+  - 43 new tests (388 total), ruff clean, /codex:review addressed
+IN-PROGRESS: none
+NOTES: Initially implemented without following CCAF protocol — retroactively
+  brought into compliance after user flag. Lesson: always run orient+verify
+  before starting work, even for "obvious" features.
+=====================================
+
+=====================================
+SESSION: 2026-04-04 (session 13)
+ROLE: CODING AGENT
+BASELINE: GREEN (388 tests, ruff clean)
+=====================================
+COMPLETED: fix(F016) — adapt MCP server to mcp-sdk v1.27.0 API rename
+  - MCP SDK v1.27.0 renamed RequestContext.lifespan_state → lifespan_context
+  - Updated 3 helper functions in mcp_server.py (_store, _engine, _rebuild_engine)
+  - Updated 3 test references in test_mcp_server.py (mock_ctx fixture, 2 assertions)
+  - 388/388 tests green, ruff clean
+IN-PROGRESS: none
+NOTES: MCP server needs restart to pick up the fix (stdio transport runs
+  as a subprocess — code changes require process restart).
+=====================================
+
+
+--- 2026-04-19 ---
+Monorepo restructure: lifted from genealogy-middleware (F001-F016 complete) into ancestral-labs three-package layout (ancestral-graph, ancestral-atlas, ancestral-voyager). Workspace artifacts (DESIGN.md, base HTML template, persona, research) imported from American-History-Expert. F017+ pre-allocated for waypoint pipeline.

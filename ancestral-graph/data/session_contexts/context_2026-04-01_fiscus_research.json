@@ -1,0 +1,460 @@
+{
+  "focus": "fiscus research",
+  "generated_at": "2026-04-01T19:00:48.320047+00:00",
+  "stats": {
+    "total_persons_in_tree": 139,
+    "total_relationships_in_tree": 124,
+    "persons_in_payload": 7,
+    "relationships_in_payload": 6
+  },
+  "persons": [
+    {
+      "id": "189c1b85-1497-43cb-8def-a5c0bb28b36f",
+      "name": "Johann Friedrich Fiscus (IMMIGRANT ANCESTOR)",
+      "given": "Johann Friedrich Fiscus (IMMIGRANT",
+      "surname": "ANCESTOR)",
+      "ancestry_person_id": "292619399387",
+      "birth": {
+        "date": "1707-01-14",
+        "date_raw": "14 January 1707",
+        "location": "Wolfsheim, Mainz-Bingen, Rheinland-Pfalz, Germany (AKA Woeffshoem / Ober Saulheim, Pfalz)"
+      },
+      "death": {
+        "date": "1772-01-19",
+        "date_raw": "19 January 1772",
+        "location": "Bethania, Forsyth County (present day), North Carolina"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "IMMIGRANT ANCESTOR — emigrated from Rhineland-Palatinate, Germany to colonial Pennsylvania"
+        },
+        {
+          "text": "Burial: Shore Cemetery, Forsyth County, Province of North Carolina"
+        },
+        {
+          "text": "Probate: 1772, Surry, North Carolina"
+        },
+        {
+          "text": "Residence: Surry County, North Carolina"
+        },
+        {
+          "text": "Two marriages: (1) Anna Elisabetha Schwind (1710-1761), married 1729 in Ober, Germany; (2) Eva Maria Hamen (1710-1786)"
+        },
+        {
+          "text": "Jacob Frederick Fiscus (our ancestor) was son of second wife Eva Maria Hamen"
+        },
+        {
+          "text": "Father Johan Gerhardt Fiscus died when Johann Friedrich was only 10 years old (1717)"
+        },
+        {
+          "text": "Mother Selma Ottmer died 1743 in Waldmohr, Kusel, Rheinland-Pfalz, Germany"
+        },
+        {
+          "text": "Children from wife #1 (Schwind): Anna Kunigunda (1734), Sophia Maria (1742), Eleanor Margaretha (1746), Elisabeth (1750), Johann Adam (1759)"
+        },
+        {
+          "text": "Children from wife #2 (Hamen): Jacob Frederick (1748), Eva Maria (1762)"
+        },
+        {
+          "text": "German Palatine immigrant — part of the massive Palatine migration to colonial Pennsylvania"
+        },
+        {
+          "text": "Migration: Wolfsheim, Rhineland-Palatinate Germany → Conestoga, Lancaster County, PA → Rowan County, NC → Bethania, Surry/Forsyth County, NC"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alabama, U.S., Surname Files Expanded, 1702-1981"
+        },
+        {
+          "title": "North Carolina, U.S., Wills and Probate Records, 1665-1998"
+        },
+        {
+          "title": "U.S., Find a Grave Index"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Web: Netherlands, GenealogieOnline Trees Index, 1000-2015"
+        }
+      ]
+    },
+    {
+      "id": "c05538de-2419-4bae-9f79-efac54a42a78",
+      "name": "Henry Fiscus",
+      "given": "Henry",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292553748982",
+      "birth": {
+        "date": "1803-06-09",
+        "date_raw": "9 June 1803",
+        "location": "Stokes County, North Carolina, USA"
+      },
+      "death": {
+        "date": "1891-12-02",
+        "date_raw": "2 December 1891",
+        "location": "Owen County, Indiana, USA"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Married Elizabeth Conder (1804-1887) on 11 October 1827, Owen, Indiana"
+        },
+        {
+          "text": "Burial: Freedom, Owen County, Indiana (with wife Elizabeth)"
+        },
+        {
+          "text": "Enormous family — 16+ children born 1820-1848 in Owen County, Indiana"
+        },
+        {
+          "text": "Farmer — listed on 1850 and 1860 census in Jefferson, Owen, Indiana"
+        },
+        {
+          "text": "Lived to age 88"
+        },
+        {
+          "text": "Parents: John Adam Fiscus Sr (1775-1864) and Anna Catherine Arney (1779-1865)"
+        },
+        {
+          "text": "Siblings include Jacob Fiscus, John Fiscus, Abraham Fiscus, Daniel Fiscus, John Adam 'Horsemill Adam' Fiscus Jr"
+        },
+        {
+          "text": "Resided Jefferson Township, Owen County IN from at least 1840 through death in 1891"
+        },
+        {
+          "text": "Multiple census records: 1840, 1850, 1860, 1870, 1880 — all in Jefferson, Owen, Indiana"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1840 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "1870 United States Federal Census"
+        },
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "Indiana, U.S., Compiled Marriages, 1802-1850"
+        },
+        {
+          "title": "Indiana, U.S., Death Certificates, 1899-2017"
+        },
+        {
+          "title": "U.S., Find a Grave Index"
+        },
+        {
+          "title": "U.S., General Land Office Records, 1776-2015"
+        }
+      ]
+    },
+    {
+      "id": "1a43c416-b8ad-44f4-99d8-a4e771c4f428",
+      "name": "Jacob Frederick Fiscus",
+      "given": "Jacob Frederick",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292554208068",
+      "birth": {
+        "date": "1748-09-04",
+        "date_raw": "04 September 1748",
+        "location": "Conestoga, Conestoga Township, Lancaster, Pennsylvania, USA"
+      },
+      "death": {
+        "date": "1830-04-02",
+        "date_raw": "02 April 1830",
+        "location": "Washington County, Indiana, USA"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "AKA 'Jacob Frederick Fiscus (2nd husband)' — indicates second marriage context in tree"
+        },
+        {
+          "text": "Married Maria Magdalena Schmidt (1746-1809) — she was his wife #2"
+        },
+        {
+          "text": "Born in colonial Lancaster County, Pennsylvania — German Palatine community"
+        },
+        {
+          "text": "Parents: Johann Friedrich Fiscus (IMMIGRANT ANCESTOR) and Eva Maria Hamen"
+        },
+        {
+          "text": "Half-siblings include Elisabeth Fiscus Walk, Johann Adam Fiscus, Eva Maria Fiscus Hilsabeck"
+        },
+        {
+          "text": "Father died 1772 in Bethania, Forsyth County, NC when Jacob was 23"
+        },
+        {
+          "text": "Mother Eva Maria Hamen died 1786 in Bethania, Surry, NC"
+        },
+        {
+          "text": "Migration: Lancaster County, PA → Surry/Stokes County, NC → Washington County, Indiana"
+        }
+      ],
+      "sources": [
+        {
+          "title": "North Carolina, U.S., Wills and Probate Records, 1665-1998"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        }
+      ]
+    },
+    {
+      "id": "16558ddd-28ef-415c-b107-fd771074bfa6",
+      "name": "Johan Gerhardt Fiscus",
+      "given": "Johan Gerhardt",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292626036219",
+      "birth": {
+        "date": "1683",
+        "location": "Alsace Ober, Germany"
+      },
+      "death": {
+        "date": "1717-07-15",
+        "date_raw": "15 July 1717",
+        "location": "Greensburg, Westmoreland, Pennsylvania, United States"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "TARGET ANCESTOR — earliest known Fiscus in this line"
+        },
+        {
+          "text": "Born in Alsace/Upper Rhine region of Germany"
+        },
+        {
+          "text": "Died young at approximately age 34 in Pennsylvania"
+        },
+        {
+          "text": "Wife: Selma Ottmer (1675-1743, died Waldmohr, Kusel, Rheinland-Pfalz, Germany)"
+        },
+        {
+          "text": "Potential father: Gerhart Fiscus (no dates, no linked profile — listed as 'potential father')"
+        },
+        {
+          "text": "Mother: Mary Magdalena Fisch (1659-1743)"
+        },
+        {
+          "text": "Only known child: Johann Friedrich Fiscus (1707-1772, IMMIGRANT ANCESTOR)"
+        },
+        {
+          "text": "Early German settler in Pennsylvania — died before son Johann Friedrich was 11"
+        },
+        {
+          "text": "Surname origin: German/Alsatian — Fiscus/Fisch lineage"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneanet Community Trees Index"
+        }
+      ]
+    },
+    {
+      "id": "828446fa-0f9b-4fff-bb6c-44209b01db5b",
+      "name": "John Adam Fiscus Sr",
+      "given": "John Adam",
+      "surname": "Fiscus",
+      "suffix": "Sr",
+      "ancestry_person_id": "292554207853",
+      "birth": {
+        "date": "1775-11-15",
+        "date_raw": "15 November 1775",
+        "location": "Surry County, North Carolina, United States of America"
+      },
+      "death": {
+        "date": "1864-11-08",
+        "date_raw": "8 November 1864",
+        "location": "Owen County, Indiana, United States of America"
+      },
+      "lineages": [
+        "line9_fiscus"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Married Anna Catherine Arney (1779-1865) in 1801, Stokes, North Carolina"
+        },
+        {
+          "text": "Burial: Freedom, Owen County, Indiana"
+        },
+        {
+          "text": "Occupation: Farmer (1850, 1860 census)"
+        },
+        {
+          "text": "Probated in Owen, Indiana"
+        },
+        {
+          "text": "Parents: Jacob Frederick Fiscus (1748-1830) and Maria Magdalena Schmidt (1746-1809)"
+        },
+        {
+          "text": "Son John Adam 'Horsemill Adam' Fiscus Jr (1816-1904) — notable nickname"
+        },
+        {
+          "text": "Migration: Surry County, NC → Stokes County, NC → Owen County, Indiana (by 1820s)"
+        },
+        {
+          "text": "Residence: Raleigh NC 1813, Stokes NC 1820, Owen IN 1830-1864"
+        },
+        {
+          "text": "Lived to age 88"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1820 United States Federal Census"
+        },
+        {
+          "title": "1830 United States Federal Census"
+        },
+        {
+          "title": "1840 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "Indiana, U.S., Death Certificates, 1899-2017"
+        },
+        {
+          "title": "Indiana, U.S., Marriages, 1810-2001"
+        },
+        {
+          "title": "Indiana, U.S., Wills and Probate Records, 1798-1999"
+        },
+        {
+          "title": "U.S., Find a Grave Index"
+        },
+        {
+          "title": "U.S., General Land Office Records, 1776-2015"
+        }
+      ]
+    },
+    {
+      "id": "59b13258-6859-4a2b-98df-a08f15ed406b",
+      "name": "Matilda \"Tildia\" Fiscus",
+      "given": "Matilda Tildia",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292540977216",
+      "birth": {
+        "date": "1880"
+      },
+      "death": {
+        "date": "1960"
+      },
+      "lineages": [
+        "line4_poynor_fiscus.fiscus_side",
+        "line9_fiscus"
+      ],
+      "generation": 3,
+      "notable_details": [
+        {
+          "text": "Second wife of Adolphus Eugene Poynor"
+        },
+        {
+          "text": "Second wife of Adolphus Eugene 'Dolph' Poynor (line4 poynor_side Gen 1)"
+        },
+        {
+          "text": "Mother of Ada Alice Poynor (line4 Gen 0 connection)"
+        },
+        {
+          "text": "Parents: Solomon Adam Fiscus and Sarah Catherine Shroyer Fiscus"
+        }
+      ]
+    },
+    {
+      "id": "98cd19f9-b376-4935-af47-31a5732b9ace",
+      "name": "Solomon Adam Fiscus",
+      "given": "Solomon Adam",
+      "surname": "Fiscus",
+      "ancestry_person_id": "292540977437",
+      "birth": {
+        "date": "1827-07-19",
+        "date_raw": "19 July 1827",
+        "location": "Jefferson, Owen, Indiana, USA"
+      },
+      "death": {
+        "date": "1901"
+      },
+      "lineages": [
+        "line10_thomas",
+        "line9_fiscus"
+      ],
+      "generation": 4,
+      "notable_details": [
+        {
+          "text": "Son of Henry Fiscus and Elizabeth Conder"
+        },
+        {
+          "text": "Married Sarah Catherine Shroyer Fiscus (1853-1908)"
+        },
+        {
+          "text": "Born in Owen County, Indiana where Fiscus family settled after migrating from North Carolina"
+        },
+        {
+          "text": "Civil War draft era — massive Fiscus family presence in Owen County"
+        },
+        {
+          "text": "Migration: Owen County IN → Iowa → Kansas → Arkansas"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "type": "parent_child",
+      "person1_id": "98cd19f9-b376-4935-af47-31a5732b9ace",
+      "person2_id": "59b13258-6859-4a2b-98df-a08f15ed406b"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "c05538de-2419-4bae-9f79-efac54a42a78",
+      "person2_id": "98cd19f9-b376-4935-af47-31a5732b9ace"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "828446fa-0f9b-4fff-bb6c-44209b01db5b",
+      "person2_id": "c05538de-2419-4bae-9f79-efac54a42a78"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "1a43c416-b8ad-44f4-99d8-a4e771c4f428",
+      "person2_id": "828446fa-0f9b-4fff-bb6c-44209b01db5b"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "189c1b85-1497-43cb-8def-a5c0bb28b36f",
+      "person2_id": "1a43c416-b8ad-44f4-99d8-a4e771c4f428"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "16558ddd-28ef-415c-b107-fd771074bfa6",
+      "person2_id": "189c1b85-1497-43cb-8def-a5c0bb28b36f"
+    }
+  ]
+}

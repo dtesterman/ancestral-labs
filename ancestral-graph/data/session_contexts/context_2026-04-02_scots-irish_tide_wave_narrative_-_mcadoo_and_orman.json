@@ -1,0 +1,1023 @@
+{
+  "focus": "Scots-Irish Tide wave narrative - McAdoo and Ormand immigrant lines 1680s-1740s",
+  "generated_at": "2026-04-02T01:54:55.389921+00:00",
+  "stats": {
+    "total_persons_in_tree": 180,
+    "total_relationships_in_tree": 131,
+    "persons_in_payload": 19,
+    "relationships_in_payload": 24
+  },
+  "persons": [
+    {
+      "id": "cabd769e-2775-43b8-8a19-b94bcdedcfbf",
+      "name": "Elizabeth Evans",
+      "given": "Elizabeth",
+      "surname": "Evans",
+      "ancestry_person_id": "292621999949",
+      "birth": {
+        "date": "1768",
+        "location": "Frederick County, Virginia, USA"
+      },
+      "death": {
+        "date": "1804",
+        "location": "Washington, Rappahannock, Virginia, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line12_mcadoo",
+        "line12_mcadoo.additionalAncestors_mcadoo"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Born in Frederick County, Virginia — Shenandoah Valley Scots-Irish settlement area"
+        },
+        {
+          "text": "Married William McAdoo 1 Jun 1790 in Washington County, Virginia"
+        },
+        {
+          "text": "Died 1804, leaving son Joseph Samuel as an infant (born April 1805 — she may have died in or near childbirth)"
+        }
+      ]
+    },
+    {
+      "id": "83f985a3-f32b-4476-9517-7332010b35a3",
+      "name": "Nancy C Hogshead",
+      "given": "Nancy C",
+      "surname": "Hogshead",
+      "ancestry_person_id": "292659912593",
+      "birth": {
+        "date": "1693",
+        "location": "Ireland"
+      },
+      "death": {
+        "date": "1756",
+        "location": "Gibson, Gibson, Tennessee, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line12_mcadoo",
+        "line12_mcadoo.additionalAncestors_mcadoo"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "Irish origin — married William James McAdoo"
+        },
+        {
+          "text": "Hogshead surname — English/Scots origin, unusual in Irish context, suggests English/Scots settler family in Ireland"
+        },
+        {
+          "text": "Died in Gibson, Tennessee — same location as husband William James"
+        }
+      ]
+    },
+    {
+      "id": "296848e3-f80e-4571-a3f2-12f3c4f4a047",
+      "name": "James McADOO",
+      "given": "James",
+      "surname": "McADOO",
+      "ancestry_person_id": "292717505686",
+      "birth": {
+        "date": "1655",
+        "location": "Ulster, Ulster, Ireland"
+      },
+      "death": {
+        "date": "1711",
+        "location": "Manorhamilton, Leitrim, Connaught, Ireland"
+      },
+      "gender": "male",
+      "lineages": [
+        "line12_mcadoo",
+        "line12_mcadoo.additionalAncestors_mcadoo"
+      ],
+      "generation": 11,
+      "notable_details": [
+        {
+          "text": "Earliest known McAdoo ancestor in the tree"
+        },
+        {
+          "text": "Born in Ulster Province, died in Manorhamilton, County Leitrim — different Irish province (Connacht vs Ulster)"
+        },
+        {
+          "text": "Manorhamilton was a Plantation town founded by Sir Frederick Hamilton in 1638 — Scottish settler connections"
+        },
+        {
+          "text": "His death in Leitrim suggests the family moved between Ulster and Connacht, possibly related to the Williamite War (1689-1691) disruptions in Ireland"
+        }
+      ]
+    },
+    {
+      "id": "4d964d84-18b6-4dd0-9398-db73032c66fe",
+      "name": "Elizabeth Donnell McAdoo",
+      "given": "Elizabeth Donnell",
+      "surname": "McAdoo",
+      "birth": {
+        "date": "1813"
+      },
+      "death": {
+        "date": "1889"
+      },
+      "lineages": [
+        "line12_mcadoo"
+      ]
+    },
+    {
+      "id": "fd2ad73a-62bd-4275-b00f-a11200519cd7",
+      "name": "John McAdoo",
+      "given": "John",
+      "surname": "McAdoo",
+      "ancestry_person_id": "292622000667",
+      "birth": {
+        "date": "1732",
+        "location": "Ulster, Armagh, Northern Ireland"
+      },
+      "death": {
+        "date": "1781-10-15",
+        "date_raw": "15 October 1781",
+        "location": "Guilford, North Carolina, United States"
+      },
+      "gender": "male",
+      "lineages": [
+        "line12_mcadoo"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Born in Ulster, Armagh, Northern Ireland — IMMIGRANT (Scots-Irish)"
+        },
+        {
+          "text": "Died 15 Oct 1781 in Guilford, NC — seven months after the Battle of Guilford Court House (15 March 1781) in the same county"
+        },
+        {
+          "text": "Part of the massive Scots-Irish migration from Ulster to the Carolina Piedmont backcountry in the 1740s-1760s"
+        },
+        {
+          "text": "Wife Mary Ellen Nelson died 1774, leaving son William an orphan at age 7"
+        },
+        {
+          "text": "Only known child: William McAdoo (1767-1838)"
+        },
+        {
+          "text": "Direct son of William James McAdoo — the immigrant patriarch who came from Ulster to America"
+        }
+      ]
+    },
+    {
+      "id": "427235d0-412c-467d-bf42-0dec83fb763c",
+      "name": "Joseph Samuel McAdoo",
+      "given": "Joseph Samuel",
+      "surname": "McAdoo",
+      "ancestry_person_id": "292621966798",
+      "birth": {
+        "date": "1805-04-30",
+        "date_raw": "30 April 1805",
+        "location": "Guilford, North Carolina"
+      },
+      "death": {
+        "date": "1865-07-26",
+        "date_raw": "26 July 1865",
+        "location": "Franklin, Illinois"
+      },
+      "gender": "male",
+      "lineages": [
+        "line12_mcadoo"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Farmer — resided Henry County TN (1836, 1840), District 16 Madison TN (1850), District 13 Dukedom Weakley TN (1860)"
+        },
+        {
+          "text": "Civil War soldier per Tennessee military records"
+        },
+        {
+          "text": "Three children died in 1862 during the Civil War"
+        },
+        {
+          "text": "Mother Elizabeth Evans died 1804 when Joseph was an infant — raised without mother"
+        },
+        {
+          "text": "Buried in Madison County TN though died in Franklin IL — body may have been returned to family land"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "Tennessee Civil War records"
+        }
+      ]
+    },
+    {
+      "id": "eacce3ba-c239-47a6-a46b-1131e2481275",
+      "name": "William McAdoo",
+      "given": "William",
+      "surname": "McAdoo",
+      "ancestry_person_id": "292621999941",
+      "birth": {
+        "date": "1767",
+        "location": "Guilford County, North Carolina, USA"
+      },
+      "death": {
+        "date": "1838-01",
+        "date_raw": "January 1838",
+        "location": "Washington, Rappahannock County, Virginia"
+      },
+      "gender": "male",
+      "lineages": [
+        "line12_mcadoo"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Born in Guilford County NC — Scots-Irish settlement area in the Carolina Piedmont backcountry"
+        },
+        {
+          "text": "Mother died when he was 7, father died when he was 14 — orphaned by age 14"
+        },
+        {
+          "text": "Father John McAdoo died 15 Oct 1781 — during the Revolutionary War (Battle of Guilford Court House was March 1781 in same county)"
+        },
+        {
+          "text": "Married Elizabeth Evans 1 Jun 1790 in Washington County, Virginia"
+        },
+        {
+          "text": "1790 Federal Census: Iredell, North Carolina"
+        },
+        {
+          "text": "Died and buried in Washington/Rappahannock County, Virginia — returned to Virginia from North Carolina"
+        },
+        {
+          "text": "Children include Evans McADOO (1787), William McADOO (1790), Samuel McADOO (1805), Joseph Samuel McAdoo (1805), Ann McADOO (1807), Alfred James McADOO (1810), James B McADOO (1812)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1790 United States Federal Census"
+        },
+        {
+          "title": "North Carolina and Tennessee, U.S., Early Land Records, 1753-1931"
+        },
+        {
+          "title": "Tennessee, U.S., Early Tax List Records, 1783-1895"
+        },
+        {
+          "title": "U.S. and International Marriage Records, 1560-1900"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "Virginia, U.S., Compiled Marriages, 1660-1800"
+        },
+        {
+          "title": "Virginia, U.S., Select Marriages, 1785-1940"
+        }
+      ]
+    },
+    {
+      "id": "bf1efbb9-a1b0-42ab-905b-6ba1f1e576d2",
+      "name": "William James McAdoo",
+      "given": "William James",
+      "surname": "McAdoo",
+      "ancestry_person_id": "292659912563",
+      "birth": {
+        "date_raw": "Abt. 1680",
+        "location": "Ulster, Armagh, Ireland"
+      },
+      "death": {
+        "date": "1771",
+        "location": "Gibson, Gibson, Tennessee, USA"
+      },
+      "gender": "male",
+      "lineages": [
+        "line12_mcadoo"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "IMMIGRANT ANCESTOR — Born in Ulster Province, Armagh, Ireland"
+        },
+        {
+          "text": "Scots-Irish (Ulster Scots) origin — part of the Scottish Presbyterian communities settled in northern Ireland during the Plantation of Ulster"
+        },
+        {
+          "text": "Emigrated from Ireland to colonial America — part of the great Scots-Irish migration of the early-to-mid 18th century"
+        },
+        {
+          "text": "Died 1771 in Gibson, Tennessee at approximately age 91 — remarkably long life for the era"
+        },
+        {
+          "text": "Father James McADOO (1655-1711) from Ulster, died in Manorhamilton, County Leitrim, Connacht Province — indicating the family had roots in both Ulster and Connacht"
+        },
+        {
+          "text": "Sons include James McADOO (1708-1802, Northern Ireland → Guilford NC) and John McAdoo (1732-1781, Ulster → Guilford NC)"
+        },
+        {
+          "text": "The McAdoo surname derives from Irish Mac Conduibh — 'son of the black hound'"
+        },
+        {
+          "text": "William James McAdoo's descendants include President Woodrow Wilson's son-in-law William Gibbs McAdoo, U.S. Secretary of the Treasury (1913-1918)"
+        }
+      ]
+    },
+    {
+      "id": "67f58a88-34f3-4858-9a40-1eb950d99121",
+      "name": "Ellen Nelson",
+      "given": "Ellen",
+      "surname": "Nelson",
+      "gender": "female",
+      "lineages": [
+        "line12_mcadoo"
+      ]
+    },
+    {
+      "id": "839b6f64-6e3a-4af5-858f-32df737f9c42",
+      "name": "Mary Ellen Nelson",
+      "given": "Mary Ellen",
+      "surname": "Nelson",
+      "ancestry_person_id": "292622000676",
+      "birth": {
+        "date": "1736",
+        "location": "Guilford, North Carolina, USA"
+      },
+      "death": {
+        "date": "1774-09-12",
+        "date_raw": "12 September 1774",
+        "location": "Guilford County, North Carolina, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line12_mcadoo",
+        "line12_mcadoo.additionalAncestors_mcadoo"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Born in Guilford, NC — likely second-generation American from Scots-Irish family"
+        },
+        {
+          "text": "Died 1774, seven years before husband John McAdoo"
+        },
+        {
+          "text": "Her son William McAdoo was only 7 when she died"
+        }
+      ]
+    },
+    {
+      "id": "46d3702f-5c4e-4b65-b329-3885662d84f0",
+      "name": "Elizabeth Lee Orman",
+      "given": "Elizabeth Lee",
+      "surname": "Orman",
+      "ancestry_person_id": "292540870912",
+      "birth": {
+        "date": "1856-07-24",
+        "date_raw": "24 July 1856",
+        "location": "Grapevine, Jefferson, Arkansas, USA"
+      },
+      "death": {
+        "date": "1931-10-05",
+        "date_raw": "5 October 1931",
+        "location": "Amber, Grady, Oklahoma, USA"
+      },
+      "lineages": [
+        "line7_ormand"
+      ],
+      "generation": 5,
+      "notable_details": [
+        {
+          "text": "Connection point: married William David Langston (292540870873) on 23 Oct 1873 in Sheridan, Grant, Arkansas"
+        },
+        {
+          "text": "Also married record at Chickasha, Grady, Oklahoma (same date — dual recording)"
+        },
+        {
+          "text": "Mother: Nancy Caroline Worthen (Full Cherokee) (1813-1870) — Cherokee heritage"
+        },
+        {
+          "text": "Father: James Lorenza Orman (1816-1880)"
+        },
+        {
+          "text": "Mother died 12 Sep 1870 when Elizabeth was 14"
+        },
+        {
+          "text": "Father died 1880 when Elizabeth was 24"
+        },
+        {
+          "text": "13 children with William David Langston including Louisa Victoria (1875-1944) who married Thomas Allen (line2 allen_side Gen 2)"
+        },
+        {
+          "text": "Son Priestley A Langston (1877-1882) died age 5"
+        },
+        {
+          "text": "1860 Census: Darysaw, Jefferson, Arkansas"
+        },
+        {
+          "text": "1870 Census: Madison, Grant, Arkansas"
+        },
+        {
+          "text": "1880 Census: Washington, Grant, Arkansas"
+        },
+        {
+          "text": "1900 Census: Township 9, Chickasaw Nation, Indian Territory"
+        },
+        {
+          "text": "1910 Census: Hickory, Love, Oklahoma"
+        },
+        {
+          "text": "Also known as: Elizabeth Osmond, Elizabeth Langston"
+        },
+        {
+          "text": "Burial: Amber, Grady County, Oklahoma"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1860 United States Federal Census"
+        },
+        {
+          "title": "1870 United States Federal Census"
+        },
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "1900 United States Federal Census"
+        },
+        {
+          "title": "1910 United States Federal Census"
+        },
+        {
+          "title": "Ancestry Family Trees"
+        },
+        {
+          "title": "Florida, U.S., Divorce Index, 1927-2001"
+        },
+        {
+          "title": "Texas, U.S., Death Certificates, 1903-1982"
+        },
+        {
+          "title": "U.S., City Directories, 1822-1995"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        },
+        {
+          "title": "U.S., Freedmen's Bureau Records, 1865-1878"
+        }
+      ]
+    },
+    {
+      "id": "e4f88a4e-ce0a-46b5-bd3f-e1bd1f66db1f",
+      "name": "James Lorenza Orman",
+      "given": "James Lorenza",
+      "surname": "Orman",
+      "ancestry_person_id": "292540966407",
+      "birth": {
+        "date": "1816",
+        "location": "North Carolina"
+      },
+      "death": {
+        "date": "1880",
+        "location": "Grapevine, Grant, Arkansas, United States"
+      },
+      "lineages": [
+        "line7_ormand"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Born in North Carolina; died in Grant County, Arkansas"
+        },
+        {
+          "text": "First wife: Nancy Caroline Worthen (Full Cherokee) (1813-1870) — married 16 Jan 1834 (or 16 Jan 1843) in Fayette, Tennessee"
+        },
+        {
+          "text": "Second wife: Susanna Anderson — married 29 Oct 1834 in Posey, Indiana"
+        },
+        {
+          "text": "Surname variants in records: Orman, Ormond, Osmond"
+        },
+        {
+          "text": "Father: James Henry Ormon (1783-1870); Mother: Catherine Pinkney (1787-1860)"
+        },
+        {
+          "text": "Siblings: John Osmond (b. 1828), Henry Osmond (b. 1830)"
+        },
+        {
+          "text": "12+ children across two marriages"
+        },
+        {
+          "text": "1840 Census: Fayette, Tennessee"
+        },
+        {
+          "text": "1850 Census: Darysaw, Jefferson, Arkansas"
+        },
+        {
+          "text": "1860 Census: Darysaw, Jefferson, Arkansas"
+        },
+        {
+          "text": "1880 Census: Madison, Grant, Arkansas"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1840 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        },
+        {
+          "title": "1880 United States Federal Census"
+        },
+        {
+          "title": "Ancestry Family Trees"
+        },
+        {
+          "title": "Arkansas, U.S., Compiled Census and Census Substitutes Index, 1819-1860"
+        },
+        {
+          "title": "Tennessee, U.S., Marriage Records, 1780-2002"
+        },
+        {
+          "title": "Web: Indiana, U.S., Marriage Index, 1806-1861"
+        }
+      ]
+    },
+    {
+      "id": "a5917d89-cc63-40e1-b381-ccd739cf6a16",
+      "name": "John Orman",
+      "given": "John",
+      "surname": "Orman",
+      "ancestry_person_id": "292542343098",
+      "birth": {
+        "date": "1749",
+        "location": "North Carolina, USA"
+      },
+      "death": {
+        "date": "1815",
+        "location": "North Carolina, USA"
+      },
+      "lineages": [
+        "line7_ormand"
+      ],
+      "generation": 8,
+      "notable_details": [
+        {
+          "text": "Also known as: Jno Ormond, John Ormand, John Osmond, John Ormond"
+        },
+        {
+          "text": "Father: James Ormand Jr (1719-1771); Mother: Mary Adaline Leaney (b. 1720)"
+        },
+        {
+          "text": "Wife: Rea Meeks (1768-1840)"
+        },
+        {
+          "text": "Sons: James Henry Ormon (1783-1870), Matthew Ormond (b. 1793)"
+        },
+        {
+          "text": "Siblings: Jacob Ormand (1743-1828), Benjamin Ormand (1745-1829), Adam Ormand (1751-1751), Sarah Ormond (1751-1811), Sara Ormand (1753-1753)"
+        },
+        {
+          "text": "Father James Ormand Jr died 1771 when John was 22"
+        },
+        {
+          "text": "Lived and died in North Carolina (Mecklenburg County area)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "Geneanet Community Trees Index"
+        }
+      ]
+    },
+    {
+      "id": "edfd9ab9-0c70-43b3-8d3d-595328df4c6a",
+      "name": "James Ormand Jr",
+      "given": "James",
+      "surname": "Ormand",
+      "suffix": "Jr",
+      "ancestry_person_id": "292549198614",
+      "birth": {
+        "date": "1719",
+        "location": "Brookebrough, Fermanagh, Ulster, Ireland"
+      },
+      "death": {
+        "date": "1771-12-03",
+        "date_raw": "3 December 1771",
+        "location": "Charlotte, Mecklenburg, North Carolina"
+      },
+      "lineages": [
+        "line7_ormand"
+      ],
+      "generation": 9,
+      "notable_details": [
+        {
+          "text": "Born in Brookebrough, Fermanagh, Ulster, Ireland — Scots-Irish immigrant"
+        },
+        {
+          "text": "Died in Charlotte, Mecklenburg County, North Carolina"
+        },
+        {
+          "text": "Wife: Mary Adaline Leaney (b. 1720)"
+        },
+        {
+          "text": "Father: James Ormand Sr (1669-1766); Mother: Margaret (Peggy) Alice Martin (1663-1718)"
+        },
+        {
+          "text": "7 children: Jacob (1743-1828), Benjamin (1745-1829), John (1749-1815), Adam (1751-1751), Sarah (1751-1811), Sara (1753-1753)"
+        },
+        {
+          "text": "Mother Margaret died 1718 — one year before James Jr was born (possible error or different wife)"
+        },
+        {
+          "text": "Residence: Mecklenburg, North Carolina"
+        },
+        {
+          "text": "Burial: Charlotte, Mecklenburg County, North Carolina"
+        },
+        {
+          "text": "North Carolina land grant records on file"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "North Carolina, U.S., Index to Marriage Bonds, 1741-1868"
+        },
+        {
+          "title": "North Carolina, U.S., Land Grant Files, 1693-1960"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "77db16cf-fe61-4b4a-816b-917911516357",
+      "name": "James Ormand Sr",
+      "given": "James",
+      "surname": "Ormand",
+      "suffix": "Sr",
+      "ancestry_person_id": "292549199333",
+      "birth": {
+        "date": "1669",
+        "location": "Giles, Dorset, England"
+      },
+      "death": {
+        "date": "1766-02-20",
+        "date_raw": "20 February 1766",
+        "location": "Mecklenburg, NC, North Carolina, USA"
+      },
+      "lineages": [
+        "line7_ormand"
+      ],
+      "generation": 10,
+      "notable_details": [
+        {
+          "text": "Born Giles, Dorset, England; died Mecklenburg County, North Carolina at age 97"
+        },
+        {
+          "text": "Wife: Margaret (Peggy) Alice Martin (1663-1718)"
+        },
+        {
+          "text": "Father: Richard Ormand (b. 1640, England); Mother: Jane (b. 1640)"
+        },
+        {
+          "text": "One known son: James Ormand Jr (1719-1771)"
+        },
+        {
+          "text": "Burial: Charlotte, Mecklenburg County, North Carolina"
+        },
+        {
+          "text": "IMMIGRANT — emigrated from Dorset, England to colonial North Carolina"
+        },
+        {
+          "text": "Son born in Ireland (Fermanagh, Ulster) — suggests residence in Ireland before or during emigration"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Geneanet Community Trees Index"
+        },
+        {
+          "title": "U.S., Find a Grave Index, 1600s-Current"
+        }
+      ]
+    },
+    {
+      "id": "0d18704b-ab6f-44e8-bb15-9ff699163c2b",
+      "name": "James Henry Ormon",
+      "given": "James Henry",
+      "surname": "Ormon",
+      "ancestry_person_id": "292540994225",
+      "birth": {
+        "date": "1783",
+        "location": "Mecklenburg, North Carolina, United States"
+      },
+      "death": {
+        "date": "1870-11-24",
+        "date_raw": "24 November 1870",
+        "location": "Tippah, Mississippi, United States"
+      },
+      "lineages": [
+        "line7_ormand"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Born Mecklenburg County, NC; died Tippah County, Mississippi — age 87"
+        },
+        {
+          "text": "Also known as: James Osmond, James Ormond"
+        },
+        {
+          "text": "Wife: Catherine Pinkney (1787-1860, Tippah, Mississippi)"
+        },
+        {
+          "text": "Father: John Orman (1749-1815); Mother: Rea Meeks (1768-1840)"
+        },
+        {
+          "text": "Brother: Matthew Ormond (b. 1793)"
+        },
+        {
+          "text": "Sons: James Lorenza Orman (1816-1880), John Osmond (b. 1828), Henry Osmond (b. 1830)"
+        },
+        {
+          "text": "Daughter: Francis Parthenia Orman (1851-1880) — born when James Henry was 68"
+        },
+        {
+          "text": "Migration: Mecklenburg NC → Tippah County MS"
+        },
+        {
+          "text": "1830 Census: Mecklenburg, North Carolina"
+        },
+        {
+          "text": "1850 Census: Division 3, Tippah, Mississippi"
+        }
+      ],
+      "sources": [
+        {
+          "title": "1830 United States Federal Census"
+        },
+        {
+          "title": "1850 United States Federal Census"
+        }
+      ]
+    },
+    {
+      "id": "bbdca9eb-f39f-42b2-a3ec-93cdfa37ff7f",
+      "name": "Mary Celia Palmer",
+      "given": "Mary Celia",
+      "surname": "Palmer",
+      "ancestry_person_id": "292615951022",
+      "birth": {
+        "date": "1810",
+        "location": "Weakley County, Tennessee, United States of America"
+      },
+      "death": {
+        "date": "1885",
+        "location": "Franklin County, Illinois, USA"
+      },
+      "gender": "female",
+      "lineages": [
+        "line12_mcadoo",
+        "line12_mcadoo.additionalAncestors_mcadoo"
+      ],
+      "generation": 7,
+      "notable_details": [
+        {
+          "text": "Born in Weakley County, Tennessee — frontier Tennessee"
+        },
+        {
+          "text": "Mother of Nancy Kendall McAdoo Poynor (connection to Poynor line)"
+        },
+        {
+          "text": "Survived husband Joseph Samuel by 20 years — he died 1865 during Civil War era"
+        },
+        {
+          "text": "Died in Franklin County, Illinois — family had migrated from Tennessee to Illinois"
+        }
+      ]
+    },
+    {
+      "id": "4fc7edd8-dc37-4540-bbad-b1310816775d",
+      "name": "Nancy Kendall McAdoo Poynor",
+      "given": "Nancy Kendall McAdoo",
+      "surname": "Poynor",
+      "ancestry_person_id": "292615014810",
+      "birth": {
+        "date": "1832",
+        "location": "McNairy, Henry, Tennessee"
+      },
+      "death": {
+        "date": "1880-02",
+        "date_raw": "February 1880",
+        "location": "Carbondale, Jackson, Illinois"
+      },
+      "lineages": [
+        "line12_mcadoo"
+      ],
+      "generation": 6,
+      "notable_details": [
+        {
+          "text": "Married Rev. David Leroy Poynor Sr — Free Will Baptist minister"
+        },
+        {
+          "text": "New York Irish Immigrant Arrival Records list arrival 15 Aug 1849, New York"
+        },
+        {
+          "text": "Mother of Adolphus Eugene 'Dolph' Poynor (1877-1958)"
+        },
+        {
+          "text": "Died in Carbondale, Illinois — family had migrated from Tennessee"
+        }
+      ],
+      "sources": [
+        {
+          "title": "New York Irish Immigrant Arrival Records"
+        }
+      ]
+    },
+    {
+      "id": "429ed741-4e51-45e9-949a-10cc56e67618",
+      "name": "Rev. David Leroy Poynor Sr",
+      "given": "Rev. David Leroy",
+      "surname": "Poynor",
+      "suffix": "Sr",
+      "ancestry_person_id": "292615014816",
+      "birth": {
+        "date": "1820"
+      },
+      "death": {
+        "date": "1903"
+      },
+      "lineages": [
+        "line4_poynor_fiscus.poynor_side",
+        "line12_mcadoo"
+      ],
+      "generation": 3,
+      "notable_details": [
+        {
+          "text": "Minister and farmer"
+        },
+        {
+          "text": "3+ wives"
+        },
+        {
+          "text": "Son Ulysses Grant Poynor born July 1865 (Union sympathies)"
+        },
+        {
+          "text": "Migration: North Carolina → Tennessee → Illinois → Missouri → Oklahoma"
+        }
+      ],
+      "sources": [
+        {
+          "title": "General Land Office Records"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "type": "parent_child",
+      "person1_id": "427235d0-412c-467d-bf42-0dec83fb763c",
+      "person2_id": "4fc7edd8-dc37-4540-bbad-b1310816775d",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "bbdca9eb-f39f-42b2-a3ec-93cdfa37ff7f",
+      "person2_id": "4fc7edd8-dc37-4540-bbad-b1310816775d",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "4fc7edd8-dc37-4540-bbad-b1310816775d",
+      "person2_id": "429ed741-4e51-45e9-949a-10cc56e67618"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "eacce3ba-c239-47a6-a46b-1131e2481275",
+      "person2_id": "427235d0-412c-467d-bf42-0dec83fb763c",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "cabd769e-2775-43b8-8a19-b94bcdedcfbf",
+      "person2_id": "427235d0-412c-467d-bf42-0dec83fb763c",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "427235d0-412c-467d-bf42-0dec83fb763c",
+      "person2_id": "bbdca9eb-f39f-42b2-a3ec-93cdfa37ff7f"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "427235d0-412c-467d-bf42-0dec83fb763c",
+      "person2_id": "4d964d84-18b6-4dd0-9398-db73032c66fe"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "fd2ad73a-62bd-4275-b00f-a11200519cd7",
+      "person2_id": "eacce3ba-c239-47a6-a46b-1131e2481275",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "839b6f64-6e3a-4af5-858f-32df737f9c42",
+      "person2_id": "eacce3ba-c239-47a6-a46b-1131e2481275",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "eacce3ba-c239-47a6-a46b-1131e2481275",
+      "person2_id": "cabd769e-2775-43b8-8a19-b94bcdedcfbf"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "bf1efbb9-a1b0-42ab-905b-6ba1f1e576d2",
+      "person2_id": "fd2ad73a-62bd-4275-b00f-a11200519cd7",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "83f985a3-f32b-4476-9517-7332010b35a3",
+      "person2_id": "fd2ad73a-62bd-4275-b00f-a11200519cd7",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "fd2ad73a-62bd-4275-b00f-a11200519cd7",
+      "person2_id": "839b6f64-6e3a-4af5-858f-32df737f9c42"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "296848e3-f80e-4571-a3f2-12f3c4f4a047",
+      "person2_id": "bf1efbb9-a1b0-42ab-905b-6ba1f1e576d2",
+      "parent_type": "biological"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "67f58a88-34f3-4858-9a40-1eb950d99121",
+      "person2_id": "bf1efbb9-a1b0-42ab-905b-6ba1f1e576d2",
+      "parent_type": "biological"
+    },
+    {
+      "type": "spouse",
+      "person1_id": "bf1efbb9-a1b0-42ab-905b-6ba1f1e576d2",
+      "person2_id": "83f985a3-f32b-4476-9517-7332010b35a3"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "cabd769e-2775-43b8-8a19-b94bcdedcfbf",
+      "person2_id": "bbdca9eb-f39f-42b2-a3ec-93cdfa37ff7f"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "296848e3-f80e-4571-a3f2-12f3c4f4a047",
+      "person2_id": "83f985a3-f32b-4476-9517-7332010b35a3"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "e4f88a4e-ce0a-46b5-bd3f-e1bd1f66db1f",
+      "person2_id": "46d3702f-5c4e-4b65-b329-3885662d84f0"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "0d18704b-ab6f-44e8-bb15-9ff699163c2b",
+      "person2_id": "e4f88a4e-ce0a-46b5-bd3f-e1bd1f66db1f"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "a5917d89-cc63-40e1-b381-ccd739cf6a16",
+      "person2_id": "0d18704b-ab6f-44e8-bb15-9ff699163c2b"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "edfd9ab9-0c70-43b3-8d3d-595328df4c6a",
+      "person2_id": "a5917d89-cc63-40e1-b381-ccd739cf6a16"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "77db16cf-fe61-4b4a-816b-917911516357",
+      "person2_id": "edfd9ab9-0c70-43b3-8d3d-595328df4c6a"
+    },
+    {
+      "type": "parent_child",
+      "person1_id": "83f985a3-f32b-4476-9517-7332010b35a3",
+      "person2_id": "839b6f64-6e3a-4af5-858f-32df737f9c42"
+    }
+  ]
+}
